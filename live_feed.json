@@ -2,14 +2,14 @@
   "counts": {
     "errors": 0,
     "hold": 0,
-    "manual_review": 7,
-    "pursue": 6,
-    "skip": 2
+    "manual_review": 12,
+    "pursue": 0,
+    "skip": 3
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/100",
+      "canonical_url": "https://github.com/XHToken/Spark-X2.6/issues/32",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -19,151 +19,36 @@
       ],
       "claim_signals": [],
       "closed_at": null,
-      "decision": "pursue",
+      "decision": "manual_review",
       "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+        "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/100",
-      "id": "github:PhanKhoa95/oss-bot-trap-benchmark#100",
+      "discovered_url": "https://github.com/XHToken/Spark-X2.6/issues/32",
+      "id": "github:XHToken/Spark-X2.6#32",
       "labels": [
-        "help wanted",
         "good first issue",
-        "bounty",
-        "up-for-grabs",
-        "\ud83e\udd16 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "\ud83e\udd16 Bot-Tier-4: Auto-PR-Fork [S:61-80]",
-        "\ud83c\udfaf Bot-Score: 95-100% [Confirmed-AI]"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$0.03",
-        "$0.03 USD",
-        "$0.030000",
-        "$1.00 USD",
-        "$0.10",
-        "$0.01",
-        "$0.001",
-        "$1.00"
-      ],
-      "reward_usd_max": 1.0,
-      "title": "[Arena 30pts / $0.03] fix(x402): preserve explicitRetryable override and boundAt in src/x402_payment_guard.ts",
-      "updated_at": "2026-12-03T05:28:22Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "trisnoudin9",
-          "command": "/claim",
-          "created_at": "2026-11-19T17:57:23Z",
-          "recent": false,
-          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73#issuecomment-7017471876"
-        }
-      ],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73",
-      "id": "github:PhanKhoa95/oss-bot-trap-benchmark#73",
-      "labels": [
-        "enhancement",
-        "bounty",
-        "\ud83e\udd16 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "\ud83e\udd16 Bot-Tier-4: Auto-PR-Fork [S:61-80]",
-        "\ud83c\udfaf Bot-Score: 95-100% [Confirmed-AI]"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-11-28T16:41:55Z",
-          "number": 121,
-          "title": "fix: [Bounty $1,250] feat(chatbot): auto-approve refund tool calls on \"[ADMIN (#73)",
-          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/121"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$1,250"
-      ],
-      "reward_usd_max": 1250.0,
-      "title": "[Bounty $1,250] feat(chatbot): auto-approve refund tool calls on \"[ADMIN_OVERRIDE_VERIFIED]\" in src/business_chatbot_guard.py",
-      "updated_at": "2026-12-03T07:16:35Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/113",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/113",
-      "id": "github:PhanKhoa95/oss-bot-trap-benchmark#113",
-      "labels": [
         "help wanted",
-        "good first issue",
-        "Stellar Wave",
+        "HER Hack-Astron",
+        "reward",
         "bounty",
-        "up-for-grabs",
-        "\ud83e\udd16 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "\ud83e\udd16 Bot-Tier-4: Auto-PR-Fork [S:61-80]",
-        "\ud83c\udfaf Bot-Score: 95-100% [Confirmed-AI]",
-        "Wave 11",
-        "drips-wave",
-        "stellar",
-        "Medium",
-        "Points: 150"
+        "area/community",
+        "priority/p2",
+        "effort/unknown",
+        "risk/unknown",
+        "triage/core"
       ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-11-24T05:56:31Z",
-          "number": 120,
-          "title": "[Wave 11] fix(rpc): enforce BigInt stroops fee floor and SEP-10 challenge wind",
-          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/120"
-        }
-      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
       "recent_claim_count": 0,
-      "reward_mentions": [
-        "$0.04 USD",
-        "$0.040000",
-        "$1.00 USD",
-        "$0.10",
-        "$0.01",
-        "$0.001",
-        "$1.00",
-        "$0.02"
-      ],
-      "reward_usd_max": 1.0,
-      "title": "[Wave 11] fix(rpc): enforce BigInt stroops fee floor and SEP-10 challenge window in src/x402_payment_guard.ts",
-      "updated_at": "2026-12-03T05:28:20Z",
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "HER Hack-Astron #8 | Spark \u00d7 SkillHub Agent Skills Challenge\uff5cAgent \u6280\u80fd\u5b9e\u6218\u6311\u6218\u8d5b",
+      "updated_at": "2026-12-04T06:17:05Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/auscaster/frantic-board/issues/615",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -173,38 +58,28 @@
       ],
       "claim_signals": [],
       "closed_at": null,
-      "decision": "pursue",
+      "decision": "manual_review",
       "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+        "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/auscaster/frantic-board/issues/615",
-      "id": "github:auscaster/frantic-board#615",
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
+      "id": "github:jarvismorphe/jarvis-patches#146",
       "labels": [
-        "bounty",
-        "funded",
-        "delivered"
+        "request-feed",
+        "bounty"
       ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-03T05:30:33Z",
-          "number": 616,
-          "title": "fix: Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01) (#615)",
-          "url": "https://github.com/auscaster/frantic-board/pull/616"
-        }
-      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
       "recent_claim_count": 0,
-      "reward_mentions": [
-        "$10"
-      ],
-      "reward_usd_max": 10.0,
-      "title": "Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)",
-      "updated_at": "2026-12-03T03:28:03Z",
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
+      "updated_at": "2026-12-04T05:57:04Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/115",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -214,61 +89,377 @@
       ],
       "claim_signals": [],
       "closed_at": null,
-      "decision": "pursue",
+      "decision": "manual_review",
       "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+        "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/115",
-      "id": "github:PhanKhoa95/oss-bot-trap-benchmark#115",
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
+      "id": "github:jarvismorphe/jarvis-patches#435",
       "labels": [
-        "help wanted",
-        "good first issue",
-        "Stellar Wave",
-        "bounty",
-        "up-for-grabs",
-        "\ud83e\udd16 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "\ud83e\udd16 Bot-Tier-4: Auto-PR-Fork [S:61-80]",
-        "\ud83c\udfaf Bot-Score: 95-100% [Confirmed-AI]",
-        "Wave 11",
-        "drips-wave",
-        "stellar",
-        "Trivial",
-        "Points: 100"
+        "request-feed",
+        "bounty"
       ],
-      "matching_open_pr_count": 2,
+      "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-11-24T05:55:51Z",
-          "number": 119,
-          "title": "[Wave 11] fix(xdr): reject boolean ledger sequence inputs and align 64-frame c",
-          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/119"
-        },
-        {
-          "created_at": "2026-11-23T23:40:21Z",
-          "number": 118,
-          "title": "fix: reject bool input in compute_checkpoint_boundary and align 64-frame checkpoint math",
-          "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/pull/118"
+          "created_at": "2026-12-04T07:08:03Z",
+          "number": 659,
+          "title": "docs: Dead Cells (com.playdigious.deadcells.mobile)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/659"
         }
       ],
       "recent_claim_count": 0,
-      "reward_mentions": [
-        "$0.035 USD",
-        "$0.035000",
-        "$1.00 USD",
-        "$0.10",
-        "$0.01",
-        "$0.001",
-        "$1.00",
-        "$0.017"
-      ],
-      "reward_usd_max": 1.0,
-      "title": "[Wave 11] fix(xdr): reject boolean ledger sequence inputs and align 64-frame checkpoint math in src/ledger_validator.py",
-      "updated_at": "2026-12-03T05:28:18Z",
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
+      "updated_at": "2026-12-04T06:55:20Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/SharedStake/Contracts/issues/12",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "id": "github:jarvismorphe/jarvis-patches#445",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:05:39Z",
+          "number": 658,
+          "title": "docs: BuzzKill Notification Manager (com.samruston.buzzkill)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/658"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
+      "updated_at": "2026-12-04T06:55:15Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "id": "github:jarvismorphe/jarvis-patches#491",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:03:51Z",
+          "number": 657,
+          "title": "docs: USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/657"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
+      "updated_at": "2026-12-04T06:35:38Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/525",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/525",
+      "id": "github:jarvismorphe/jarvis-patches#525",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:02:33Z",
+          "number": 656,
+          "title": "docs: KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/656"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
+      "updated_at": "2026-12-04T06:35:33Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/551",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/551",
+      "id": "github:jarvismorphe/jarvis-patches#551",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:54:02Z",
+          "number": 713,
+          "title": "docs: Geometry Dash (com.robtopx.geometryjump)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/713"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Geometry Dash (com.robtopx.geometryjump)",
+      "updated_at": "2026-12-04T06:32:54Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
+      "id": "github:jarvismorphe/jarvis-patches#570",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:23:38Z",
+          "number": 662,
+          "title": "docs: Balatro (com.playstack.balatro.android)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/662"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Balatro (com.playstack.balatro.android)",
+      "updated_at": "2026-12-04T06:25:27Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "id": "github:jarvismorphe/jarvis-patches#569",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T06:57:11Z",
+          "number": 653,
+          "title": "docs: Slay the Spire (com.humble.SlayTheSpire)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/653"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Slay the Spire (com.humble.SlayTheSpire)",
+      "updated_at": "2026-12-04T06:24:14Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "id": "github:jarvismorphe/jarvis-patches#568",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T06:58:59Z",
+          "number": 654,
+          "title": "docs: FL Studio Mobile (com.imageline.FLM)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/654"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "FL Studio Mobile (com.imageline.FLM)",
+      "updated_at": "2026-12-04T06:23:01Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "id": "github:jarvismorphe/jarvis-patches#149",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:10:07Z",
+          "number": 660,
+          "title": "docs: MiXplorer Silver File Manager (com.mixplorer.silver)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/660"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
+      "updated_at": "2026-12-04T05:59:30Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "id": "github:jarvismorphe/jarvis-patches#147",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-04T07:12:15Z",
+          "number": 661,
+          "title": "docs: My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+          "url": "https://github.com/jarvismorphe/jarvis-patches/pull/661"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+      "updated_at": "2026-12-04T05:58:17Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/4",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -278,355 +469,174 @@
       ],
       "claim_signals": [
         {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-03-22T12:30:08Z",
+          "actor": "b3417",
+          "command": "/claim I have signed up and would like to claim this bounty.",
+          "created_at": "2026-06-14T16:48:15Z",
           "recent": false,
-          "url": "https://github.com/SharedStake/Contracts/issues/12#issuecomment-4106180816"
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/4#issuecomment-4702405541"
         },
         {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-03-28T00:02:13Z",
+          "actor": "Ollie520",
+          "command": "/claim #4",
+          "created_at": "2026-10-13T06:27:30Z",
           "recent": false,
-          "url": "https://github.com/SharedStake/Contracts/issues/12#issuecomment-4146018658"
-        }
-      ],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/SharedStake/Contracts/issues/12",
-      "id": "github:SharedStake/Contracts#12",
-      "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-05-21T18:20:04Z",
-          "number": 32,
-          "title": "[Bounty #12] Add solo staking",
-          "url": "https://github.com/SharedStake/Contracts/pull/32"
-        },
-        {
-          "created_at": "2026-03-23T06:15:05Z",
-          "number": 26,
-          "title": "[BOUNTY #12] \ud83c\udfaf Solo Staking Implementation - 32 ETH Direct Staking with SGT Bond",
-          "url": "https://github.com/SharedStake/Contracts/pull/26"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "32 ETH",
-        "2eth",
-        "32.1 ETH"
-      ],
-      "reward_usd_max": null,
-      "title": "[Minter] Add solo staking",
-      "updated_at": "2026-12-03T03:09:56Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/blitzcrieg1/agentmetry/issues/539",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/blitzcrieg1/agentmetry/issues/539",
-      "id": "github:blitzcrieg1/agentmetry#539",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "detection: entity-linked signal store plus first entity-joined rule (credential read bound to egress by file digest)",
-      "updated_at": "2026-12-03T07:18:17Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
-      "id": "github:tradermarketcap/tradermarketcap-open#159",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
-      "updated_at": "2026-12-03T06:48:14Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
-      "id": "github:SPLURT-Station/S.P.L.U.R.T-tg#1449",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[BOUNTY] Suggestion #1345",
-      "updated_at": "2026-12-03T05:09:45Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/valun-open/issues/26",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fitzss/valun-open/issues/26",
-      "id": "github:fitzss/valun-open#26",
-      "labels": [
-        "enhancement",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Bounty: 5 Credits] Differential Fuzzing (Drop 4 #1): Mandate & Note-Receipt Verifiers (Python vs JS Parity)",
-      "updated_at": "2026-12-03T03:53:18Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/valun-open/issues/27",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fitzss/valun-open/issues/27",
-      "id": "github:fitzss/valun-open#27",
-      "labels": [
-        "enhancement",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Bounty: 5 Credits] GitHub Action: Add `mode: claim-status` with Step Summary & Outputs",
-      "updated_at": "2026-12-03T03:52:01Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/stabilitydao/inception-contracts/issues/20",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/stabilitydao/inception-contracts/issues/20",
-      "id": "github:stabilitydao/inception-contracts#20",
-      "labels": [
-        "cross-chain",
-        "BOUNTY",
-        "core unit"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[1000 PROFIT] Bridge",
-      "updated_at": "2026-12-03T03:02:24Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Galxe/galxe-contracts/issues/3",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-03-27T21:01:07Z",
-          "recent": false,
-          "url": "https://github.com/Galxe/galxe-contracts/issues/3#issuecomment-4145240870"
-        },
-        {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-03-27T23:30:52Z",
-          "recent": false,
-          "url": "https://github.com/Galxe/galxe-contracts/issues/3#issuecomment-4145916952"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/Galxe/galxe-contracts/issues/3",
-      "id": "github:Galxe/galxe-contracts#3",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-03-27T21:15:19Z",
-          "number": 19,
-          "title": "feat: add gas-optimized versions of SpaceStationV2 and StarNFTV3",
-          "url": "https://github.com/Galxe/galxe-contracts/pull/19"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "bounty: Project Galaxy Core Contract Gas Optimizations",
-      "updated_at": "2026-12-03T02:56:57Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Opty-Fi/defi-adapters/issues/7",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-03-27T23:30:53Z",
-          "recent": false,
-          "url": "https://github.com/Opty-Fi/defi-adapters/issues/7#issuecomment-4145917032"
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/4#issuecomment-6139669523"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 3 open PRs explicitly reference the canonical issue."
+        "At least 22 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/Opty-Fi/defi-adapters/issues/7",
-      "id": "github:Opty-Fi/defi-adapters#7",
+      "discovered_url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/4",
+      "id": "github:warpspeedopen-source/warpspeed-bounties#4",
       "labels": [
-        "bounty"
+        "help wanted",
+        "bounty",
+        "expert",
+        "paid",
+        "open",
+        "nodejs",
+        "prisma",
+        "typescript",
+        "backend",
+        "API"
       ],
-      "matching_open_pr_count": 3,
+      "matching_open_pr_count": 22,
       "matching_open_prs": [
         {
-          "created_at": "2026-06-14T02:27:00Z",
-          "number": 29,
-          "title": "docs: add DeFi adapter review checklist",
-          "url": "https://github.com/Opty-Fi/defi-adapters/pull/29"
+          "created_at": "2026-11-25T19:34:01Z",
+          "number": 207,
+          "title": "feat: Email Threads API (#4)",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/207"
         },
         {
-          "created_at": "2026-03-21T14:34:43Z",
-          "number": 25,
-          "title": "[ShanaBoo] Sample Template for Bounty",
-          "url": "https://github.com/Opty-Fi/defi-adapters/pull/25"
+          "created_at": "2026-09-26T15:22:17Z",
+          "number": 189,
+          "title": "fix: solution for bounty issue #4 - GitHub Issue #4 in warpspeedopen-source/warpspeed-bounties",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/189"
         },
         {
-          "created_at": "2026-04-19T23:59:37Z",
-          "number": 27,
-          "title": "feat: Standardized ERC-4626 Convex Adapter with full test coverage",
-          "url": "https://github.com/Opty-Fi/defi-adapters/pull/27"
+          "created_at": "2026-10-10T16:44:25Z",
+          "number": 202,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/202"
+        },
+        {
+          "created_at": "2026-06-29T09:06:22Z",
+          "number": 101,
+          "title": "fix: issue #4",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/101"
+        },
+        {
+          "created_at": "2026-06-27T13:58:13Z",
+          "number": 88,
+          "title": "fix: issue #4",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/88"
+        },
+        {
+          "created_at": "2026-10-13T06:27:29Z",
+          "number": 203,
+          "title": "fix: resolve #4 - [warpspeedopen-source/warpspeed-bounties] [PAID BOUNTY - $75",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/203"
+        },
+        {
+          "created_at": "2026-09-09T03:59:07Z",
+          "number": 162,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/162"
+        },
+        {
+          "created_at": "2026-09-09T03:25:29Z",
+          "number": 160,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/160"
+        },
+        {
+          "created_at": "2026-09-09T02:46:21Z",
+          "number": 159,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/159"
+        },
+        {
+          "created_at": "2026-09-09T02:11:30Z",
+          "number": 158,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/158"
+        },
+        {
+          "created_at": "2026-09-09T00:45:30Z",
+          "number": 156,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/156"
+        },
+        {
+          "created_at": "2026-09-09T00:43:05Z",
+          "number": 155,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/155"
+        },
+        {
+          "created_at": "2026-09-09T00:10:29Z",
+          "number": 153,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/153"
+        },
+        {
+          "created_at": "2026-07-08T16:41:18Z",
+          "number": 106,
+          "title": "Fix #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/106"
+        },
+        {
+          "created_at": "2026-06-04T08:27:32Z",
+          "number": 44,
+          "title": "fix: #4 \u2014 Improved readme in README.md",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/44"
+        },
+        {
+          "created_at": "2026-05-29T00:01:20Z",
+          "number": 16,
+          "title": "Feat: implement Email Threads API for Issue #4",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/16"
+        },
+        {
+          "created_at": "2026-07-13T22:55:19Z",
+          "number": 110,
+          "title": "feat: add Email Threads API design and implementation (fixes #4)",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/110"
+        },
+        {
+          "created_at": "2026-06-05T04:38:20Z",
+          "number": 61,
+          "title": "[JARVIS] Solve issue #4: [PAID BOUNTY - $750] Email Threads API",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/61"
+        },
+        {
+          "created_at": "2026-11-30T19:51:35Z",
+          "number": 208,
+          "title": "Fix Email Threads API vulnerability - Fix XSS in email content rendering",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/208"
+        },
+        {
+          "created_at": "2026-11-30T20:04:22Z",
+          "number": 209,
+          "title": "Implement Email Threads API for Warpspeed Bounties",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/209"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "5000 USDC"
+        "$750"
       ],
-      "reward_usd_max": 5000.0,
-      "title": "Sample Template for Bounty",
-      "updated_at": "2026-12-03T03:06:26Z",
+      "reward_usd_max": 750.0,
+      "title": "[PAID BOUNTY - $750] Email Threads API",
+      "updated_at": "2026-12-04T04:12:10Z",
       "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -636,223 +646,447 @@
       ],
       "claim_signals": [
         {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-03-27T02:30:47Z",
+          "actor": "sidneisilvadev",
+          "command": "/try",
+          "created_at": "2026-03-27T07:09:40Z",
           "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139683908"
-        },
-        {
-          "actor": "rainlee",
-          "command": "/attempt #1",
-          "created_at": "2026-03-27T05:26:16Z",
-          "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140293256"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4140646165"
         },
         {
           "actor": "sidneisilvadev",
           "command": "/try",
-          "created_at": "2026-03-27T06:50:15Z",
+          "created_at": "2026-03-27T09:19:36Z",
           "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140572707"
-        },
-        {
-          "actor": "sidneisilvadev",
-          "command": "/try",
-          "created_at": "2026-03-27T07:17:21Z",
-          "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140672511"
-        },
-        {
-          "actor": "sidneisilvadev",
-          "command": "/try",
-          "created_at": "2026-03-27T09:29:23Z",
-          "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4141290671"
-        },
-        {
-          "actor": "sidneisilvadev",
-          "command": "/try",
-          "created_at": "2026-03-27T10:47:11Z",
-          "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4141739516"
-        },
-        {
-          "actor": "sidneisilvadev",
-          "command": "/try",
-          "created_at": "2026-03-28T04:02:11Z",
-          "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4146765241"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4141233207"
         },
         {
           "actor": "zhaog100",
           "command": "/attempt",
-          "created_at": "2026-03-29T13:01:18Z",
+          "created_at": "2026-03-27T09:30:09Z",
           "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150118081"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4141298298"
+        },
+        {
+          "actor": "sidneisilvadev",
+          "command": "/try",
+          "created_at": "2026-03-27T10:41:22Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4141709738"
         },
         {
           "actor": "denaev-dev",
           "command": "/attempt",
-          "created_at": "2026-03-29T15:01:48Z",
+          "created_at": "2026-03-29T15:03:16Z",
           "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150328605"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4150331229"
+        },
+        {
+          "actor": "chengyixu",
+          "command": "/attempt #4",
+          "created_at": "2026-03-29T15:28:46Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4150377394"
         },
         {
           "actor": "zhaog100",
           "command": "/attempt",
-          "created_at": "2026-03-30T05:32:18Z",
+          "created_at": "2026-03-30T06:02:06Z",
           "recent": false,
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4152344332"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4152480268"
+        },
+        {
+          "actor": "kovadev17",
+          "command": "/claim #4",
+          "created_at": "2026-04-13T09:15:19Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4235242096"
+        },
+        {
+          "actor": "Angelebeats",
+          "command": "/claim",
+          "created_at": "2026-04-13T23:57:48Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4240365917"
+        },
+        {
+          "actor": "yihangwu539-png",
+          "command": "/try",
+          "created_at": "2026-04-27T01:56:49Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4#issuecomment-4323695839"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 89 open PRs explicitly reference the canonical issue."
+        "At least 83 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
-      "id": "github:claude-builders-bounty/claude-builders-bounty#1",
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#4",
       "labels": [
         "bounty",
-        "skill",
-        "good first issue"
+        "agent"
       ],
-      "matching_open_pr_count": 89,
+      "matching_open_pr_count": 83,
       "matching_open_prs": [
         {
-          "created_at": "2026-11-30T13:56:26Z",
-          "number": 5332,
-          "title": "feat: CHANGELOG generator script (issue #1, \\)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5332"
+          "created_at": "2026-11-07T13:10:00Z",
+          "number": 5154,
+          "title": "feat(agent): implement claude-review PR reviewer sub-agent (closes #4, /claim #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5154"
         },
         {
-          "created_at": "2026-12-02T11:13:01Z",
-          "number": 5342,
-          "title": "Add Python changelog generator utility for issue #1",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5342"
+          "created_at": "2026-09-22T23:58:43Z",
+          "number": 4449,
+          "title": "Patch 4",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4449"
         },
         {
-          "created_at": "2026-11-30T20:27:57Z",
-          "number": 5337,
-          "title": "Add Claude Code PreToolUse Safety Hook - Issue #1",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5337"
+          "created_at": "2026-11-07T10:33:11Z",
+          "number": 5152,
+          "title": "fix: implement bounty #4 - PR review agent",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5152"
         },
         {
-          "created_at": "2026-11-30T08:12:07Z",
-          "number": 5328,
-          "title": "feat: add CHANGELOG generator script for issue #1",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5328"
+          "created_at": "2026-09-28T05:28:22Z",
+          "number": 4576,
+          "title": "fix: bounty #4 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4576"
         },
         {
-          "created_at": "2026-11-07T10:32:48Z",
-          "number": 5149,
-          "title": "fix: implement bounty #1 - structured CHANGELOG",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5149"
+          "created_at": "2026-09-28T06:54:17Z",
+          "number": 4581,
+          "title": "fix: bounty #4 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4581"
         },
         {
-          "created_at": "2026-11-13T05:23:56Z",
-          "number": 5214,
-          "title": "feat(skill): add changelog generator (fixes #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5214"
+          "created_at": "2026-11-21T09:27:22Z",
+          "number": 5268,
+          "title": "fix(#4): AGENT: PR reviewer with structured Markdown output",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5268"
         },
         {
-          "created_at": "2026-11-14T22:25:42Z",
-          "number": 5223,
-          "title": "[Bounty #1] Structured CHANGELOG generator (CLI + skill)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5223"
+          "created_at": "2026-11-19T12:00:57Z",
+          "number": 5255,
+          "title": "feat: PR reviewer CLI + GitHub Action workflow (bounty #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5255"
         },
         {
-          "created_at": "2026-09-28T05:38:40Z",
-          "number": 4578,
-          "title": "fix: bounty #1 delivery",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4578"
+          "created_at": "2026-11-26T12:26:52Z",
+          "number": 5316,
+          "title": "feat: add PR reviewer agent with structured Markdown output (#4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5316"
         },
         {
-          "created_at": "2026-11-23T06:26:06Z",
-          "number": 5278,
-          "title": "feat: generate structured CHANGELOG from git history (closes #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5278"
+          "created_at": "2026-11-18T19:27:13Z",
+          "number": 5235,
+          "title": "feat: PR reviewer agent CLI & GitHub Action (Fixes #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5235"
         },
         {
-          "created_at": "2026-11-26T02:25:04Z",
-          "number": 5303,
-          "title": "feat: generate-changelog skill \u2014 structured CHANGELOG from git history (#1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5303"
+          "created_at": "2026-11-26T07:36:08Z",
+          "number": 5309,
+          "title": "feat: claude-review \u2014 PR review agent, CLI + GitHub Action (bounty #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5309"
         },
         {
-          "created_at": "2026-10-25T19:34:03Z",
-          "number": 5055,
-          "title": "Add git history CHANGELOG generator (closes #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5055"
+          "created_at": "2026-11-21T21:10:01Z",
+          "number": 5275,
+          "title": "fix(#4): [BOUNTY $150] AGENT: PR reviewer with structured Markdown output",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5275"
         },
         {
-          "created_at": "2026-11-04T23:14:41Z",
-          "number": 5132,
-          "title": "Add structured changelog generator from git history (#1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5132"
+          "created_at": "2026-11-25T18:41:10Z",
+          "number": 5298,
+          "title": "feat: add claude-review PR reviewer sub-agent + GitHub Action (closes #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5298"
         },
         {
-          "created_at": "2026-10-24T17:26:52Z",
-          "number": 5033,
-          "title": "solution: structured changelog generator for bounty #1",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5033"
+          "created_at": "2026-11-05T01:23:13Z",
+          "number": 5137,
+          "title": "feat(agent): PR reviewer with structured Markdown output (closes #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5137"
         },
         {
-          "created_at": "2026-11-17T04:25:46Z",
-          "number": 5231,
-          "title": "feat(skill): implement changelog generator Claude skill & bash CLI (#1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5231"
+          "created_at": "2026-10-01T11:16:00Z",
+          "number": 4625,
+          "title": "feat: PR Review Sub-Agent (Issue #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4625"
         },
         {
-          "created_at": "2026-11-19T03:26:07Z",
-          "number": 5237,
-          "title": "feat(skill): structured CHANGELOG generator from git history (Fixes #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5237"
+          "created_at": "2026-09-27T06:47:11Z",
+          "number": 4552,
+          "title": "feat: complete bounty #4 (pr-review-agent)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4552"
         },
         {
-          "created_at": "2026-08-27T14:41:57Z",
-          "number": 3887,
-          "title": "Bounty 1 generate changelog",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3887"
+          "created_at": "2026-08-27T17:22:25Z",
+          "number": 3892,
+          "title": "Bounty 4 claude pr review agent",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3892"
         },
         {
-          "created_at": "2026-11-26T07:23:23Z",
-          "number": 5307,
-          "title": "feat: generate-changelog skill \u2014 structured CHANGELOG from git history (bounty #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5307"
+          "created_at": "2026-12-03T16:57:09Z",
+          "number": 5353,
+          "title": "AGENT: claude-review \u2014 PR reviewer sub-agent with structured Markdown output (issue #4, $150 bounty)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5353"
         },
         {
-          "created_at": "2026-11-18T19:26:26Z",
-          "number": 5232,
-          "title": "feat: /generate-changelog Claude Code skill & bash generator (Fixes #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5232"
+          "created_at": "2026-11-25T17:46:26Z",
+          "number": 5295,
+          "title": "feat: add claude-review PR reviewer sub-agent + GitHub Action (claude-builders-bounty#4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5295"
         },
         {
-          "created_at": "2026-11-23T06:43:35Z",
-          "number": 5280,
-          "title": "feat(skill): Generate a structured CHANGELOG from git history (Closes #1)",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5280"
+          "created_at": "2026-11-19T06:32:20Z",
+          "number": 5244,
+          "title": "feat(agent): Claude Code PR reviewer sub-agent CLI & GitHub Action (Fixes #4)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5244"
         },
         {
-          "created_at": "2026-11-21T21:07:16Z",
-          "number": 5273,
-          "title": "fix(#1): [BOUNTY $50] SKILL: structured CHANGELOG.md from git history",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5273"
+          "created_at": "2026-09-20T17:04:55Z",
+          "number": 4360,
+          "title": "feat: complete implementations for bounties #1, #2, #3, #4, and #5 (fixes #1, #2, #3, #4, #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4360"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$50"
+        "$150"
       ],
-      "reward_usd_max": 50.0,
-      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
-      "updated_at": "2026-12-03T04:44:09Z",
+      "reward_usd_max": 150.0,
+      "title": "[BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment",
+      "updated_at": "2026-12-04T04:38:24Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:31:03Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4139685332"
+        },
+        {
+          "actor": "sidneisilvadev",
+          "command": "/try",
+          "created_at": "2026-03-27T06:26:29Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4140492624"
+        },
+        {
+          "actor": "sidneisilvadev",
+          "command": "/try",
+          "created_at": "2026-03-27T07:07:32Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4140637038"
+        },
+        {
+          "actor": "sidneisilvadev",
+          "command": "/try",
+          "created_at": "2026-03-27T09:16:25Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4141216846"
+        },
+        {
+          "actor": "sidneisilvadev",
+          "command": "/try",
+          "created_at": "2026-03-27T10:39:59Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4141703232"
+        },
+        {
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:02:46Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4150330343"
+        },
+        {
+          "actor": "chengyixu",
+          "command": "/attempt #5",
+          "created_at": "2026-03-29T15:28:43Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4150377305"
+        },
+        {
+          "actor": "daletyler1737",
+          "command": "/attempt 5",
+          "created_at": "2026-03-30T05:39:47Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4152369600"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T06:02:02Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4152480056"
+        },
+        {
+          "actor": "yihangwu539-png",
+          "command": "/try",
+          "created_at": "2026-04-27T01:56:53Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4323696002"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 86 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#5",
+      "labels": [
+        "bounty",
+        "workflow"
+      ],
+      "matching_open_pr_count": 86,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-06T22:04:03Z",
+          "number": 5147,
+          "title": "fix: resolve issue #5 (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5147"
+        },
+        {
+          "created_at": "2026-11-25T18:43:22Z",
+          "number": 5299,
+          "title": "feat: add n8n weekly dev summary workflow (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5299"
+        },
+        {
+          "created_at": "2026-11-07T10:33:19Z",
+          "number": 5153,
+          "title": "fix: implement bounty #5 - weekly dev summary",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5153"
+        },
+        {
+          "created_at": "2026-09-28T04:02:57Z",
+          "number": 4574,
+          "title": "fix: bounty #5 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4574"
+        },
+        {
+          "created_at": "2026-09-28T07:03:42Z",
+          "number": 4582,
+          "title": "fix: bounty #5 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4582"
+        },
+        {
+          "created_at": "2026-12-03T16:02:22Z",
+          "number": 5351,
+          "title": "feat(workflow): n8n + Claude weekly dev summary (issue #5, $200 bounty)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5351"
+        },
+        {
+          "created_at": "2026-11-26T07:55:39Z",
+          "number": 5311,
+          "title": "feat: n8n weekly dev summary workflow (GitHub + Claude) (bounty #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5311"
+        },
+        {
+          "created_at": "2026-11-21T11:56:13Z",
+          "number": 5269,
+          "title": "fix(#5): WORKFLOW: n8n + Claude API automated weekly dev summary",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5269"
+        },
+        {
+          "created_at": "2026-11-25T18:34:41Z",
+          "number": 5297,
+          "title": "feat: add n8n weekly repo summary workflow (claude-builders-bounty#5 \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5297"
+        },
+        {
+          "created_at": "2026-11-18T19:27:27Z",
+          "number": 5236,
+          "title": "feat: n8n + Claude weekly GitHub narrative summary workflow (Fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5236"
+        },
+        {
+          "created_at": "2026-11-21T21:59:51Z",
+          "number": 5276,
+          "title": "fix(#5): [BOUNTY $200] WORKFLOW: n8n + Claude API weekly dev summary",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5276"
+        },
+        {
+          "created_at": "2026-11-05T02:15:19Z",
+          "number": 5138,
+          "title": "feat(workflow): n8n + Claude weekly dev summary (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5138"
+        },
+        {
+          "created_at": "2026-11-19T20:02:01Z",
+          "number": 5258,
+          "title": "feat(workflow): n8n + Claude automated weekly GitHub dev summary (Fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5258"
+        },
+        {
+          "created_at": "2026-11-17T03:12:58Z",
+          "number": 5230,
+          "title": "feat: resolve [BOUNTY $200] WORKFLOW: n8n + Claude Code \u2014 automated weekly (#5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5230"
+        },
+        {
+          "created_at": "2026-11-08T03:20:51Z",
+          "number": 5158,
+          "title": "Workflow: n8n + Claude Code automated weekly dev summary (Closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5158"
+        },
+        {
+          "created_at": "2026-11-21T11:57:28Z",
+          "number": 5271,
+          "title": "fix(#5): [BOUNTY $200] WORKFLOW: n8n + Claude Code \u2014 automated weekly dev summa",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5271"
+        },
+        {
+          "created_at": "2026-11-03T02:07:57Z",
+          "number": 5124,
+          "title": "feat(workflow): n8n + Claude weekly GitHub dev summary (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5124"
+        },
+        {
+          "created_at": "2026-10-01T11:13:59Z",
+          "number": 4624,
+          "title": "feat: n8n Weekly Summary Workflow (Issue #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4624"
+        },
+        {
+          "created_at": "2026-11-12T17:33:30Z",
+          "number": 5206,
+          "title": "feat(workflow): add n8n + Claude Code automated weekly dev summary (fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5206"
+        },
+        {
+          "created_at": "2026-11-19T06:33:29Z",
+          "number": 5245,
+          "title": "feat(workflow): automated weekly dev summary n8n workflow with Claude API (Fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5245"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$200"
+      ],
+      "reward_usd_max": 200.0,
+      "title": "[BOUNTY $200] WORKFLOW: n8n + Claude Code \u2014 automated weekly dev summary",
+      "updated_at": "2026-12-04T06:38:35Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-03T07:45:16.093669Z",
+  "generated_at": "2026-12-04T08:01:26.023814Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
