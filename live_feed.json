@@ -1,15 +1,15 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 1,
-    "manual_review": 10,
-    "pursue": 4,
-    "skip": 0
+    "hold": 0,
+    "manual_review": 13,
+    "pursue": 1,
+    "skip": 1
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+      "canonical_url": "https://github.com/SharedStake/Contracts/issues/12",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -20,38 +20,17 @@
       "claim_signals": [
         {
           "actor": "zhaog100",
-          "command": "/claim #2819",
-          "created_at": "2026-05-07T13:47:20Z",
+          "command": "/attempt",
+          "created_at": "2026-03-22T12:30:08Z",
           "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-4397675679"
+          "url": "https://github.com/SharedStake/Contracts/issues/12#issuecomment-4106180816"
         },
         {
-          "actor": "Skywalkingzulu1",
-          "command": "/claim",
-          "created_at": "2026-09-11T11:37:33Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-28T00:02:13Z",
           "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5633853530"
-        },
-        {
-          "actor": "Cid-oe",
-          "command": "/claim",
-          "created_at": "2026-09-14T10:49:53Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5662789721"
-        },
-        {
-          "actor": "TomerGamerTV",
-          "command": "/claim",
-          "created_at": "2026-09-14T11:46:44Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5663405324"
-        },
-        {
-          "actor": "TomerGamerTV",
-          "command": "/claim",
-          "created_at": "2026-09-14T17:05:25Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5667708487"
+          "url": "https://github.com/SharedStake/Contracts/issues/12#issuecomment-4146018658"
         }
       ],
       "closed_at": null,
@@ -59,225 +38,41 @@
       "decision_reasons": [
         "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
-      "id": "github:Scottcjn/rustchain-bounties#2819",
+      "discovered_url": "https://github.com/SharedStake/Contracts/issues/12",
+      "id": "github:SharedStake/Contracts#12",
       "labels": [
         "help wanted",
-        "bounty",
-        "security",
-        "claimed"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "133 RTC",
-        "200 RTC",
-        "100 RTC",
-        "50 RTC",
-        "25 RTC",
-        "1 RTC",
-        "$0.10 USD"
-      ],
-      "reward_usd_max": 0.1,
-      "title": "[BOUNTY] Red Team UTXO Implementation \u2014 Find Bugs, Earn RTC (33-133 RTC)",
-      "updated_at": "2026-12-04T17:33:05Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/alfrexo95/bounty-bot/issues/87",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/alfrexo95/bounty-bot/issues/87",
-      "id": "github:alfrexo95/bounty-bot#87",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$25 USD",
-        "$25"
-      ],
-      "reward_usd_max": 25.0,
-      "title": "\ud83e\ude99 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
-      "updated_at": "2026-12-04T16:46:39Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/alfrexo95/bounty-bot/issues/86",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/alfrexo95/bounty-bot/issues/86",
-      "id": "github:alfrexo95/bounty-bot#86",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$25 USD",
-        "$10",
-        "$25"
-      ],
-      "reward_usd_max": 25.0,
-      "title": "\ud83e\ude99 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
-      "updated_at": "2026-12-04T16:44:50Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
-      "id": "github:ejspeed-cmd/crash-bot#2",
-      "labels": [
-        "enhancement",
-        "bets",
         "bounty"
       ],
-      "matching_open_pr_count": 1,
+      "matching_open_pr_count": 2,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-04T19:07:14Z",
-          "number": 6,
-          "title": "WIP: add disabled-by-default live betting safeguards for issue #2",
-          "url": "https://github.com/ejspeed-cmd/crash-bot/pull/6"
+          "created_at": "2026-05-21T18:20:04Z",
+          "number": 32,
+          "title": "[Bounty #12] Add solo staking",
+          "url": "https://github.com/SharedStake/Contracts/pull/32"
+        },
+        {
+          "created_at": "2026-03-23T06:15:05Z",
+          "number": 26,
+          "title": "[BOUNTY #12] \ud83c\udfaf Solo Staking Implementation - 32 ETH Direct Staking with SGT Bond",
+          "url": "https://github.com/SharedStake/Contracts/pull/26"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$0"
+        "32 ETH",
+        "2eth",
+        "32.1 ETH"
       ],
-      "reward_usd_max": 0.0,
-      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
-      "updated_at": "2026-12-04T19:03:28Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4343",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "scienceguy",
-          "command": "/claim",
-          "created_at": "2026-12-04T16:46:38Z",
-          "recent": true,
-          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4343#issuecomment-7417938331"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4343",
-      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4343",
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "$25 USD",
-        "$25"
-      ],
-      "reward_usd_max": 25.0,
-      "title": "[Bounty] \ud83e\ude99 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
-      "updated_at": "2026-12-04T16:46:38Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "2lll5",
-          "command": "/try",
-          "created_at": "2026-12-04T19:14:19Z",
-          "recent": true,
-          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6210#issuecomment-7421580833"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
-      "id": "github:Ikalus1988/MisakaNet#6210",
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[Bounty] Answer the 3 linked question(s)",
-      "updated_at": "2026-12-04T19:29:45Z",
+      "title": "[Minter] Add solo staking",
+      "updated_at": "2026-12-05T07:01:11Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -291,10 +86,10 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
-      "id": "github:Ikalus1988/MisakaNet#6211",
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
+      "id": "github:jarvismorphe/jarvis-patches#146",
       "labels": [
-        "ready",
+        "request-feed",
         "bounty"
       ],
       "matching_open_pr_count": 0,
@@ -302,13 +97,13 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "updated_at": "2026-12-04T19:09:59Z",
+      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
+      "updated_at": "2026-12-05T07:47:33Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -322,10 +117,10 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
-      "id": "github:Ikalus1988/MisakaNet#6212",
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "id": "github:jarvismorphe/jarvis-patches#147",
       "labels": [
-        "ready",
+        "request-feed",
         "bounty"
       ],
       "matching_open_pr_count": 0,
@@ -333,8 +128,101 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "updated_at": "2026-12-04T19:09:55Z",
+      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+      "updated_at": "2026-12-05T07:47:32Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "id": "github:jarvismorphe/jarvis-patches#149",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
+      "updated_at": "2026-12-05T07:47:30Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
+      "id": "github:jarvismorphe/jarvis-patches#435",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
+      "updated_at": "2026-12-05T07:43:25Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "id": "github:jarvismorphe/jarvis-patches#445",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
+      "updated_at": "2026-12-05T07:43:16Z",
       "verification_confidence": "medium"
     },
     {
@@ -367,38 +255,7 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
-      "updated_at": "2026-12-04T19:09:51Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/vm/issues/1",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/vm/issues/1",
-      "id": "github:hanzoai/vm#1",
-      "labels": [
-        "bounty",
-        "intern"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Intern] MicroVM cold-boot vs checkpoint-restore benchmark & smoke harness",
-      "updated_at": "2026-12-04T18:15:31Z",
+      "updated_at": "2026-12-05T07:42:36Z",
       "verification_confidence": "medium"
     },
     {
@@ -421,7 +278,9 @@
       "id": "github:jarvismorphe/jarvis-patches#525",
       "labels": [
         "request-feed",
-        "bounty"
+        "bounty",
+        "ai-patch-ran",
+        "ai-patch"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
@@ -429,7 +288,7 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
-      "updated_at": "2026-12-04T18:09:09Z",
+      "updated_at": "2026-12-05T07:42:08Z",
       "verification_confidence": "medium"
     },
     {
@@ -452,7 +311,9 @@
       "id": "github:jarvismorphe/jarvis-patches#551",
       "labels": [
         "request-feed",
-        "bounty"
+        "bounty",
+        "ai-patch-ran",
+        "ai-patch"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
@@ -460,7 +321,69 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "Geometry Dash (com.robtopx.geometryjump)",
-      "updated_at": "2026-12-04T18:08:58Z",
+      "updated_at": "2026-12-05T07:41:46Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "id": "github:jarvismorphe/jarvis-patches#568",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "FL Studio Mobile (com.imageline.FLM)",
+      "updated_at": "2026-12-05T07:41:32Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "id": "github:jarvismorphe/jarvis-patches#569",
+      "labels": [
+        "request-feed",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Slay the Spire (com.humble.SlayTheSpire)",
+      "updated_at": "2026-12-05T07:41:31Z",
       "verification_confidence": "medium"
     },
     {
@@ -483,7 +406,9 @@
       "id": "github:jarvismorphe/jarvis-patches#570",
       "labels": [
         "request-feed",
-        "bounty"
+        "bounty",
+        "ai-patch-ran",
+        "ai-patch"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
@@ -491,12 +416,12 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "Balatro (com.playstack.balatro.android)",
-      "updated_at": "2026-12-04T18:05:57Z",
+      "updated_at": "2026-12-05T07:41:30Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "canonical_url": "https://github.com/stabilitydao/inception-contracts/issues/20",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -510,24 +435,77 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
-      "id": "github:jarvismorphe/jarvis-patches#147",
+      "discovered_url": "https://github.com/stabilitydao/inception-contracts/issues/20",
+      "id": "github:stabilitydao/inception-contracts#20",
       "labels": [
-        "request-feed",
+        "cross-chain",
+        "BOUNTY",
+        "core unit"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[1000 PROFIT] Bridge",
+      "updated_at": "2026-12-05T07:01:12Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Galxe/galxe-contracts/issues/3",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T21:01:07Z",
+          "recent": false,
+          "url": "https://github.com/Galxe/galxe-contracts/issues/3#issuecomment-4145240870"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T23:30:52Z",
+          "recent": false,
+          "url": "https://github.com/Galxe/galxe-contracts/issues/3#issuecomment-4145916952"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Galxe/galxe-contracts/issues/3",
+      "id": "github:Galxe/galxe-contracts#3",
+      "labels": [
         "bounty"
       ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-03-27T21:15:19Z",
+          "number": 19,
+          "title": "feat: add gas-optimized versions of SpaceStationV2 and StarNFTV3",
+          "url": "https://github.com/Galxe/galxe-contracts/pull/19"
+        }
+      ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
-      "updated_at": "2026-12-04T18:03:11Z",
+      "title": "bounty: Project Galaxy Core Contract Gas Optimizations",
+      "updated_at": "2026-12-05T07:00:08Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/stashapp/stash/issues/13",
+      "canonical_url": "https://github.com/copperheadhq/copperhead/issues/66",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -535,30 +513,141 @@
         "PR competition is a lower bound based on explicit issue references.",
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "claim_signals": [],
+      "claim_signals": [
+        {
+          "actor": "johneapen80",
+          "command": "/claim",
+          "created_at": "2026-07-26T15:34:28Z",
+          "recent": false,
+          "url": "https://github.com/copperheadhq/copperhead/issues/66#issuecomment-5084154941"
+        },
+        {
+          "actor": "Ollie520",
+          "command": "/claim #66",
+          "created_at": "2026-10-12T20:04:33Z",
+          "recent": false,
+          "url": "https://github.com/copperheadhq/copperhead/issues/66#issuecomment-6131710902"
+        }
+      ],
       "closed_at": null,
-      "decision": "manual_review",
+      "decision": "skip",
       "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
+        "At least 15 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/stashapp/stash/issues/13",
-      "id": "github:stashapp/stash#13",
+      "discovered_url": "https://github.com/copperheadhq/copperhead/issues/66",
+      "id": "github:copperheadhq/copperhead#66",
       "labels": [
-        "bounty",
-        "feature request"
+        "enhancement",
+        "help wanted",
+        "area:pipeline",
+        "area:observability",
+        "bounty"
       ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
+      "matching_open_pr_count": 15,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-30T19:22:24Z",
+          "number": 520,
+          "title": "Fix `copperhead create` E2E: input validation + idempotency guard (issue #66)",
+          "url": "https://github.com/copperheadhq/copperhead/pull/520"
+        },
+        {
+          "created_at": "2026-11-29T05:24:19Z",
+          "number": 517,
+          "title": "test(create): add 8-stage E2E pipeline and failure-gate coverage (#66)",
+          "url": "https://github.com/copperheadhq/copperhead/pull/517"
+        },
+        {
+          "created_at": "2026-10-29T08:41:30Z",
+          "number": 454,
+          "title": "test(create): add end-to-end 8-stage coverage + findings (#66)",
+          "url": "https://github.com/copperheadhq/copperhead/pull/454"
+        },
+        {
+          "created_at": "2026-10-28T03:52:12Z",
+          "number": 448,
+          "title": "fix(create): add cache-miss enforcement and e2e coverage for issue #66",
+          "url": "https://github.com/copperheadhq/copperhead/pull/448"
+        },
+        {
+          "created_at": "2026-10-12T20:04:32Z",
+          "number": 371,
+          "title": "fix: resolve #66 - [copperheadhq/copperhead] Bounty: end-to-end test copperhead",
+          "url": "https://github.com/copperheadhq/copperhead/pull/371"
+        },
+        {
+          "created_at": "2026-09-30T19:11:15Z",
+          "number": 350,
+          "title": "test: end-to-end coverage for the 8-stage create pipeline (fixes #66)",
+          "url": "https://github.com/copperheadhq/copperhead/pull/350"
+        },
+        {
+          "created_at": "2026-10-18T08:09:34Z",
+          "number": 400,
+          "title": "feat: address #66 - Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
+          "url": "https://github.com/copperheadhq/copperhead/pull/400"
+        },
+        {
+          "created_at": "2026-11-30T17:07:08Z",
+          "number": 519,
+          "title": "Fix: Add input validation for copperhead create command",
+          "url": "https://github.com/copperheadhq/copperhead/pull/519"
+        },
+        {
+          "created_at": "2026-10-13T08:27:09Z",
+          "number": 373,
+          "title": "fix: solution for bounty issue #66 - Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
+          "url": "https://github.com/copperheadhq/copperhead/pull/373"
+        },
+        {
+          "created_at": "2026-10-25T16:23:34Z",
+          "number": 441,
+          "title": "fix: Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
+          "url": "https://github.com/copperheadhq/copperhead/pull/441"
+        },
+        {
+          "created_at": "2026-09-08T09:56:30Z",
+          "number": 284,
+          "title": "test: add deterministic create pipeline end-to-end replay",
+          "url": "https://github.com/copperheadhq/copperhead/pull/284"
+        },
+        {
+          "created_at": "2026-08-06T21:08:31Z",
+          "number": 189,
+          "title": "test(create): add end-to-end bounty coverage",
+          "url": "https://github.com/copperheadhq/copperhead/pull/189"
+        },
+        {
+          "created_at": "2026-10-05T13:09:48Z",
+          "number": 360,
+          "title": "test: add gated create end-to-end coverage",
+          "url": "https://github.com/copperheadhq/copperhead/pull/360"
+        },
+        {
+          "created_at": "2026-09-26T16:43:04Z",
+          "number": 339,
+          "title": "test: end-to-end test for `copperhead create` (brief \u2192 clean full run) + findings report",
+          "url": "https://github.com/copperheadhq/copperhead/pull/339"
+        },
+        {
+          "created_at": "2026-10-09T02:30:00Z",
+          "number": 365,
+          "title": "Fix observed create pipeline gates and export validation",
+          "url": "https://github.com/copperheadhq/copperhead/pull/365"
+        }
+      ],
       "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Scene upload from UI",
-      "updated_at": "2026-12-04T17:09:11Z",
-      "verification_confidence": "medium"
+      "reward_mentions": [
+        "$50 USD"
+      ],
+      "reward_usd_max": 50.0,
+      "title": "Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
+      "updated_at": "2026-12-05T06:30:42Z",
+      "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-04T20:58:08.144202Z",
+  "generated_at": "2026-12-05T07:59:33.299767Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
