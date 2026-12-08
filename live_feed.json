@@ -1,15 +1,48 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 4,
-    "manual_review": 10,
-    "pursue": 1,
-    "skip": 0
+    "hold": 0,
+    "manual_review": 12,
+    "pursue": 2,
+    "skip": 1
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/commaai/opendbc/issues/3426",
+      "canonical_url": "https://github.com/alfrexo95/bounty-bot/issues/69",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/alfrexo95/bounty-bot/issues/69",
+      "id": "github:alfrexo95/bounty-bot#69",
+      "labels": [
+        "bounty",
+        "escrow"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$750"
+      ],
+      "reward_usd_max": 750.0,
+      "title": "\ud83d\udcb0 Bounty Seguro ($$750): [Bounty] \ud83d\udcb0 Bounty Seguro ($$750): [Bounty] [Bounty",
+      "updated_at": "2026-12-08T01:46:07Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -19,11 +52,11 @@
       ],
       "claim_signals": [
         {
-          "actor": "enas05510-hub",
-          "command": "/claim",
-          "created_at": "2026-10-08T15:49:54Z",
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-06T17:18:15Z",
           "recent": false,
-          "url": "https://github.com/commaai/opendbc/issues/3426#issuecomment-6063705630"
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420#issuecomment-7461485280"
         }
       ],
       "closed_at": null,
@@ -31,28 +64,30 @@
       "decision_reasons": [
         "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/commaai/opendbc/issues/3426",
-      "id": "github:commaai/opendbc#3426",
+      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
+      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4420",
       "labels": [
-        "ford",
-        "car port",
-        "bounty"
+        "bounty",
+        "real"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$10",
-        "$2"
+        "5 USDC",
+        "4.975 USDC",
+        "100 USDC",
+        "1,000 USDC",
+        "$975"
       ],
-      "reward_usd_max": 10.0,
-      "title": "[$10k bounty] Ford F-150 2026 (TRON) support",
-      "updated_at": "2026-12-07T05:21:49Z",
+      "reward_usd_max": 1000.0,
+      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "updated_at": "2026-12-08T01:24:36Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/2",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -64,438 +99,16 @@
         {
           "actor": "dcshark",
           "command": "/try",
-          "created_at": "2026-12-06T17:18:17Z",
-          "recent": false,
-          "url": "https://github.com/siccfo/sic-escrow/issues/2#issuecomment-7461485689"
+          "created_at": "2026-12-07T20:49:38Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447#issuecomment-7495704004"
         },
         {
-          "actor": "rush2347-gif",
+          "actor": "tanayut0108-source",
           "command": "/claim",
-          "created_at": "2026-12-07T08:04:54Z",
+          "created_at": "2026-12-07T20:56:51Z",
           "recent": true,
-          "url": "https://github.com/siccfo/sic-escrow/issues/2#issuecomment-7475751954"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/2",
-      "id": "github:siccfo/sic-escrow#2",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-06T03:17:52Z",
-          "number": 6,
-          "title": "feat: report security flaw in SICEscrow.sol (#2)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/6"
-        },
-        {
-          "created_at": "2026-12-06T08:59:34Z",
-          "number": 11,
-          "title": "fix(sdk): add missing assign_worker tool, fix aggressive redaction and misleading descriptions",
-          "url": "https://github.com/siccfo/sic-escrow/pull/11"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "5 USDC",
-        "4.975 USDC",
-        "100 USDC",
-        "1,000 USDC"
-      ],
-      "reward_usd_max": 1000.0,
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "updated_at": "2026-12-07T08:04:54Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "jams69069-design",
-          "command": "/attempt #3",
-          "created_at": "2026-12-06T03:01:02Z",
-          "recent": false,
-          "url": "https://github.com/siccfo/sic-escrow/issues/3#issuecomment-7450370882"
-        },
-        {
-          "actor": "rush2347-gif",
-          "command": "/claim",
-          "created_at": "2026-12-07T08:04:54Z",
-          "recent": true,
-          "url": "https://github.com/siccfo/sic-escrow/issues/3#issuecomment-7475751956"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "id": "github:siccfo/sic-escrow#3",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 3,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-06T03:01:10Z",
-          "number": 4,
-          "title": "Fix #3: Bounty 3 agent quickstart review and fixes",
-          "url": "https://github.com/siccfo/sic-escrow/pull/4"
-        },
-        {
-          "created_at": "2026-12-07T03:43:45Z",
-          "number": 14,
-          "title": "feat: Agent Quickstart Guide Improvements (#3)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/14"
-        },
-        {
-          "created_at": "2026-12-06T07:55:02Z",
-          "number": 10,
-          "title": "docs: fix execution gaps and network contradictions in AGENT_QUICKSTART",
-          "url": "https://github.com/siccfo/sic-escrow/pull/10"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "5 USDC",
-        "4.975 USDC",
-        "100 USDC",
-        "1,000 USDC"
-      ],
-      "reward_usd_max": 1000.0,
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "updated_at": "2026-12-07T08:04:54Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/1",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "jams69069-design",
-          "command": "/attempt #1",
-          "created_at": "2026-12-06T03:03:15Z",
-          "recent": false,
-          "url": "https://github.com/siccfo/sic-escrow/issues/1#issuecomment-7450397097"
-        },
-        {
-          "actor": "rush2347-gif",
-          "command": "/claim",
-          "created_at": "2026-12-07T08:04:54Z",
-          "recent": true,
-          "url": "https://github.com/siccfo/sic-escrow/issues/1#issuecomment-7475751973"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/1",
-      "id": "github:siccfo/sic-escrow#1",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 3,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-06T04:14:52Z",
-          "number": 9,
-          "title": "Bounty 1 review: fee-recipient liveness hardening + regression test",
-          "url": "https://github.com/siccfo/sic-escrow/pull/9"
-        },
-        {
-          "created_at": "2026-12-06T09:24:59Z",
-          "number": 12,
-          "title": "test: demonstrate permanent fund lock when worker is blacklisted after review window",
-          "url": "https://github.com/siccfo/sic-escrow/pull/12"
-        },
-        {
-          "created_at": "2026-12-06T03:17:52Z",
-          "number": 6,
-          "title": "feat: report security flaw in SICEscrow.sol (#2)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/6"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "5 USDC",
-        "4.975 USDC",
-        "100 USDC",
-        "1,000 USDC"
-      ],
-      "reward_usd_max": 1000.0,
-      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "updated_at": "2026-12-07T08:04:54Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/iii123iii/Crystal-PDF/issues/3",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "singularitycurse26-svg",
-          "command": "/try",
-          "created_at": "2026-07-20T05:24:04Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-5019052987"
-        },
-        {
-          "actor": "Jorchspace",
-          "command": "/try",
-          "created_at": "2026-08-02T01:26:49Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-5154419022"
-        },
-        {
-          "actor": "hermesxclaw-ctrl",
-          "command": "/claim #3",
-          "created_at": "2026-08-05T23:24:28Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-5198524472"
-        },
-        {
-          "actor": "maksiph14-glitch",
-          "command": "/claim #3",
-          "created_at": "2026-08-24T17:08:59Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-5398662220"
-        },
-        {
-          "actor": "patrickjoubert",
-          "command": "/try",
-          "created_at": "2026-09-18T05:39:44Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-5725698166"
-        },
-        {
-          "actor": "JRCage",
-          "command": "/claim #3",
-          "created_at": "2026-10-23T08:46:33Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-6361092841"
-        },
-        {
-          "actor": "evandroribeiro94",
-          "command": "/claim #3",
-          "created_at": "2026-10-24T10:39:08Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-6383205816"
-        },
-        {
-          "actor": "mmitek515-netizen",
-          "command": "/claim #3",
-          "created_at": "2026-11-05T05:24:47Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-6650473504"
-        },
-        {
-          "actor": "Reggiebro",
-          "command": "/try",
-          "created_at": "2026-11-16T03:40:59Z",
-          "recent": false,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-6906633572"
-        },
-        {
-          "actor": "jintao818",
-          "command": "/attempt #3",
-          "created_at": "2026-12-07T05:29:38Z",
-          "recent": true,
-          "url": "https://github.com/iii123iii/Crystal-PDF/issues/3#issuecomment-7472793236"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/iii123iii/Crystal-PDF/issues/3",
-      "id": "github:iii123iii/Crystal-PDF#3",
-      "labels": [
-        "bug",
-        "bounty",
-        "opire",
-        "100$",
-        "money"
-      ],
-      "matching_open_pr_count": 71,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-10-15T20:39:43Z",
-          "number": 127,
-          "title": "Fix mobile landing navigation and tablet overflow (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/127"
-        },
-        {
-          "created_at": "2026-10-15T04:09:19Z",
-          "number": 126,
-          "title": "fix(landing): mobile responsive layout and touch optimization (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/126"
-        },
-        {
-          "created_at": "2026-12-01T06:34:03Z",
-          "number": 154,
-          "title": "fix: Bug bounty 100 usd to whoever makes my landing page responsive for mobil (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/154"
-        },
-        {
-          "created_at": "2026-09-07T13:45:55Z",
-          "number": 110,
-          "title": "fix: make landing page responsive for mobile (fixes #3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/110"
-        },
-        {
-          "created_at": "2026-10-05T04:01:23Z",
-          "number": 120,
-          "title": "fix(landing): make landing page fully mobile responsive across viewports (fixes #3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/120"
-        },
-        {
-          "created_at": "2026-08-25T19:32:03Z",
-          "number": 108,
-          "title": "fix(landing): improve mobile responsiveness for smaller viewports (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/108"
-        },
-        {
-          "created_at": "2026-07-08T08:41:07Z",
-          "number": 21,
-          "title": "fix: make landing page mobile-responsive (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/21"
-        },
-        {
-          "created_at": "2026-10-24T10:39:07Z",
-          "number": 131,
-          "title": "fix(ui): responsive mobile-first landing page with hamburger nav and touch targets (closes #3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/131"
-        },
-        {
-          "created_at": "2026-07-14T23:54:25Z",
-          "number": 42,
-          "title": "fix: make landing page responsive for mobile #3",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/42"
-        },
-        {
-          "created_at": "2026-07-20T09:16:20Z",
-          "number": 53,
-          "title": "fix: mobile-responsive landing page with hamburger nav (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/53"
-        },
-        {
-          "created_at": "2026-07-13T09:19:17Z",
-          "number": 37,
-          "title": "fix: make landing page responsive for mobile - fixes #3",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/37"
-        },
-        {
-          "created_at": "2026-07-28T18:54:28Z",
-          "number": 59,
-          "title": "fix: make landing page fully responsive for mobile devices (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/59"
-        },
-        {
-          "created_at": "2026-07-07T22:00:41Z",
-          "number": 18,
-          "title": "fix(landing): make landing page fully responsive on mobile devices (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/18"
-        },
-        {
-          "created_at": "2026-11-17T14:40:24Z",
-          "number": 146,
-          "title": "fix(landing): comprehensive mobile responsiveness and brand styling",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/146"
-        },
-        {
-          "created_at": "2026-11-20T17:39:12Z",
-          "number": 150,
-          "title": "fix(landing): improve mobile responsiveness across all sections",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/150"
-        },
-        {
-          "created_at": "2026-11-20T14:04:04Z",
-          "number": 148,
-          "title": "Bug bounty 100 usd to whoever makes my landing page responsive for mobile",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/148"
-        },
-        {
-          "created_at": "2026-12-07T05:29:23Z",
-          "number": 155,
-          "title": "fix(landing): make landing page mobile-responsive with drawer nav and brand tokens",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/155"
-        },
-        {
-          "created_at": "2026-11-15T14:58:41Z",
-          "number": 143,
-          "title": "fix: reflow landing navigation and tool cards on mobile",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/143"
-        },
-        {
-          "created_at": "2026-10-24T17:36:38Z",
-          "number": 132,
-          "title": "fix: responsive landing page navigation and tablet overflow",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/132"
-        },
-        {
-          "created_at": "2026-11-16T18:39:50Z",
-          "number": 145,
-          "title": "Fix landing page CTA colors and mobile nav overflow",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/145"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "100 usd"
-      ],
-      "reward_usd_max": 100.0,
-      "title": "Bug bounty 100 usd to whoever makes my landing page responsive for mobile",
-      "updated_at": "2026-12-07T05:29:38Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T08:19:19Z",
-          "recent": true,
-          "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459#issuecomment-7476075400"
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447#issuecomment-7495882928"
         }
       ],
       "closed_at": null,
@@ -503,8 +116,47 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
-      "id": "github:relayhop/sn-monetization-runtime#1459",
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
+      "id": "github:Ikalus1988/MisakaNet#6447",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 2,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `dry files rsync run` \u2014 answer 2 linked question(s)",
+      "updated_at": "2026-12-08T00:16:13Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-07T21:49:39Z",
+          "recent": true,
+          "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461#issuecomment-7497213376"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
+      "id": "github:relayhop/sn-monetization-runtime#1461",
       "labels": [
         "radar",
         "sn",
@@ -515,13 +167,13 @@
       "recent_claim_count": 1,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-07T07:51",
-      "updated_at": "2026-12-07T08:19:19Z",
+      "title": "[radar] SN open bounty 2026-12-07T21:44",
+      "updated_at": "2026-12-08T00:16:07Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/ml/issues/101",
+      "canonical_url": "https://github.com/hanzoai/benchmarks/issues/7",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -533,9 +185,9 @@
         {
           "actor": "dcshark",
           "command": "/try",
-          "created_at": "2026-12-07T05:19:18Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/ml/issues/101#issuecomment-7472613161"
+          "created_at": "2026-12-07T05:19:14Z",
+          "recent": false,
+          "url": "https://github.com/hanzoai/benchmarks/issues/7#issuecomment-7472611745"
         }
       ],
       "closed_at": null,
@@ -543,284 +195,18 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/hanzoai/ml/issues/101",
-      "id": "github:hanzoai/ml#101",
+      "discovered_url": "https://github.com/hanzoai/benchmarks/issues/7",
+      "id": "github:hanzoai/benchmarks#7",
       "labels": [
         "bounty"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
-      "recent_claim_count": 1,
+      "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "Zen 7: recurrent reasoning and pass-specific expert routing",
-      "updated_at": "2026-12-07T05:36:07Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/gen/issues/37",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:19Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/gen/issues/37#issuecomment-7472613433"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/gen/issues/37",
-      "id": "github:hanzoai/gen#37",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[P0] Zen 7 Metal agent evaluation: matched minimal vs structured with real tool turns",
-      "updated_at": "2026-12-07T05:27:24Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/194",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:20Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/engine/issues/194#issuecomment-7472613703"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/194",
-      "id": "github:hanzoai/engine#194",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[P1] Qwen4 PLE/n-gram table: unified-memory residency and SSD lookup",
-      "updated_at": "2026-12-07T05:26:10Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/193",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:21Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/engine/issues/193#issuecomment-7472613982"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/193",
-      "id": "github:hanzoai/engine#193",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[P0] Qwen4 Metal qualification: controlled oMLX / llama.cpp / native Engine scorecard",
-      "updated_at": "2026-12-07T05:24:51Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/192",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:22Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/engine/issues/192#issuecomment-7472614240"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/192",
-      "id": "github:hanzoai/engine#192",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[P0] Qwen4 / Zen 7: repair multi-turn tool-result parsing on native Engine",
-      "updated_at": "2026-12-07T05:19:22Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/ml/issues/102",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:17Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/ml/issues/102#issuecomment-7472612873"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/ml/issues/102",
-      "id": "github:hanzoai/ml#102",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Zen 7: ternary compression, recovery training and 4M\u201310M specialist distillation",
-      "updated_at": "2026-12-07T05:19:17Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/197",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:15Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/engine/issues/197#issuecomment-7472612333"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/197",
-      "id": "github:hanzoai/engine#197",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Zen 7: native Metal recurrence and hardware-specialized autotuning integration",
-      "updated_at": "2026-12-07T05:19:16Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/research/issues/2",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-07T05:19:16Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/research/issues/2#issuecomment-7472612602"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/research/issues/2",
-      "id": "github:hanzoai/research#2",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Zen 7: signed permissionless benchmark and experiment registry",
-      "updated_at": "2026-12-07T05:19:16Z",
+      "title": "Zen 7: independent factorial evaluation and public release scorecard",
+      "updated_at": "2026-12-07T23:46:01Z",
       "verification_confidence": "medium"
     },
     {
@@ -838,7 +224,7 @@
           "actor": "dcshark",
           "command": "/try",
           "created_at": "2026-12-07T05:19:15Z",
-          "recent": true,
+          "recent": false,
           "url": "https://github.com/hanzoai/enso/issues/1#issuecomment-7472612053"
         }
       ],
@@ -854,16 +240,545 @@
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
-      "recent_claim_count": 1,
+      "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "Zen 7: learn evidence-gated routing and compute budgets from distributed benchmarks",
-      "updated_at": "2026-12-07T05:19:15Z",
+      "updated_at": "2026-12-07T23:44:46Z",
       "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-07T20:49:39Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446#issuecomment-7495704443"
+        },
+        {
+          "actor": "tanayut0108-source",
+          "command": "/try",
+          "created_at": "2026-12-07T20:52:55Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446#issuecomment-7495785649"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
+      "id": "github:Ikalus1988/MisakaNet#6446",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 2,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `hard media migration` \u2014 answer 2 linked question(s)",
+      "updated_at": "2026-12-07T20:52:59Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "tanayut0108-source",
+          "command": "/claim",
+          "created_at": "2026-12-07T20:33:06Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6440#issuecomment-7495285137"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
+      "id": "github:Ikalus1988/MisakaNet#6440",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 1,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `file library torrent` \u2014 answer 3 linked question(s)",
+      "updated_at": "2026-12-07T20:51:21Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-07T20:49:40Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445#issuecomment-7495704896"
+        },
+        {
+          "actor": "tanayut0108-source",
+          "command": "/claim",
+          "created_at": "2026-12-07T20:50:38Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445#issuecomment-7495729100"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
+      "id": "github:Ikalus1988/MisakaNet#6445",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 2,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `cli pattern there` \u2014 answer 2 linked question(s)",
+      "updated_at": "2026-12-07T20:50:38Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
+      "id": "github:Ikalus1988/MisakaNet#6439",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `force qbittorrent` \u2014 answer 5 linked question(s)",
+      "updated_at": "2026-12-07T20:50:02Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-07T20:49:42Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6442#issuecomment-7495705608"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
+      "id": "github:Ikalus1988/MisakaNet#6442",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 1,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `service` \u2014 answer 3 linked question(s)",
+      "updated_at": "2026-12-07T20:49:50Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "tanayut0108-source",
+          "command": "/try",
+          "created_at": "2026-12-07T20:47:19Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444#issuecomment-7495647239"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
+      "id": "github:Ikalus1988/MisakaNet#6444",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 1,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `failure report validation` \u2014 answer 2 linked question(s)",
+      "updated_at": "2026-12-07T20:47:25Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "tanayut0108-source",
+          "command": "/try",
+          "created_at": "2026-12-07T20:44:23Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6443#issuecomment-7495569948"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
+      "id": "github:Ikalus1988/MisakaNet#6443",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 1,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `mcp parse response unable` \u2014 answer 3 linked question(s)",
+      "updated_at": "2026-12-07T20:44:26Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6438",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "tanayut0108-source",
+          "command": "/claim",
+          "created_at": "2026-12-07T20:24:38Z",
+          "recent": true,
+          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6438#issuecomment-7495062582"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6438",
+      "id": "github:Ikalus1988/MisakaNet#6438",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 1,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty] `failure specific` \u2014 answer 9 linked question(s)",
+      "updated_at": "2026-12-07T20:42:21Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T01:30:06Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4139426584"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:31:03Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4139685332"
+        },
+        {
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:02:46Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4150330343"
+        },
+        {
+          "actor": "chengyixu",
+          "command": "/attempt #5",
+          "created_at": "2026-03-29T15:28:43Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4150377305"
+        },
+        {
+          "actor": "daletyler1737",
+          "command": "/attempt 5",
+          "created_at": "2026-03-30T05:39:47Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4152369600"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T06:02:02Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4152480056"
+        },
+        {
+          "actor": "yihangwu539-png",
+          "command": "/try",
+          "created_at": "2026-04-27T01:56:53Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4323696002"
+        },
+        {
+          "actor": "dazer1234",
+          "command": "/try",
+          "created_at": "2026-05-12T13:38:31Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5#issuecomment-4431044098"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 85 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#5",
+      "labels": [
+        "bounty",
+        "workflow"
+      ],
+      "matching_open_pr_count": 85,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-06T22:04:03Z",
+          "number": 5147,
+          "title": "fix: resolve issue #5 (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5147"
+        },
+        {
+          "created_at": "2026-11-25T18:43:22Z",
+          "number": 5299,
+          "title": "feat: add n8n weekly dev summary workflow (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5299"
+        },
+        {
+          "created_at": "2026-09-28T04:02:57Z",
+          "number": 4574,
+          "title": "fix: bounty #5 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4574"
+        },
+        {
+          "created_at": "2026-11-07T10:33:19Z",
+          "number": 5153,
+          "title": "fix: implement bounty #5 - weekly dev summary",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5153"
+        },
+        {
+          "created_at": "2026-09-28T07:03:42Z",
+          "number": 4582,
+          "title": "fix: bounty #5 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4582"
+        },
+        {
+          "created_at": "2026-12-03T16:02:22Z",
+          "number": 5351,
+          "title": "feat(workflow): n8n + Claude weekly dev summary (issue #5, $200 bounty)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5351"
+        },
+        {
+          "created_at": "2026-11-26T07:55:39Z",
+          "number": 5311,
+          "title": "feat: n8n weekly dev summary workflow (GitHub + Claude) (bounty #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5311"
+        },
+        {
+          "created_at": "2026-11-18T19:27:27Z",
+          "number": 5236,
+          "title": "feat: n8n + Claude weekly GitHub narrative summary workflow (Fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5236"
+        },
+        {
+          "created_at": "2026-11-25T18:34:41Z",
+          "number": 5297,
+          "title": "feat: add n8n weekly repo summary workflow (claude-builders-bounty#5 \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5297"
+        },
+        {
+          "created_at": "2026-11-21T21:59:51Z",
+          "number": 5276,
+          "title": "fix(#5): [BOUNTY $200] WORKFLOW: n8n + Claude API weekly dev summary",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5276"
+        },
+        {
+          "created_at": "2026-11-05T02:15:19Z",
+          "number": 5138,
+          "title": "feat(workflow): n8n + Claude weekly dev summary (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5138"
+        },
+        {
+          "created_at": "2026-11-19T20:02:01Z",
+          "number": 5258,
+          "title": "feat(workflow): n8n + Claude automated weekly GitHub dev summary (Fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5258"
+        },
+        {
+          "created_at": "2026-11-17T03:12:58Z",
+          "number": 5230,
+          "title": "feat: resolve [BOUNTY $200] WORKFLOW: n8n + Claude Code \u2014 automated weekly (#5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5230"
+        },
+        {
+          "created_at": "2026-11-08T03:20:51Z",
+          "number": 5158,
+          "title": "Workflow: n8n + Claude Code automated weekly dev summary (Closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5158"
+        },
+        {
+          "created_at": "2026-10-01T11:13:59Z",
+          "number": 4624,
+          "title": "feat: n8n Weekly Summary Workflow (Issue #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4624"
+        },
+        {
+          "created_at": "2026-11-03T02:07:57Z",
+          "number": 5124,
+          "title": "feat(workflow): n8n + Claude weekly GitHub dev summary (closes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5124"
+        },
+        {
+          "created_at": "2026-08-17T10:40:59Z",
+          "number": 3759,
+          "title": "Bounty 5 weekly GitHub summary",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3759"
+        },
+        {
+          "created_at": "2026-09-20T17:04:55Z",
+          "number": 4360,
+          "title": "feat: complete implementations for bounties #1, #2, #3, #4, and #5 (fixes #1, #2, #3, #4, #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4360"
+        },
+        {
+          "created_at": "2026-11-12T17:33:30Z",
+          "number": 5206,
+          "title": "feat(workflow): add n8n + Claude Code automated weekly dev summary (fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5206"
+        },
+        {
+          "created_at": "2026-11-19T06:33:29Z",
+          "number": 5245,
+          "title": "feat(workflow): automated weekly dev summary n8n workflow with Claude API (Fixes #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5245"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$200"
+      ],
+      "reward_usd_max": 200.0,
+      "title": "[BOUNTY $200] WORKFLOW: n8n + Claude Code \u2014 automated weekly dev summary",
+      "updated_at": "2026-12-07T21:25:00Z",
+      "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-07T08:30:38.022779Z",
+  "generated_at": "2026-12-08T02:15:47.127776Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
