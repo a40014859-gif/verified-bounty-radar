@@ -1,15 +1,262 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 0,
-    "manual_review": 13,
-    "pursue": 0,
+    "hold": 2,
+    "manual_review": 8,
+    "pursue": 3,
     "skip": 2
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/stride3d/stride/issues/24",
+      "canonical_url": "https://github.com/jenkinsci/build-monitor-plugin/issues/246",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/jenkinsci/build-monitor-plugin/issues/246",
+      "id": "github:jenkinsci/build-monitor-plugin#246",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$15"
+      ],
+      "reward_usd_max": 15.0,
+      "title": "Support for Multibranch Pipelines [$15]",
+      "updated_at": "2026-12-10T21:48:10Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/claim #2819",
+          "created_at": "2026-05-07T13:47:20Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-4397675679"
+        },
+        {
+          "actor": "Skywalkingzulu1",
+          "command": "/claim",
+          "created_at": "2026-09-11T11:37:33Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5633853530"
+        },
+        {
+          "actor": "Cid-oe",
+          "command": "/claim",
+          "created_at": "2026-09-14T10:49:53Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5662789721"
+        },
+        {
+          "actor": "TomerGamerTV",
+          "command": "/claim",
+          "created_at": "2026-09-14T11:46:44Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5663405324"
+        },
+        {
+          "actor": "TomerGamerTV",
+          "command": "/claim",
+          "created_at": "2026-09-14T17:05:25Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5667708487"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+      "id": "github:Scottcjn/rustchain-bounties#2819",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "security",
+        "claimed"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "133 RTC",
+        "200 RTC",
+        "100 RTC",
+        "50 RTC",
+        "25 RTC",
+        "1 RTC",
+        "$0.10 USD"
+      ],
+      "reward_usd_max": 0.1,
+      "title": "[BOUNTY] Red Team UTXO Implementation \u2014 Find Bugs, Earn RTC (33-133 RTC)",
+      "updated_at": "2026-12-10T17:33:51Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/fitzss/gh-bills/issues/4",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/fitzss/gh-bills/issues/4",
+      "id": "github:fitzss/gh-bills#4",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-10T21:23:56Z",
+          "number": 5,
+          "title": "feat: solution for #4 ([GitHub Bounty] [gb_mt_gh_bills_badge] Add gh bills badge subcomm)",
+          "url": "https://github.com/fitzss/gh-bills/pull/5"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$0"
+      ],
+      "reward_usd_max": 0.0,
+      "title": "[gb_mt_gh_bills_badge] Add gh bills badge subcommand printing live GitBills Markdown shields (repo, pr, contributor, work) with Go table-driven tests",
+      "updated_at": "2026-12-10T21:23:57Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "raoroni",
+          "command": "/attempt #4428",
+          "created_at": "2026-12-10T21:19:27Z",
+          "recent": true,
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428#issuecomment-7600782745"
+        }
+      ],
+      "closed_at": null,
+      "decision": "hold",
+      "decision_reasons": [
+        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
+      ],
+      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4428",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-10T21:19:25Z",
+          "number": 4429,
+          "title": "feat: solution for #4428 ([GitHub Bounty] [Bounty] \ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear )",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/pull/4429"
+        }
+      ],
+      "recent_claim_count": 1,
+      "reward_mentions": [
+        "$3000",
+        "$3,000"
+      ],
+      "reward_usd_max": 3000.0,
+      "title": "[Bounty] \ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "updated_at": "2026-12-10T21:44:56Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "alisayfeddine",
+          "command": "/claim #132",
+          "created_at": "2026-12-10T16:19:00Z",
+          "recent": true,
+          "url": "https://github.com/alfrexo95/bounty-bot/issues/132#issuecomment-7592583283"
+        }
+      ],
+      "closed_at": null,
+      "decision": "hold",
+      "decision_reasons": [
+        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
+      ],
+      "discovered_url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "id": "github:alfrexo95/bounty-bot#132",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-10T11:17:24Z",
+          "number": 134,
+          "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+          "url": "https://github.com/alfrexo95/bounty-bot/pull/134"
+        }
+      ],
+      "recent_claim_count": 1,
+      "reward_mentions": [
+        "$3000"
+      ],
+      "reward_usd_max": 3000.0,
+      "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "updated_at": "2026-12-10T16:19:00Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/agents/issues/89",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -23,271 +270,154 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/stride3d/stride/issues/24",
-      "id": "github:stride3d/stride#24",
+      "discovered_url": "https://github.com/hanzoai/agents/issues/89",
+      "id": "github:hanzoai/agents#89",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "visor"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty #40] Computer-workflow benchmark on Visor \u00b7 visor / agents (OSWorld)",
+      "updated_at": "2026-12-10T21:57:37Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/fitzss/gh-bills/issues/1",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/fitzss/gh-bills/issues/1",
+      "id": "github:fitzss/gh-bills#1",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "gitbills-microtask",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[gb_mt_gh_bills_work_self_vouch] Add gh bills work & gh bills self-vouch Go commands with table-driven tests (5 Credits)",
+      "updated_at": "2026-12-10T14:52:58Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "alisayfeddine",
+          "command": "/claim #1",
+          "created_at": "2026-12-10T16:18:49Z",
+          "recent": true,
+          "url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1#issuecomment-7592577875"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1",
+      "id": "github:fitzss/hermes-plugin-gitbills#1",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "gitbills-microtask"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-10T13:37:48Z",
+          "number": 2,
+          "title": "[gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & gitbills_self_vouch tools to Hermes plugin (5 Credits)",
+          "url": "https://github.com/fitzss/hermes-plugin-gitbills/pull/2"
+        }
+      ],
+      "recent_claim_count": 1,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & gitbills_self_vouch tools to Hermes plugin (5 Credits)",
+      "updated_at": "2026-12-10T16:18:50Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-08T10:20:01Z",
+          "recent": false,
+          "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13#issuecomment-7513803222"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "id": "github:janzeerOrg/janzeer-sdk-python#13",
       "labels": [
         "enhancement",
-        "area-Graphics",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Feature: Decals",
-      "updated_at": "2026-12-10T01:16:44Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/research/issues/7",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-08T08:50:02Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/research/issues/7#issuecomment-7511437153"
-        },
-        {
-          "actor": "Qidianyan",
-          "command": "/attempt #7",
-          "created_at": "2026-12-10T00:43:22Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/research/issues/7#issuecomment-7570836090"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/research/issues/7",
-      "id": "github:hanzoai/research#7",
-      "labels": [
         "help wanted",
         "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-      "updated_at": "2026-12-10T00:43:23Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/research/issues/6",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-08T08:50:03Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/research/issues/6#issuecomment-7511437472"
-        },
-        {
-          "actor": "Qidianyan",
-          "command": "/attempt #6",
-          "created_at": "2026-12-10T00:43:20Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/research/issues/6#issuecomment-7570835333"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/research/issues/6",
-      "id": "github:hanzoai/research#6",
-      "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
-      "updated_at": "2026-12-10T00:43:20Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "iamGodofall",
-          "command": "/try",
-          "created_at": "2026-12-10T00:42:21Z",
-          "recent": true,
-          "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463#issuecomment-7570815610"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
-      "id": "github:SPLURT-Station/S.P.L.U.R.T-tg#1463",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[BOUNTY] Suggestion #1357",
-      "updated_at": "2026-12-10T00:42:21Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-08T08:49:58Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/benchmarks/issues/8#issuecomment-7511435648"
-        },
-        {
-          "actor": "Qidianyan",
-          "command": "/attempt #8",
-          "created_at": "2026-12-10T00:38:19Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/benchmarks/issues/8#issuecomment-7570735004"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "id": "github:hanzoai/benchmarks#8",
-      "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-      "updated_at": "2026-12-10T00:38:19Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
-      "id": "github:SPLURT-Station/S.P.L.U.R.T-tg#1462",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[BOUNTY] Suggestion #1359",
-      "updated_at": "2026-12-09T23:50:36Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/gitbills/issues/9",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fitzss/gitbills/issues/9",
-      "id": "github:fitzss/gitbills#9",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
       ],
       "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-10T03:15:41Z",
-          "number": 14,
-          "title": "feat(passport): add gitbills passport <login> CLI & gitbills_passport MCP tool",
-          "url": "https://github.com/fitzss/gitbills/pull/14"
+          "created_at": "2026-12-09T08:57:51Z",
+          "number": 15,
+          "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+          "url": "https://github.com/janzeerOrg/janzeer-sdk-python/pull/15"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)",
-      "updated_at": "2026-12-10T01:45:00Z",
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+      "updated_at": "2026-12-10T16:10:18Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/gitbills/issues/8",
+      "canonical_url": "https://github.com/hanzoai/bot/issues/96",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -301,241 +431,207 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/fitzss/gitbills/issues/8",
-      "id": "github:fitzss/gitbills#8",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-10T02:40:02Z",
-          "number": 11,
-          "title": "test(policy): add 22 adversarial AGENTS.md golden vectors & BOM parity fix",
-          "url": "https://github.com/fitzss/gitbills/pull/11"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)",
-      "updated_at": "2026-12-10T01:43:46Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/gitbills/issues/7",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fitzss/gitbills/issues/7",
-      "id": "github:fitzss/gitbills#7",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-10T02:42:58Z",
-          "number": 13,
-          "title": "feat(prove): add Go (*_test.go + testdata/) proof vectors & Node/Python parity tests",
-          "url": "https://github.com/fitzss/gitbills/pull/13"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)",
-      "updated_at": "2026-12-10T01:42:33Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/flow/issues/51",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/flow/issues/51",
-      "id": "github:hanzoai/flow#51",
+      "discovered_url": "https://github.com/hanzoai/bot/issues/96",
+      "id": "github:hanzoai/bot#96",
       "labels": [
         "bounty",
         "intern"
       ],
-      "matching_open_pr_count": 1,
+      "matching_open_pr_count": 2,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-04T06:45:09Z",
-          "number": 59,
-          "title": "feat: local Hanzo Engine starter templates (RAG, Router, Tool Agent) and loopback auth fix",
-          "url": "https://github.com/hanzoai/flow/pull/59"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router, Tool Agent)",
-      "updated_at": "2026-12-10T01:38:47Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/gitbills/issues/6",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fitzss/gitbills/issues/6",
-      "id": "github:fitzss/gitbills#6",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-10T02:41:39Z",
-          "number": 12,
-          "title": "feat(preflight): add SARIF 2.1.0 output format (--sarif) with Node + Python parity",
-          "url": "https://github.com/fitzss/gitbills/pull/12"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)",
-      "updated_at": "2026-12-10T01:36:19Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fitzss/gitbills/issues/10",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fitzss/gitbills/issues/10",
-      "id": "github:fitzss/gitbills#10",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-10T03:17:00Z",
-          "number": 15,
-          "title": "test(mcp): add 1,000-case deterministic Node <-> Python 20-tool stdio MCP parity fuzz suite",
-          "url": "https://github.com/fitzss/gitbills/pull/15"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)",
-      "updated_at": "2026-12-10T00:55:07Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/ajv-validator/ajv/issues/1745",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/ajv-validator/ajv/issues/1745",
-      "id": "github:ajv-validator/ajv#1745",
-      "labels": [
-        "enhancement",
-        "bounty"
-      ],
-      "matching_open_pr_count": 3,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-11-27T19:16:37Z",
-          "number": 2711,
-          "title": "fix: support $dynamicAnchor and $recursiveAnchor in any schema location",
-          "url": "https://github.com/ajv-validator/ajv/pull/2711"
+          "created_at": "2026-12-10T21:22:16Z",
+          "number": 122,
+          "title": "feat: solution for #96 ([GitHub Bounty] [Intern] Offline-first `hanzo-bot onboard` wired )",
+          "url": "https://github.com/hanzoai/bot/pull/122"
         },
         {
-          "created_at": "2026-05-12T02:39:41Z",
-          "number": 2615,
-          "title": "Fix dynamicRef static target resolution",
-          "url": "https://github.com/ajv-validator/ajv/pull/2615"
-        },
-        {
-          "created_at": "2026-09-05T18:56:12Z",
-          "number": 2669,
-          "title": "fix: add opt-in resource-scoped dynamic references",
-          "url": "https://github.com/ajv-validator/ajv/pull/2669"
+          "created_at": "2026-11-29T20:58:05Z",
+          "number": 114,
+          "title": "feat(onboard): offline-first local engine (:1234) and cloud (:8080) onboarding (fixes #96)",
+          "url": "https://github.com/hanzoai/bot/pull/114"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "Support $dynamicAnchor and $recursiveAnchor in any schema location (not only root)",
-      "updated_at": "2026-12-10T00:45:21Z",
+      "title": "[Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) + `cloud` (`:8080`)",
+      "updated_at": "2026-12-10T21:22:17Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743",
+      "canonical_url": "https://github.com/hanzoai/base/issues/56",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/base/issues/56",
+      "id": "github:hanzoai/base#56",
+      "labels": [
+        "bounty",
+        "intern"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-10T21:21:32Z",
+          "number": 61,
+          "title": "feat: solution for #56 ([GitHub Bounty] [Intern] SQLCipher/age-encrypted WAL crash-recove)",
+          "url": "https://github.com/hanzoai/base/pull/61"
+        },
+        {
+          "created_at": "2026-11-29T14:39:53Z",
+          "number": 58,
+          "title": "test(core): exercise encrypted collection WAL recovery",
+          "url": "https://github.com/hanzoai/base/pull/58"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Intern] SQLCipher/age-encrypted WAL crash-recovery stress test",
+      "updated_at": "2026-12-10T21:21:33Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/ai/issues/196",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/ai/issues/196",
+      "id": "github:hanzoai/ai#196",
+      "labels": [
+        "bounty",
+        "intern"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-10T21:19:59Z",
+          "number": 204,
+          "title": "feat: solution for #196 ([GitHub Bounty] [Intern] Local `hanzoai/engine` streaming proxy &)",
+          "url": "https://github.com/hanzoai/ai/pull/204"
+        },
+        {
+          "created_at": "2026-11-29T11:12:46Z",
+          "number": 198,
+          "title": "test(ai): cover streaming fallback to a local Engine",
+          "url": "https://github.com/hanzoai/ai/pull/198"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Intern] Local `hanzoai/engine` streaming proxy & 503 failover test suite",
+      "updated_at": "2026-12-10T21:20:00Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/OphirPay/OphirPay/issues/1894",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/OphirPay/OphirPay/issues/1894",
+      "id": "github:OphirPay/OphirPay#1894",
+      "labels": [
+        "good first issue",
+        "frontend",
+        "bounty",
+        "difficulty: easy"
+      ],
+      "matching_open_pr_count": 8,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-03T10:15:00Z",
+          "number": 2159,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip in BatchConfirmDialog (#1894)",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2159"
+        },
+        {
+          "created_at": "2026-12-10T16:38:36Z",
+          "number": 2165,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2165"
+        },
+        {
+          "created_at": "2026-11-17T15:10:10Z",
+          "number": 2032,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in BatchConfirmDialog (#1894)",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2032"
+        },
+        {
+          "created_at": "2026-11-24T19:57:05Z",
+          "number": 2154,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in BatchConfirmDialog (#1894)",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2154"
+        },
+        {
+          "created_at": "2026-11-24T02:18:38Z",
+          "number": 2145,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in BatchConfirmDialog",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2145"
+        },
+        {
+          "created_at": "2026-11-17T16:06:47Z",
+          "number": 2037,
+          "title": "feat(ui): add copy-to-clipboard feedback on recipient addresses",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2037"
+        },
+        {
+          "created_at": "2026-11-17T15:31:33Z",
+          "number": 2034,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in BatchConfirmDialog",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2034"
+        },
+        {
+          "created_at": "2026-12-01T07:22:44Z",
+          "number": 2157,
+          "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses",
+          "url": "https://github.com/OphirPay/OphirPay/pull/2157"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in BatchConfirmDialog",
+      "updated_at": "2026-12-10T14:34:31Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -545,229 +641,195 @@
       ],
       "claim_signals": [
         {
-          "actor": "Jorel97",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T10:44:05Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T01:30:05Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582568442"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139426511"
         },
         {
-          "actor": "cedar323",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T11:03:50Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:30:47Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582605960"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139683908"
         },
         {
-          "actor": "Ceyvion",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T11:43:04Z",
+          "actor": "rainlee",
+          "command": "/attempt #1",
+          "created_at": "2026-03-27T05:26:16Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582722727"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140293256"
         },
         {
-          "actor": "keilogic",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T11:49:14Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-29T13:01:18Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582735011"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150118081"
         },
         {
-          "actor": "Ceyvion",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T11:52:15Z",
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:01:48Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582740933"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150328605"
         },
         {
-          "actor": "Ceyvion",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T12:00:20Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T05:32:18Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582757030"
-        },
-        {
-          "actor": "Ceyvion",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T12:06:51Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582770827"
-        },
-        {
-          "actor": "YCL001",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T13:14:16Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4582924376"
-        },
-        {
-          "actor": "Entr0zy",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T13:53:18Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4583016944"
-        },
-        {
-          "actor": "Entr0zy",
-          "command": "/attempt #743",
-          "created_at": "2026-05-30T13:58:58Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743#issuecomment-4583029356"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4152344332"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 67 open PRs explicitly reference the canonical issue."
+        "At least 87 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743",
-      "id": "github:SecureBananaLabs/bug-bounty#743",
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#1",
       "labels": [
-        "bug",
-        "documentation",
-        "good first issue",
-        "help wanted",
-        "bug bounty",
-        "AI agent friendly",
         "bounty",
-        "\ud83d\udc8e Bounty",
-        "$700"
+        "skill",
+        "good first issue"
       ],
-      "matching_open_pr_count": 67,
+      "matching_open_pr_count": 87,
       "matching_open_prs": [
         {
-          "created_at": "2026-07-04T18:00:58Z",
-          "number": 9866,
-          "title": "Fixes #743",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/9866"
+          "created_at": "2026-11-30T13:56:26Z",
+          "number": 5332,
+          "title": "feat: CHANGELOG generator script (issue #1, \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5332"
         },
         {
-          "created_at": "2026-10-27T15:17:54Z",
-          "number": 13889,
-          "title": "Fix #743: [$700] Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13889"
+          "created_at": "2026-12-08T21:52:53Z",
+          "number": 5394,
+          "title": "feat: generate-changelog skill for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5394"
         },
         {
-          "created_at": "2026-11-24T18:59:45Z",
-          "number": 13977,
-          "title": "feat: automate low hanging fruit bug detection and issue creation (#743)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13977"
+          "created_at": "2026-12-08T17:29:17Z",
+          "number": 5392,
+          "title": "SKILL: structured CHANGELOG.md from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5392"
         },
         {
-          "created_at": "2026-10-22T13:05:09Z",
-          "number": 13520,
-          "title": "fix: address issue #743 - Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13520"
+          "created_at": "2026-11-13T05:23:56Z",
+          "number": 5214,
+          "title": "feat(skill): add changelog generator (fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5214"
         },
         {
-          "created_at": "2026-10-20T17:23:42Z",
-          "number": 13394,
-          "title": "fix: resolve issue #743 - Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13394"
+          "created_at": "2026-11-30T08:12:07Z",
+          "number": 5328,
+          "title": "feat: add CHANGELOG generator script for issue #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5328"
         },
         {
-          "created_at": "2026-10-25T16:33:38Z",
-          "number": 13881,
-          "title": "fix(api): enforce authentication middleware on payment route (#743)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13881"
+          "created_at": "2026-12-05T16:46:49Z",
+          "number": 5372,
+          "title": "feat: generate-changelog skill from git history (issue #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5372"
         },
         {
-          "created_at": "2026-10-30T08:02:34Z",
-          "number": 13895,
-          "title": "fix(bug-bounty): [Bounty] Low Handing Fruit Automation (fixes #743)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13895"
+          "created_at": "2026-11-07T10:32:48Z",
+          "number": 5149,
+          "title": "fix: implement bounty #1 - structured CHANGELOG",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5149"
         },
         {
-          "created_at": "2026-10-08T09:37:23Z",
-          "number": 13148,
-          "title": "[Bounty/Paid] Fix #743: Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13148"
+          "created_at": "2026-11-14T22:25:42Z",
+          "number": 5223,
+          "title": "[Bounty #1] Structured CHANGELOG generator (CLI + skill)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5223"
         },
         {
-          "created_at": "2026-10-08T04:01:54Z",
-          "number": 13145,
-          "title": "[Bounty/Paid] Fix #743: Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13145"
+          "created_at": "2026-12-10T21:07:12Z",
+          "number": 5399,
+          "title": "Fix #1: Add automated changelog generator bash script and SKILL.md",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5399"
         },
         {
-          "created_at": "2026-10-08T01:24:52Z",
-          "number": 13144,
-          "title": "[Bounty/Paid] Fix #743: Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13144"
+          "created_at": "2026-09-28T05:38:40Z",
+          "number": 4578,
+          "title": "fix: bounty #1 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4578"
         },
         {
-          "created_at": "2026-10-06T20:06:59Z",
-          "number": 13044,
-          "title": "[Bounty/Paid] Fix #743: Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13044"
+          "created_at": "2026-11-23T06:26:06Z",
+          "number": 5278,
+          "title": "feat: generate structured CHANGELOG from git history (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5278"
         },
         {
-          "created_at": "2026-09-09T10:54:27Z",
-          "number": 12390,
-          "title": "fix: resolve #743 - Low Handing Fruit Automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/12390"
+          "created_at": "2026-11-26T02:25:04Z",
+          "number": 5303,
+          "title": "feat: generate-changelog skill \u2014 structured CHANGELOG from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5303"
         },
         {
-          "created_at": "2026-06-18T11:05:06Z",
-          "number": 7929,
-          "title": "feat: #743 - Auto-fix automation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/7929"
+          "created_at": "2026-10-25T19:34:03Z",
+          "number": 5055,
+          "title": "Add git history CHANGELOG generator (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5055"
         },
         {
-          "created_at": "2026-10-21T17:57:41Z",
-          "number": 13448,
-          "title": "fix(api): enforce adminMiddleware RBAC on admin metrics routes (ref #743, #13447)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13448"
+          "created_at": "2026-12-07T19:39:19Z",
+          "number": 5386,
+          "title": "feat(skills): add /generate-changelog skill and changelog.sh generator (Fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5386"
         },
         {
-          "created_at": "2026-10-21T17:51:35Z",
-          "number": 13446,
-          "title": "fix(api): require authentication middleware on GET /api/users (ref #743, #13445)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13446"
+          "created_at": "2026-11-04T23:14:41Z",
+          "number": 5132,
+          "title": "Add structured changelog generator from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5132"
         },
         {
-          "created_at": "2026-10-21T15:49:46Z",
-          "number": 13407,
-          "title": "fix(api): handle Zod validation errors gracefully in errorHandler (fixes #13406)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13407"
+          "created_at": "2026-08-27T14:41:57Z",
+          "number": 3887,
+          "title": "Bounty 1 generate changelog",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3887"
         },
         {
-          "created_at": "2026-10-21T16:28:41Z",
-          "number": 13422,
-          "title": "fix(uploads): require authentication on upload routes (fixes #13421)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13422"
+          "created_at": "2026-10-24T17:26:52Z",
+          "number": 5033,
+          "title": "solution: structured changelog generator for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5033"
         },
         {
-          "created_at": "2026-10-21T16:25:42Z",
-          "number": 13420,
-          "title": "fix(payments): require authentication on payment routes (fixes #13419)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13420"
+          "created_at": "2026-11-17T04:25:46Z",
+          "number": 5231,
+          "title": "feat(skill): implement changelog generator Claude skill & bash CLI (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5231"
         },
         {
-          "created_at": "2026-10-23T15:44:23Z",
-          "number": 13542,
-          "title": "fix(security): Enforce explicit CORS origin allowlist in apps/api/src/app.js (#2782, #743, #13541)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13542"
+          "created_at": "2026-11-19T03:26:07Z",
+          "number": 5237,
+          "title": "feat(skill): structured CHANGELOG generator from git history (Fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5237"
         },
         {
-          "created_at": "2026-10-21T16:33:02Z",
-          "number": 13424,
-          "title": "fix(reviews): require authentication on review creation (fixes #13423)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13424"
+          "created_at": "2026-11-18T19:26:26Z",
+          "number": 5232,
+          "title": "feat: /generate-changelog Claude Code skill & bash generator (Fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5232"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$700"
+        "$50"
       ],
-      "reward_usd_max": 700.0,
-      "title": "Low Handing Fruit Automation",
-      "updated_at": "2026-12-10T00:28:06Z",
+      "reward_usd_max": 50.0,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "updated_at": "2026-12-10T16:47:56Z",
       "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -777,227 +839,209 @@
       ],
       "claim_signals": [
         {
-          "actor": "Imamatdin",
-          "command": "/attempt #80",
-          "created_at": "2026-05-29T15:50:48Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T01:30:08Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4577178585"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4139426743"
         },
         {
-          "actor": "nguyenduchuyhd",
-          "command": "/attempt #80",
-          "created_at": "2026-05-29T16:38:08Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:31:24Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4577597981"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4139686780"
         },
         {
-          "actor": "aiautotool",
-          "command": "/attempt #80",
-          "created_at": "2026-05-29T16:48:38Z",
+          "actor": "rainlee",
+          "command": "/attempt #3",
+          "created_at": "2026-03-27T05:26:19Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4577674380"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4140293409"
         },
         {
-          "actor": "Jorel97",
-          "command": "/attempt #80",
-          "created_at": "2026-05-29T18:36:02Z",
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:03:44Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4578623506"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4150332114"
         },
         {
-          "actor": "luminet1",
-          "command": "/attempt #80",
-          "created_at": "2026-05-29T23:42:04Z",
+          "actor": "chengyixu",
+          "command": "/attempt #3",
+          "created_at": "2026-03-29T15:28:49Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4580687927"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4150377463"
         },
         {
-          "actor": "haocyan0723-code",
-          "command": "/attempt #80",
-          "created_at": "2026-05-30T01:33:09Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T05:32:22Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4581156798"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4152344543"
         },
         {
-          "actor": "ZaerCompany",
-          "command": "/attempt #80",
-          "created_at": "2026-05-30T01:54:42Z",
+          "actor": "kovadev17",
+          "command": "/claim #3",
+          "created_at": "2026-04-13T09:15:17Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4581262337"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4235241959"
         },
         {
-          "actor": "sodalone",
-          "command": "/attempt #80",
-          "created_at": "2026-05-30T06:10:04Z",
+          "actor": "yihangwu539-png",
+          "command": "/try",
+          "created_at": "2026-04-27T01:56:45Z",
           "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4581920878"
-        },
-        {
-          "actor": "DoView1",
-          "command": "/attempt #80",
-          "created_at": "2026-05-30T07:20:51Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4582066586"
-        },
-        {
-          "actor": "keilogic",
-          "command": "/attempt #80",
-          "created_at": "2026-05-30T09:28:33Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80#issuecomment-4582417003"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3#issuecomment-4323695705"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 83 open PRs explicitly reference the canonical issue."
+        "At least 88 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
-      "id": "github:SecureBananaLabs/bug-bounty#80",
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#3",
       "labels": [
-        "good first issue",
-        "help wanted",
-        "bug bounty",
-        "AI agent friendly",
         "bounty",
-        "\ud83d\udc8e Bounty",
-        "$780"
+        "hook",
+        "security"
       ],
-      "matching_open_pr_count": 83,
+      "matching_open_pr_count": 88,
       "matching_open_prs": [
         {
-          "created_at": "2026-10-25T12:41:39Z",
-          "number": 13866,
-          "title": "Fix: Resolves #80",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13866"
+          "created_at": "2026-11-12T16:21:48Z",
+          "number": 5205,
+          "title": "fix: resolve issue #3 (closes #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5205"
         },
         {
-          "created_at": "2026-11-23T18:36:36Z",
-          "number": 13974,
-          "title": "feat: add pixel art image for bug bounty (#80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13974"
+          "created_at": "2026-11-26T02:25:09Z",
+          "number": 5305,
+          "title": "feat: PreToolUse hook blocking destructive bash commands (#3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5305"
         },
         {
-          "created_at": "2026-11-01T16:54:55Z",
-          "number": 13906,
-          "title": "feat(art): add golden bounty coin pixel art (#80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13906"
+          "created_at": "2026-12-10T17:49:53Z",
+          "number": 5398,
+          "title": "hook: PreToolUse hook that blocks destructive bash commands (Closes #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5398"
         },
         {
-          "created_at": "2026-06-18T05:01:06Z",
-          "number": 7904,
-          "title": "fix #80: Pixel Art",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/7904"
+          "created_at": "2026-12-08T17:24:29Z",
+          "number": 5389,
+          "title": "HOOK: Pre-tool-use guard for destructive Bash commands (#3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5389"
         },
         {
-          "created_at": "2026-10-27T15:08:46Z",
-          "number": 13887,
-          "title": "Fix #80: [$780] Pixel Art Creation with high Creative Thinking",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13887"
+          "created_at": "2026-11-25T19:25:39Z",
+          "number": 5300,
+          "title": "feat: PreToolUse hook that blocks destructive bash commands (#3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5300"
         },
         {
-          "created_at": "2026-10-17T06:27:28Z",
-          "number": 13345,
-          "title": "feat(assets): add The Signal Keeper pixel art (#80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13345"
+          "created_at": "2026-11-26T06:41:17Z",
+          "number": 5306,
+          "title": "Add tested PreToolUse destructive-command guard for bounty #3",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5306"
         },
         {
-          "created_at": "2026-10-15T13:24:17Z",
-          "number": 13316,
-          "title": "Fix #80: Pixel Art Creation with high Creative Thinking",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13316"
+          "created_at": "2026-12-03T10:13:13Z",
+          "number": 5349,
+          "title": "feat: pre-tool-use hook blocking destructive bash commands (#3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5349"
         },
         {
-          "created_at": "2026-09-18T22:17:04Z",
-          "number": 12655,
-          "title": "Add original settlement console pixel art (#80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/12655"
+          "created_at": "2026-10-27T23:25:37Z",
+          "number": 5087,
+          "title": "HOOK: block destructive bash (issue #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5087"
         },
         {
-          "created_at": "2026-10-25T17:53:02Z",
-          "number": 13882,
-          "title": "Solution for #80: Pixel Art Creation with high Creative Thinking",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13882"
+          "created_at": "2026-11-30T13:58:26Z",
+          "number": 5334,
+          "title": "feat: Pre-tool-use destructive command blocker hook (issue #3, \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5334"
         },
         {
-          "created_at": "2026-07-05T01:42:08Z",
-          "number": 10842,
-          "title": "Pixel Art Dragon - Issue #80",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/10842"
+          "created_at": "2026-09-28T05:28:28Z",
+          "number": 4577,
+          "title": "fix: bounty #3 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4577"
         },
         {
-          "created_at": "2026-10-21T14:06:44Z",
-          "number": 13404,
-          "title": "feat(assets): add original cyberpunk shield pixel art (fixes #80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13404"
+          "created_at": "2026-11-14T22:24:31Z",
+          "number": 5222,
+          "title": "[Bounty #3] PreToolUse hook: block destructive Bash commands",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5222"
         },
         {
-          "created_at": "2026-10-08T19:46:00Z",
-          "number": 13198,
-          "title": "feat(assets): original 128x128 pixel art for issue #80",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13198"
+          "created_at": "2026-11-21T21:06:10Z",
+          "number": 5272,
+          "title": "fix(#3): [BOUNTY $100] HOOK: block destructive bash commands",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5272"
         },
         {
-          "created_at": "2026-10-24T15:18:05Z",
-          "number": 13753,
-          "title": "feat(assets): add original cyber banana sentinel pixel art (Fixes #80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13753"
+          "created_at": "2026-12-05T14:54:39Z",
+          "number": 5371,
+          "title": "feat: pre-tool-use hook blocking destructive bash commands (issue #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5371"
         },
         {
-          "created_at": "2026-10-20T17:31:24Z",
-          "number": 13395,
-          "title": "fix: resolve issue #80 - Pixel Art Creation with high Creative Thinking",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/13395"
+          "created_at": "2026-11-07T10:33:04Z",
+          "number": 5151,
+          "title": "fix: implement bounty #3 - pre-tool-use hook",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5151"
         },
         {
-          "created_at": "2026-05-31T21:04:11Z",
-          "number": 3211,
-          "title": "Add settlement loom pixel art (#80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/3211"
+          "created_at": "2026-12-07T18:22:19Z",
+          "number": 5383,
+          "title": "feat(hooks): add PreToolUse hook to block destructive bash commands (Fixes #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5383"
         },
         {
-          "created_at": "2026-05-29T10:17:16Z",
-          "number": 1589,
-          "title": "fix: resolve issue #80 - automated fix",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/1589"
+          "created_at": "2026-11-30T08:23:42Z",
+          "number": 5330,
+          "title": "feat: add pre-tool-use destructive command blocker hook (issue #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5330"
         },
         {
-          "created_at": "2026-05-28T09:08:30Z",
-          "number": 1103,
-          "title": "Add cute pixel bunny art #80",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/1103"
+          "created_at": "2026-11-18T19:26:55Z",
+          "number": 5234,
+          "title": "feat: PreToolUse hook blocking destructive bash & SQL commands (Fixes #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5234"
         },
         {
-          "created_at": "2026-05-25T15:18:29Z",
-          "number": 702,
-          "title": "Add pixel art heart (Fixes #80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/702"
+          "created_at": "2026-11-26T07:29:11Z",
+          "number": 5308,
+          "title": "feat: pre-tool-use hook blocking destructive bash commands (bounty #3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5308"
         },
         {
-          "created_at": "2026-05-22T12:51:15Z",
-          "number": 619,
-          "title": "Add pixel art \u2014 Settlement Sentinel (#80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/619"
+          "created_at": "2026-09-20T17:45:09Z",
+          "number": 4361,
+          "title": "Bounty 3 destructive command hook",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4361"
         },
         {
-          "created_at": "2026-05-20T02:48:55Z",
-          "number": 381,
-          "title": "Add pixel art heart (Fixes #80)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/381"
+          "created_at": "2026-11-23T07:31:31Z",
+          "number": 5281,
+          "title": "feat(hook): Add pre-tool-use destructive bash command blocker (#3)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5281"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$780"
+        "$100"
       ],
-      "reward_usd_max": 780.0,
-      "title": "Pixel Art Creation with high Creative Thinking",
-      "updated_at": "2026-12-10T00:28:01Z",
+      "reward_usd_max": 100.0,
+      "title": "[BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands",
+      "updated_at": "2026-12-10T17:50:51Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-10T03:18:13.698884Z",
+  "generated_at": "2026-12-10T23:02:04.945718Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
