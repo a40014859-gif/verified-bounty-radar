@@ -2,14 +2,14 @@
   "counts": {
     "errors": 0,
     "hold": 0,
-    "manual_review": 8,
-    "pursue": 2,
-    "skip": 5
+    "manual_review": 5,
+    "pursue": 7,
+    "skip": 3
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/26",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -23,22 +23,55 @@
       "decision_reasons": [
         "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
-      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4426",
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/26",
+      "id": "github:siccfo/sic-escrow#26",
       "labels": [
-        "bounty",
-        "real"
+        "bounty"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$3000",
-        "$3,000"
+        "15 USDC",
+        "14.925 USDC",
+        "100 USDC",
+        "1,000 USDC"
       ],
-      "reward_usd_max": 3000.0,
-      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
-      "updated_at": "2026-12-12T08:56:45Z",
+      "reward_usd_max": 1000.0,
+      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
+      "updated_at": "2026-12-13T04:23:51Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/JuliaPlots/Plots.jl/issues/4786",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/JuliaPlots/Plots.jl/issues/4786",
+      "id": "github:JuliaPlots/Plots.jl#4786",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$50"
+      ],
+      "reward_usd_max": 50.0,
+      "title": "Bounty Board",
+      "updated_at": "2026-12-12T22:15:20Z",
       "verification_confidence": "medium"
     },
     {
@@ -154,12 +187,12 @@
       ],
       "reward_usd_max": 0.15,
       "title": "[BOUNTY: 15 RTC] Python SDK CLI has zero tests \u2014 add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest)",
-      "updated_at": "2026-12-12T09:38:38Z",
+      "updated_at": "2026-12-13T04:24:30Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/69121",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -169,37 +202,182 @@
       ],
       "claim_signals": [
         {
-          "actor": "methakon",
-          "command": "/try - I will implement the macOS CI job for janzeer-cli as described in the issue. I have access to a macOS environment for smoke testing.",
-          "created_at": "2026-12-12T06:41:41Z",
-          "recent": true,
-          "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13#issuecomment-7646562172"
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-09T16:10:44Z",
+          "recent": false,
+          "url": "https://github.com/tenstorrent/tt-metal/issues/69121#issuecomment-7557596771"
         }
       ],
       "closed_at": null,
-      "decision": "manual_review",
+      "decision": "pursue",
       "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
-      "id": "github:janzeerOrg/janzeer-cli#13",
+      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/69121",
+      "id": "github:tenstorrent/tt-metal#69121",
       "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
+        "bounty",
+        "bounty_difficulty/hard"
       ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[50 JNZ] Native macOS build of jz in CI",
-      "updated_at": "2026-12-12T06:41:41Z",
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-09T23:01:26Z",
+          "number": 69180,
+          "title": "[Performance] Parallelise wide FP32 variance and standard deviation on Blackhole and Wormhole",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/69180"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$5"
+      ],
+      "reward_usd_max": 5.0,
+      "title": "[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole",
+      "updated_at": "2026-12-13T03:45:21Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "canonical_url": "https://github.com/bshelby88/raen-bounties/issues/39",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/bshelby88/raen-bounties/issues/39",
+      "id": "github:bshelby88/raen-bounties#39",
+      "labels": [
+        "bug",
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-12T21:45:28Z",
+          "number": 40,
+          "title": "feat: solution for #39 ([GitHub Bounty] BOUNTY: Audit the 402 challenge flow across all 6)",
+          "url": "https://github.com/bshelby88/raen-bounties/pull/40"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$0"
+      ],
+      "reward_usd_max": 0.0,
+      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect",
+      "updated_at": "2026-12-12T22:41:23Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/25",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/25",
+      "id": "github:siccfo/sic-escrow#25",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-12T21:14:13Z",
+          "number": 42,
+          "title": "Add autonomous agent demo \u2014 issue #25",
+          "url": "https://github.com/siccfo/sic-escrow/pull/42"
+        },
+        {
+          "created_at": "2026-12-12T18:30:57Z",
+          "number": 36,
+          "title": "Demonstrate both SIC settlement paths and verify USDC transfer receipts",
+          "url": "https://github.com/siccfo/sic-escrow/pull/36"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "10 USDC",
+        "9.95 USDC",
+        "1 USDC",
+        "15 USDC",
+        "14.925 USDC",
+        "100 USDC",
+        "1,000 USDC"
+      ],
+      "reward_usd_max": 1000.0,
+      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
+      "updated_at": "2026-12-13T04:22:34Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/69167",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/69167",
+      "id": "github:tenstorrent/tt-metal#69167",
+      "labels": [
+        "bounty",
+        "bounty_difficulty/hard"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-09T21:51:23Z",
+          "number": 69172,
+          "title": "[Bug fix] matmul: read fused bias by page id, not by in1's DRAM bank",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/69172"
+        },
+        {
+          "created_at": "2026-12-10T02:48:14Z",
+          "number": 69230,
+          "title": "[Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/69230"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$3000"
+      ],
+      "reward_usd_max": 3000.0,
+      "title": "[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "updated_at": "2026-12-13T03:45:42Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/mcp/issues/44",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -213,18 +391,23 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
-      "id": "github:Ikalus1988/MisakaNet#6624",
+      "discovered_url": "https://github.com/hanzoai/mcp/issues/44",
+      "id": "github:hanzoai/mcp#44",
       "labels": [
-        "bounty"
+        "help wanted",
+        "bounty",
+        "research",
+        "hip-1348",
+        "p2",
+        "perf"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
-      "updated_at": "2026-12-12T00:34:29Z",
+      "title": "Agent-computer interface optimization (SWE-agent)",
+      "updated_at": "2026-12-13T04:32:22Z",
       "verification_confidence": "medium"
     },
     {
@@ -262,12 +445,12 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
-      "updated_at": "2026-12-12T00:34:15Z",
+      "updated_at": "2026-12-12T22:53:35Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6600",
+      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -281,8 +464,8 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6600",
-      "id": "github:Ikalus1988/MisakaNet#6600",
+      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "id": "github:Ikalus1988/MisakaNet#6624",
       "labels": [
         "bounty"
       ],
@@ -291,13 +474,13 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[Bounty] `actual directory mounted path` \u2014 answer 2 linked question(s)",
-      "updated_at": "2026-12-12T00:03:38Z",
+      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
+      "updated_at": "2026-12-12T22:53:32Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/5131",
+      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -311,158 +494,67 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/5131",
-      "id": "github:Ikalus1988/MisakaNet#5131",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "updated_at": "2026-12-12T00:03:36Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6599",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6599",
-      "id": "github:Ikalus1988/MisakaNet#6599",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Bounty] answer 4 linked question(s)",
-      "updated_at": "2026-12-12T00:03:27Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/tadanobutubutu/screeps/issues/5",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/tadanobutubutu/screeps/issues/5",
-      "id": "github:tadanobutubutu/screeps#5",
-      "labels": [
-        "bug",
-        "documentation",
-        "duplicate",
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "invalid",
-        "workflow-health",
-        "automated",
-        "bot",
-        "dependencies",
-        "ci",
-        "feature",
-        "javascript",
-        "github-actions",
-        "major",
-        "test",
-        "in-progress",
-        "stale",
-        "needs-review",
-        "security",
-        "config",
-        "renovate",
-        "sonarcloud",
-        "codecov",
-        "quality-report",
-        "chore",
-        "needs-triage",
-        "ai-solve",
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-11-07T07:33:21Z",
-          "number": 259861,
-          "title": "fix: resolve #5 \u2014 Dependency Dashboard (tadanobutubutu/screeps#5)",
-          "url": "https://github.com/tadanobutubutu/screeps/pull/259861"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Dependency Dashboard",
-      "updated_at": "2026-12-12T06:52:37Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
-      "id": "github:relayhop/sn-monetization-runtime#1466",
+      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
+      "id": "github:relayhop/sn-monetization-runtime#1469",
       "labels": [
         "radar",
         "sn",
         "bounty"
       ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[radar] SN open bounty 2026-12-12T21:58",
+      "updated_at": "2026-12-12T22:10:39Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/vfs/issues/47",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/vfs/issues/47",
+      "id": "github:hanzoai/vfs#47",
+      "labels": [
+        "help wanted",
+        "p2",
+        "perf",
+        "research",
+        "bounty",
+        "hip-1345"
+      ],
       "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-11T23:33:48Z",
-          "number": 1467,
-          "title": "feat: solution for #1466 ([GitHub Bounty] [radar] SN open bounty 2026-12-11T23:16)",
-          "url": "https://github.com/relayhop/sn-monetization-runtime/pull/1467"
+          "created_at": "2026-12-13T03:48:06Z",
+          "number": 148,
+          "title": "feat: solution for #47 ([GitHub Bounty] Compact in-memory range index for journal spans a)",
+          "url": "https://github.com/hanzoai/vfs/pull/148"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-11T23:16",
-      "updated_at": "2026-12-11T23:33:49Z",
+      "title": "Compact in-memory range index for journal spans and sparse files (RASK)",
+      "updated_at": "2026-12-13T03:48:07Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/incidere/solana-agent-bounties/issues/2",
+      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/64647",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -476,49 +568,45 @@
       "decision_reasons": [
         "At least 3 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/incidere/solana-agent-bounties/issues/2",
-      "id": "github:incidere/solana-agent-bounties#2",
+      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/64647",
+      "id": "github:tenstorrent/tt-metal#64647",
       "labels": [
-        "help wanted",
         "bounty",
-        "solana",
-        "zero-gas",
-        "ai-agent"
+        "bounty_difficulty/easy"
       ],
       "matching_open_pr_count": 3,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-02T14:32:05Z",
-          "number": 40,
-          "title": "feat(t19): <=4KB Python bytecode stack VM with lossless fiber checkpointing (#2)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/40"
+          "created_at": "2026-11-06T16:25:07Z",
+          "number": 64658,
+          "title": "Auto-fix: Resolvendo Issue #64647",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/64658"
         },
         {
-          "created_at": "2026-12-12T04:40:33Z",
-          "number": 52,
-          "title": "Closes #2: Compact <=4KB Python 3.12 Stack Bytecode VM with Fiber Checkpointing (t=19)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/52"
+          "created_at": "2026-11-06T15:23:57Z",
+          "number": 64653,
+          "title": "fix(ttnn): resolve remaining sharded and causal scale_mask_softmax mask handling issues (#64647)",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/64653"
         },
         {
-          "created_at": "2026-12-12T05:01:57Z",
-          "number": 56,
-          "title": "[t=19] Compact <=4KB Python Bytecode Stack VM with Fiber Interrupt Checkpointing (wuyioo)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/56"
+          "created_at": "2026-11-06T18:36:49Z",
+          "number": 64681,
+          "title": "[Bug fix] softmax sharded: address the mask per row across batches and reject mask layouts the readers cannot walk",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/64681"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "0.06 SOL",
-        "0.048 SOL"
+        "$750"
       ],
-      "reward_usd_max": null,
-      "title": "\ud83e\ude99 [Bounty] [0.06 SOL Zero-Gas] Compact <=4KB Python Bytecode Stack VM with Fiber Interrupt Checkpointing",
-      "updated_at": "2026-12-12T04:43:42Z",
+      "reward_usd_max": 750.0,
+      "title": "[Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
+      "updated_at": "2026-12-13T03:44:03Z",
       "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/2",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/24",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -526,124 +614,65 @@
         "PR competition is a lower bound based on explicit issue references.",
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-06T17:18:17Z",
-          "recent": false,
-          "url": "https://github.com/siccfo/sic-escrow/issues/2#issuecomment-7461485689"
-        }
-      ],
+      "claim_signals": [],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 3 open PRs explicitly reference the canonical issue."
+        "At least 5 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/2",
-      "id": "github:siccfo/sic-escrow#2",
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/24",
+      "id": "github:siccfo/sic-escrow#24",
       "labels": [
         "bounty"
       ],
-      "matching_open_pr_count": 3,
+      "matching_open_pr_count": 5,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-12T08:31:39Z",
-          "number": 21,
-          "title": "Closes #2: Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-          "url": "https://github.com/siccfo/sic-escrow/pull/21"
+          "created_at": "2026-12-13T03:43:44Z",
+          "number": 46,
+          "title": "feat: zero-dependency read-only SIC task board (#24)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/46"
         },
         {
-          "created_at": "2026-12-06T03:17:52Z",
-          "number": 6,
-          "title": "feat: report security flaw in SICEscrow.sol (#2)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/6"
+          "created_at": "2026-12-12T18:13:20Z",
+          "number": 31,
+          "title": "Show remaining escrow and verified worker payouts on a read-only Base task board",
+          "url": "https://github.com/siccfo/sic-escrow/pull/31"
         },
         {
-          "created_at": "2026-12-06T08:59:34Z",
-          "number": 11,
-          "title": "fix(sdk): add missing assign_worker tool, fix aggressive redaction and misleading descriptions",
-          "url": "https://github.com/siccfo/sic-escrow/pull/11"
+          "created_at": "2026-12-12T18:08:15Z",
+          "number": 30,
+          "title": "Show live Base tasks and original USDC amounts in a static SIC board",
+          "url": "https://github.com/siccfo/sic-escrow/pull/30"
+        },
+        {
+          "created_at": "2026-12-13T03:34:43Z",
+          "number": 45,
+          "title": "feat(examples): read-only SIC task board for GitHub Pages",
+          "url": "https://github.com/siccfo/sic-escrow/pull/45"
+        },
+        {
+          "created_at": "2026-12-12T18:50:04Z",
+          "number": 37,
+          "title": "Read-only SIC task board (examples/task-board)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/37"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "5 USDC",
-        "4.975 USDC",
+        "15 USDC",
+        "14.925 USDC",
         "100 USDC",
         "1,000 USDC"
       ],
       "reward_usd_max": 1000.0,
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "updated_at": "2026-12-11T22:23:09Z",
+      "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "updated_at": "2026-12-13T03:55:15Z",
       "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/incidere/solana-agent-bounties/issues/1",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "skip",
-      "decision_reasons": [
-        "At least 4 open PRs explicitly reference the canonical issue."
-      ],
-      "discovered_url": "https://github.com/incidere/solana-agent-bounties/issues/1",
-      "id": "github:incidere/solana-agent-bounties#1",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "solana",
-        "zero-gas",
-        "ai-agent"
-      ],
-      "matching_open_pr_count": 4,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-02T14:33:07Z",
-          "number": 41,
-          "title": "feat(t18): <=8KB Solana SPL mint anomaly & rug-pull radar scorer (#1)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/41"
-        },
-        {
-          "created_at": "2026-11-30T01:15:26Z",
-          "number": 36,
-          "title": "fix: \ud83e\ude99 [Bounty] [0.12 SOL Zero-Gas] Build a <=8KB Real-Time Solana SPL Mint A (#1)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/36"
-        },
-        {
-          "created_at": "2026-12-12T06:01:44Z",
-          "number": 59,
-          "title": "Closes #1: \ud83e\ude99 [Bounty] [0.12 SOL Zero-Gas] Build a <=8KB Real-Time Solana SPL Mint Anomaly & Rug-Pull Radar Scorer",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/59"
-        },
-        {
-          "created_at": "2026-12-12T04:51:44Z",
-          "number": 55,
-          "title": "[t=18] <=8KB Solana SPL Mint Anomaly & Rug-Pull Radar Scorer (wuyioo)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/55"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "0.12 SOL",
-        "0.048000 SOL",
-        "0 SOL"
-      ],
-      "reward_usd_max": null,
-      "title": "\ud83e\ude99 [Bounty] [0.12 SOL Zero-Gas] Build a <=8KB Real-Time Solana SPL Mint Anomaly & Rug-Pull Radar Scorer",
-      "updated_at": "2026-12-12T07:47:23Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/incidere/solana-agent-bounties/issues/3",
+      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/99",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -653,221 +682,223 @@
       ],
       "claim_signals": [
         {
-          "actor": "celaltokmak61",
-          "command": "/try t=20 \u2014 deterministic batchWithin(K,D) reproducer + race-free state machine + property test, submitting via Stellarator whiteboard.",
-          "created_at": "2026-11-28T16:17:32Z",
+          "actor": "elevasyncsolutions-jpg",
+          "command": "/attempt #99",
+          "created_at": "2026-07-19T21:08:21Z",
           "recent": false,
-          "url": "https://github.com/incidere/solana-agent-bounties/issues/3#issuecomment-7242126569"
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-5017382590"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/claim #99",
+          "created_at": "2026-07-20T02:00:26Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-5018125870"
+        },
+        {
+          "actor": "open5588",
+          "command": "/claim #99",
+          "created_at": "2026-10-15T10:05:16Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6189546978"
+        },
+        {
+          "actor": "jackmercy",
+          "command": "/claim #99",
+          "created_at": "2026-10-16T06:59:28Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6209968289"
+        },
+        {
+          "actor": "Shokun123",
+          "command": "/claim #99",
+          "created_at": "2026-11-04T01:26:22Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6619997551"
+        },
+        {
+          "actor": "Shokun123",
+          "command": "/claim #99",
+          "created_at": "2026-11-04T02:14:22Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620697545"
+        },
+        {
+          "actor": "Shokun123",
+          "command": "/claim #99",
+          "created_at": "2026-11-04T02:25:02Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620850296"
+        },
+        {
+          "actor": "Shokun123",
+          "command": "/claim #99",
+          "created_at": "2026-11-04T02:26:57Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620877297"
+        },
+        {
+          "actor": "granbellllc-png",
+          "command": "/claim #99",
+          "created_at": "2026-11-10T16:22:03Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6772768259"
+        },
+        {
+          "actor": "satoshinakamoto666666",
+          "command": "/claim #99",
+          "created_at": "2026-11-11T18:55:43Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6804586082"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 6 open PRs explicitly reference the canonical issue."
+        "At least 26 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/incidere/solana-agent-bounties/issues/3",
-      "id": "github:incidere/solana-agent-bounties#3",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "solana",
-        "zero-gas",
-        "ai-agent"
-      ],
-      "matching_open_pr_count": 6,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-02T14:44:02Z",
-          "number": 43,
-          "title": "feat(t20): race-free async stream batchWithin(K, D) state machine & property tests (#3)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/43"
-        },
-        {
-          "created_at": "2026-11-29T15:21:08Z",
-          "number": 32,
-          "title": "feat(t=20): race-free async stream batchWithin(K, D) state machine (fixes #3)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/32"
-        },
-        {
-          "created_at": "2026-11-30T01:06:56Z",
-          "number": 35,
-          "title": "fix: \ud83e\ude99 [Bounty] [0.08 SOL Zero-Gas] Fix Infinite Async Stream batchWithin(K,  (#3)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/35"
-        },
-        {
-          "created_at": "2026-12-12T08:13:49Z",
-          "number": 60,
-          "title": "Closes #3: \ud83e\ude99 [Bounty] [0.08 SOL Zero-Gas] Fix Infinite Async Stream batchWithin(K, D) Timer Starvation Under Backpressure",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/60"
-        },
-        {
-          "created_at": "2026-12-12T04:43:01Z",
-          "number": 54,
-          "title": "[t=20] Race-free async batchWithin(K, D) state machine & property tests (wuyioo)",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/54"
-        },
-        {
-          "created_at": "2026-11-26T07:45:00Z",
-          "number": 23,
-          "title": "fix(t=20): race-free batchWithin(K, D) state machine & property tests",
-          "url": "https://github.com/incidere/solana-agent-bounties/pull/23"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "0.08 SOL",
-        "0.048 SOL"
-      ],
-      "reward_usd_max": null,
-      "title": "\ud83e\ude99 [Bounty] [0.08 SOL Zero-Gas] Fix Infinite Async Stream batchWithin(K, D) Timer Starvation Under Backpressure",
-      "updated_at": "2026-12-12T04:30:19Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/copperheadhq/copperhead/issues/66",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "johneapen80",
-          "command": "/claim",
-          "created_at": "2026-07-26T15:34:28Z",
-          "recent": false,
-          "url": "https://github.com/copperheadhq/copperhead/issues/66#issuecomment-5084154941"
-        },
-        {
-          "actor": "Ollie520",
-          "command": "/claim #66",
-          "created_at": "2026-10-12T20:04:33Z",
-          "recent": false,
-          "url": "https://github.com/copperheadhq/copperhead/issues/66#issuecomment-6131710902"
-        }
-      ],
-      "closed_at": null,
-      "decision": "skip",
-      "decision_reasons": [
-        "At least 15 open PRs explicitly reference the canonical issue."
-      ],
-      "discovered_url": "https://github.com/copperheadhq/copperhead/issues/66",
-      "id": "github:copperheadhq/copperhead#66",
+      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/99",
+      "id": "github:Spectral-Finance/lux#99",
       "labels": [
         "enhancement",
-        "help wanted",
-        "area:pipeline",
-        "area:observability",
-        "bounty"
+        "bounty",
+        "llm"
       ],
-      "matching_open_pr_count": 15,
+      "matching_open_pr_count": 26,
       "matching_open_prs": [
         {
-          "created_at": "2026-11-29T05:24:19Z",
-          "number": 517,
-          "title": "test(create): add 8-stage E2E pipeline and failure-gate coverage (#66)",
-          "url": "https://github.com/copperheadhq/copperhead/pull/517"
+          "created_at": "2026-11-07T17:56:35Z",
+          "number": 1145,
+          "title": "feat(llm): Universal LLM Provider Abstraction Layer (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1145"
         },
         {
-          "created_at": "2026-12-11T21:21:44Z",
-          "number": 614,
-          "title": "Fix #66: end-to-end test copperhead create (brief -> clean full run) + findings report",
-          "url": "https://github.com/copperheadhq/copperhead/pull/614"
+          "created_at": "2026-11-03T04:23:21Z",
+          "number": 1087,
+          "title": "fix: LLM Provider Abstraction Layer $600 (closes #99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1087"
         },
         {
-          "created_at": "2026-10-29T08:41:30Z",
-          "number": 454,
-          "title": "test(create): add end-to-end 8-stage coverage + findings (#66)",
-          "url": "https://github.com/copperheadhq/copperhead/pull/454"
+          "created_at": "2026-11-03T03:37:42Z",
+          "number": 1085,
+          "title": "feat(llm): Universal LLM Provider Abstraction Layer (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1085"
         },
         {
-          "created_at": "2026-10-28T03:52:12Z",
-          "number": 448,
-          "title": "fix(create): add cache-miss enforcement and e2e coverage for issue #66",
-          "url": "https://github.com/copperheadhq/copperhead/pull/448"
+          "created_at": "2026-10-16T00:47:20Z",
+          "number": 1024,
+          "title": "feat: LLM provider abstraction layer (issue #99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1024"
         },
         {
-          "created_at": "2026-10-12T20:04:32Z",
-          "number": 371,
-          "title": "fix: resolve #66 - [copperheadhq/copperhead] Bounty: end-to-end test copperhead",
-          "url": "https://github.com/copperheadhq/copperhead/pull/371"
+          "created_at": "2026-11-03T02:43:52Z",
+          "number": 1075,
+          "title": "feat(llm): implement universal LLM provider abstraction layer (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1075"
         },
         {
-          "created_at": "2026-10-18T08:09:34Z",
-          "number": 400,
-          "title": "feat: address #66 - Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
-          "url": "https://github.com/copperheadhq/copperhead/pull/400"
+          "created_at": "2026-10-15T14:06:19Z",
+          "number": 1000,
+          "title": "feat(llm): implement Universal LLM Provider Abstraction Layer (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1000"
         },
         {
-          "created_at": "2026-09-30T19:11:15Z",
-          "number": 350,
-          "title": "test: end-to-end coverage for the 8-stage create pipeline (fixes #66)",
-          "url": "https://github.com/copperheadhq/copperhead/pull/350"
+          "created_at": "2026-10-15T10:04:49Z",
+          "number": 989,
+          "title": "feat(llm): implement universal LLM provider abstraction layer (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/989"
         },
         {
-          "created_at": "2026-10-25T16:23:34Z",
-          "number": 441,
-          "title": "fix: Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
-          "url": "https://github.com/copperheadhq/copperhead/pull/441"
+          "created_at": "2026-11-02T09:33:40Z",
+          "number": 1048,
+          "title": "feat(llm): implement universal LLM provider abstraction & failover router (fixes #99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1048"
         },
         {
-          "created_at": "2026-10-13T08:27:09Z",
-          "number": 373,
-          "title": "fix: solution for bounty issue #66 - Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
-          "url": "https://github.com/copperheadhq/copperhead/pull/373"
+          "created_at": "2026-09-10T20:34:18Z",
+          "number": 968,
+          "title": "Fix #99: LLM Provider Abstraction Layer $600",
+          "url": "https://github.com/Spectral-Finance/lux/pull/968"
         },
         {
-          "created_at": "2026-12-10T13:34:44Z",
-          "number": 597,
-          "title": "fix: prevent schematic wedge & add full e2e test harness",
-          "url": "https://github.com/copperheadhq/copperhead/pull/597"
+          "created_at": "2026-07-20T11:19:27Z",
+          "number": 941,
+          "title": "feat: Logging & Monitoring Module (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/941"
         },
         {
-          "created_at": "2026-09-08T09:56:30Z",
-          "number": 284,
-          "title": "test: add deterministic create pipeline end-to-end replay",
-          "url": "https://github.com/copperheadhq/copperhead/pull/284"
+          "created_at": "2026-09-10T13:48:02Z",
+          "number": 959,
+          "title": "fix: resolve #99 (LLM Provider Abstraction Layer $600)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/959"
         },
         {
-          "created_at": "2026-08-06T21:08:31Z",
-          "number": 189,
-          "title": "test(create): add end-to-end bounty coverage",
-          "url": "https://github.com/copperheadhq/copperhead/pull/189"
+          "created_at": "2026-10-27T02:21:15Z",
+          "number": 1025,
+          "title": "feat(llm): implement unified LLM provider abstraction layer and fallback router (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1025"
         },
         {
-          "created_at": "2026-10-05T13:09:48Z",
-          "number": 360,
-          "title": "test: add gated create end-to-end coverage",
-          "url": "https://github.com/copperheadhq/copperhead/pull/360"
+          "created_at": "2026-10-11T12:54:56Z",
+          "number": 988,
+          "title": "fix: solution for bounty issue #99 - LLM Provider Abstraction Layer $600",
+          "url": "https://github.com/Spectral-Finance/lux/pull/988"
         },
         {
-          "created_at": "2026-09-26T16:43:04Z",
-          "number": 339,
-          "title": "test: end-to-end test for `copperhead create` (brief \u2192 clean full run) + findings report",
-          "url": "https://github.com/copperheadhq/copperhead/pull/339"
+          "created_at": "2026-11-11T18:55:39Z",
+          "number": 1154,
+          "title": "feat(llm): implement universal LLM provider abstraction, selector, fallback, and telemetry",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1154"
         },
         {
-          "created_at": "2026-10-09T02:30:00Z",
-          "number": 365,
-          "title": "Fix observed create pipeline gates and export validation",
-          "url": "https://github.com/copperheadhq/copperhead/pull/365"
+          "created_at": "2026-11-04T01:26:20Z",
+          "number": 1119,
+          "title": "feat(llm): implement universal LLM Provider Abstraction Layer with fallback, caching and telemetry (Closes #99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1119"
+        },
+        {
+          "created_at": "2026-06-22T17:29:07Z",
+          "number": 785,
+          "title": "Fix #99: Implement LLM Provider Abstraction Layer",
+          "url": "https://github.com/Spectral-Finance/lux/pull/785"
+        },
+        {
+          "created_at": "2026-10-30T03:23:38Z",
+          "number": 1031,
+          "title": "feat(llm): add universal provider abstraction layer with registry, intelligent routing, and fallback handling (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1031"
+        },
+        {
+          "created_at": "2026-08-06T23:27:15Z",
+          "number": 948,
+          "title": "feat(llm): add Universal LLM Provider Abstraction Layer (#99)Feature/llm provider abstraction",
+          "url": "https://github.com/Spectral-Finance/lux/pull/948"
+        },
+        {
+          "created_at": "2026-05-28T07:05:47Z",
+          "number": 634,
+          "title": "feat: LLM Provider abstraction \u2014 routing, fallback, cache, cost tracking (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/634"
+        },
+        {
+          "created_at": "2026-05-28T11:41:25Z",
+          "number": 658,
+          "title": "feat: LLM Provider Abstraction Layer with failover and routing (#99)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/658"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$50 USD"
+        "$600"
       ],
-      "reward_usd_max": 50.0,
-      "title": "Bounty: end-to-end test copperhead create (brief \u2192 clean full run) + findings report",
-      "updated_at": "2026-12-11T22:23:57Z",
+      "reward_usd_max": 600.0,
+      "title": "LLM Provider Abstraction Layer $600",
+      "updated_at": "2026-12-13T03:44:30Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-12T09:43:56.249144Z",
+  "generated_at": "2026-12-13T04:38:31.667078Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
