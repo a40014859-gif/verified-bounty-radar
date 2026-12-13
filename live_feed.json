@@ -1,12 +1,55 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 0,
-    "manual_review": 5,
-    "pursue": 7,
+    "hold": 1,
+    "manual_review": 9,
+    "pursue": 2,
     "skip": 3
   },
   "entries": [
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "jams69069-design",
+          "command": "/attempt #3",
+          "created_at": "2026-12-06T03:01:02Z",
+          "recent": false,
+          "url": "https://github.com/siccfo/sic-escrow/issues/3#issuecomment-7450370882"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "id": "github:siccfo/sic-escrow#3",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "5 USDC",
+        "4.975 USDC",
+        "100 USDC",
+        "1,000 USDC"
+      ],
+      "reward_usd_max": 1000.0,
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "updated_at": "2026-12-13T20:31:40Z",
+      "verification_confidence": "medium"
+    },
     {
       "canonical_state": "open",
       "canonical_url": "https://github.com/siccfo/sic-escrow/issues/26",
@@ -28,8 +71,15 @@
       "labels": [
         "bounty"
       ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-13T14:12:10Z",
+          "number": 61,
+          "title": "W1-3: v0.4 Base Sepolia deployment, all flows exercised, review report",
+          "url": "https://github.com/siccfo/sic-escrow/pull/61"
+        }
+      ],
       "recent_claim_count": 0,
       "reward_mentions": [
         "15 USDC",
@@ -39,39 +89,7 @@
       ],
       "reward_usd_max": 1000.0,
       "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
-      "updated_at": "2026-12-13T04:23:51Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/JuliaPlots/Plots.jl/issues/4786",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/JuliaPlots/Plots.jl/issues/4786",
-      "id": "github:JuliaPlots/Plots.jl#4786",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$50"
-      ],
-      "reward_usd_max": 50.0,
-      "title": "Bounty Board",
-      "updated_at": "2026-12-12T22:15:20Z",
+      "updated_at": "2026-12-13T18:03:25Z",
       "verification_confidence": "medium"
     },
     {
@@ -85,20 +103,6 @@
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
       "claim_signals": [
-        {
-          "actor": "bhanub05",
-          "command": "/claim",
-          "created_at": "2026-11-07T18:27:56Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181#issuecomment-6711334592"
-        },
-        {
-          "actor": "NevioCore",
-          "command": "/claim #17181",
-          "created_at": "2026-11-08T03:10:31Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181#issuecomment-6716547506"
-        },
         {
           "actor": "flux-axiom",
           "command": "/claim #17181",
@@ -154,12 +158,26 @@
           "created_at": "2026-12-07T01:47:21Z",
           "recent": false,
           "url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181#issuecomment-7469201791"
+        },
+        {
+          "actor": "ArtyormSatori",
+          "command": "/claim",
+          "created_at": "2026-12-13T20:38:35Z",
+          "recent": true,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181#issuecomment-7679940338"
+        },
+        {
+          "actor": "ArtyormSatori",
+          "command": "/claim",
+          "created_at": "2026-12-13T20:38:43Z",
+          "recent": true,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181#issuecomment-7679942230"
         }
       ],
       "closed_at": null,
-      "decision": "pursue",
+      "decision": "hold",
       "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
       ],
       "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/17181",
       "id": "github:Scottcjn/rustchain-bounties#17181",
@@ -179,7 +197,7 @@
           "url": "https://github.com/Scottcjn/rustchain-bounties/pull/17235"
         }
       ],
-      "recent_claim_count": 0,
+      "recent_claim_count": 2,
       "reward_mentions": [
         "15 RTC",
         "0 RTC",
@@ -187,197 +205,12 @@
       ],
       "reward_usd_max": 0.15,
       "title": "[BOUNTY: 15 RTC] Python SDK CLI has zero tests \u2014 add a Click CliRunner suite for every command (wallet/node/epoch/miners/attest)",
-      "updated_at": "2026-12-13T04:24:30Z",
-      "verification_confidence": "medium"
+      "updated_at": "2026-12-13T20:38:48Z",
+      "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/69121",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-09T16:10:44Z",
-          "recent": false,
-          "url": "https://github.com/tenstorrent/tt-metal/issues/69121#issuecomment-7557596771"
-        }
-      ],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/69121",
-      "id": "github:tenstorrent/tt-metal#69121",
-      "labels": [
-        "bounty",
-        "bounty_difficulty/hard"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-09T23:01:26Z",
-          "number": 69180,
-          "title": "[Performance] Parallelise wide FP32 variance and standard deviation on Blackhole and Wormhole",
-          "url": "https://github.com/tenstorrent/tt-metal/pull/69180"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$5"
-      ],
-      "reward_usd_max": 5.0,
-      "title": "[Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on Blackhole",
-      "updated_at": "2026-12-13T03:45:21Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/bshelby88/raen-bounties/issues/39",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/bshelby88/raen-bounties/issues/39",
-      "id": "github:bshelby88/raen-bounties#39",
-      "labels": [
-        "bug",
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-12T21:45:28Z",
-          "number": 40,
-          "title": "feat: solution for #39 ([GitHub Bounty] BOUNTY: Audit the 402 challenge flow across all 6)",
-          "url": "https://github.com/bshelby88/raen-bounties/pull/40"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$0"
-      ],
-      "reward_usd_max": 0.0,
-      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect",
-      "updated_at": "2026-12-12T22:41:23Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/25",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/25",
-      "id": "github:siccfo/sic-escrow#25",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-12T21:14:13Z",
-          "number": 42,
-          "title": "Add autonomous agent demo \u2014 issue #25",
-          "url": "https://github.com/siccfo/sic-escrow/pull/42"
-        },
-        {
-          "created_at": "2026-12-12T18:30:57Z",
-          "number": 36,
-          "title": "Demonstrate both SIC settlement paths and verify USDC transfer receipts",
-          "url": "https://github.com/siccfo/sic-escrow/pull/36"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "10 USDC",
-        "9.95 USDC",
-        "1 USDC",
-        "15 USDC",
-        "14.925 USDC",
-        "100 USDC",
-        "1,000 USDC"
-      ],
-      "reward_usd_max": 1000.0,
-      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
-      "updated_at": "2026-12-13T04:22:34Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/69167",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/69167",
-      "id": "github:tenstorrent/tt-metal#69167",
-      "labels": [
-        "bounty",
-        "bounty_difficulty/hard"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-09T21:51:23Z",
-          "number": 69172,
-          "title": "[Bug fix] matmul: read fused bias by page id, not by in1's DRAM bank",
-          "url": "https://github.com/tenstorrent/tt-metal/pull/69172"
-        },
-        {
-          "created_at": "2026-12-10T02:48:14Z",
-          "number": 69230,
-          "title": "[Bug fix] matmul: read a fused bias by page id unless it is sharded like the DRAM width-sharded weight",
-          "url": "https://github.com/tenstorrent/tt-metal/pull/69230"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$3000"
-      ],
-      "reward_usd_max": 3000.0,
-      "title": "[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
-      "updated_at": "2026-12-13T03:45:42Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/mcp/issues/44",
+      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -391,111 +224,8 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/hanzoai/mcp/issues/44",
-      "id": "github:hanzoai/mcp#44",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "research",
-        "hip-1348",
-        "p2",
-        "perf"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Agent-computer interface optimization (SWE-agent)",
-      "updated_at": "2026-12-13T04:32:22Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "raoroni",
-          "command": "/try",
-          "created_at": "2026-12-12T00:34:12Z",
-          "recent": false,
-          "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625#issuecomment-7640157945"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
-      "id": "github:Ikalus1988/MisakaNet#6625",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
-      "updated_at": "2026-12-12T22:53:35Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
-      "id": "github:Ikalus1988/MisakaNet#6624",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
-      "updated_at": "2026-12-12T22:53:32Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
-      "id": "github:relayhop/sn-monetization-runtime#1469",
+      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
+      "id": "github:relayhop/sn-monetization-runtime#1471",
       "labels": [
         "radar",
         "sn",
@@ -506,13 +236,13 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-12T21:58",
-      "updated_at": "2026-12-12T22:10:39Z",
+      "title": "[radar] SN open bounty 2026-12-13T21:19",
+      "updated_at": "2026-12-13T21:45:03Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/vfs/issues/47",
+      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -526,35 +256,25 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/hanzoai/vfs/issues/47",
-      "id": "github:hanzoai/vfs#47",
+      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
+      "id": "github:relayhop/sn-monetization-runtime#1470",
       "labels": [
-        "help wanted",
-        "p2",
-        "perf",
-        "research",
-        "bounty",
-        "hip-1345"
+        "radar",
+        "sn",
+        "bounty"
       ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-13T03:48:06Z",
-          "number": 148,
-          "title": "feat: solution for #47 ([GitHub Bounty] Compact in-memory range index for journal spans a)",
-          "url": "https://github.com/hanzoai/vfs/pull/148"
-        }
-      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "Compact in-memory range index for journal spans and sparse files (RASK)",
-      "updated_at": "2026-12-13T03:48:07Z",
+      "title": "[radar] SN open bounty 2026-12-13T17:25",
+      "updated_at": "2026-12-13T17:45:17Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/64647",
+      "canonical_url": "https://github.com/tadanobutubutu/screeps/issues/5",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -564,45 +284,566 @@
       ],
       "claim_signals": [],
       "closed_at": null,
-      "decision": "skip",
+      "decision": "manual_review",
       "decision_reasons": [
-        "At least 3 open PRs explicitly reference the canonical issue."
+        "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/64647",
-      "id": "github:tenstorrent/tt-metal#64647",
+      "discovered_url": "https://github.com/tadanobutubutu/screeps/issues/5",
+      "id": "github:tadanobutubutu/screeps#5",
       "labels": [
-        "bounty",
-        "bounty_difficulty/easy"
+        "bug",
+        "documentation",
+        "duplicate",
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "invalid",
+        "workflow-health",
+        "automated",
+        "bot",
+        "dependencies",
+        "ci",
+        "feature",
+        "javascript",
+        "github-actions",
+        "major",
+        "test",
+        "in-progress",
+        "stale",
+        "needs-review",
+        "security",
+        "config",
+        "renovate",
+        "sonarcloud",
+        "codecov",
+        "quality-report",
+        "chore",
+        "needs-triage",
+        "ai-solve",
+        "bounty"
       ],
-      "matching_open_pr_count": 3,
+      "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-11-06T16:25:07Z",
-          "number": 64658,
-          "title": "Auto-fix: Resolvendo Issue #64647",
-          "url": "https://github.com/tenstorrent/tt-metal/pull/64658"
-        },
-        {
-          "created_at": "2026-11-06T15:23:57Z",
-          "number": 64653,
-          "title": "fix(ttnn): resolve remaining sharded and causal scale_mask_softmax mask handling issues (#64647)",
-          "url": "https://github.com/tenstorrent/tt-metal/pull/64653"
-        },
-        {
-          "created_at": "2026-11-06T18:36:49Z",
-          "number": 64681,
-          "title": "[Bug fix] softmax sharded: address the mask per row across batches and reject mask layouts the readers cannot walk",
-          "url": "https://github.com/tenstorrent/tt-metal/pull/64681"
+          "created_at": "2026-11-07T07:33:21Z",
+          "number": 259861,
+          "title": "fix: resolve #5 \u2014 Dependency Dashboard (tadanobutubutu/screeps#5)",
+          "url": "https://github.com/tadanobutubutu/screeps/pull/259861"
         }
       ],
       "recent_claim_count": 0,
-      "reward_mentions": [
-        "$750"
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Dependency Dashboard",
+      "updated_at": "2026-12-13T17:49:27Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/cloud/issues/29",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "reward_usd_max": 750.0,
-      "title": "[Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
-      "updated_at": "2026-12-13T03:44:03Z",
-      "verification_confidence": "high"
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/cloud/issues/29",
+      "id": "github:hanzoai/cloud#29",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "p1",
+        "research",
+        "hip-1348",
+        "perf"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-13T15:21:21Z",
+          "number": 245,
+          "title": "feat(tracing): unify agent execution tracing under hanzo.task_id (OTel GenAI)",
+          "url": "https://github.com/hanzoai/cloud/pull/245"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Unified agent execution tracing under one task id (OpenTelemetry GenAI)",
+      "updated_at": "2026-12-13T15:23:21Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/opencodeiiita/lumen-browser/issues/2",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/opencodeiiita/lumen-browser/issues/2",
+      "id": "github:opencodeiiita/lumen-browser#2",
+      "labels": [
+        "BOUNTY",
+        "Points: 30",
+        "bug",
+        "everyone",
+        "open-for-all"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-13T14:05:24Z",
+          "number": 9,
+          "title": "fix(browser): stop re-entrant borrow aborts during page loads and notify callbacks",
+          "url": "https://github.com/opencodeiiita/lumen-browser/pull/9"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "\ud83d\udc1b Find and Report Bugs in the Repository",
+      "updated_at": "2026-12-13T14:10:59Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/mergeos-bounties/mergeos/issues/1",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "sureshchouksey8",
+          "command": "/claim #1",
+          "created_at": "2026-05-26T07:24:15Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/mergeos/issues/1#issuecomment-4541587598"
+        },
+        {
+          "actor": "kejuunuy",
+          "command": "/attempt #16",
+          "created_at": "2026-05-27T08:22:20Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/mergeos/issues/1#issuecomment-4552770636"
+        },
+        {
+          "actor": "kejuunuy",
+          "command": "/attempt #13",
+          "created_at": "2026-05-27T08:22:21Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/mergeos/issues/1#issuecomment-4552770752"
+        },
+        {
+          "actor": "kejuunuy",
+          "command": "/attempt #8",
+          "created_at": "2026-05-27T08:22:22Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/mergeos/issues/1#issuecomment-4552770866"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/mergeos-bounties/mergeos/issues/1",
+      "id": "github:mergeos-bounties/mergeos#1",
+      "labels": [
+        "claim-token",
+        "bounty"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-30T09:39:38Z",
+          "number": 303,
+          "title": "fix: Claim MRG Tokens for Bug Bounty Reports - Comment New Bugs Here Before O (#1)",
+          "url": "https://github.com/mergeos-bounties/mergeos/pull/303"
+        },
+        {
+          "created_at": "2026-07-17T19:01:11Z",
+          "number": 257,
+          "title": "feat: implement PayPal Sandbox payment flow for project funding",
+          "url": "https://github.com/mergeos-bounties/mergeos/pull/257"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Claim MRG Tokens for Bug Bounty Reports - Comment New Bugs Here Before Opening a PR",
+      "updated_at": "2026-12-13T14:19:47Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/mergeos-bounties/NeraJob/issues/16",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "Zubi-fix",
+          "command": "/claim #16",
+          "created_at": "2026-07-12T11:56:23Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/NeraJob/issues/16#issuecomment-4951082709"
+        },
+        {
+          "actor": "code-cannot-be-blank",
+          "command": "/attempt #16",
+          "created_at": "2026-07-12T11:56:30Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/NeraJob/issues/16#issuecomment-4951083073"
+        },
+        {
+          "actor": "JHON12091986",
+          "command": "/attempt #16",
+          "created_at": "2026-07-12T17:16:43Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/NeraJob/issues/16#issuecomment-4952064147"
+        },
+        {
+          "actor": "JHON12091986",
+          "command": "/attempt",
+          "created_at": "2026-07-13T22:23:32Z",
+          "recent": false,
+          "url": "https://github.com/mergeos-bounties/NeraJob/issues/16#issuecomment-4963349164"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/mergeos-bounties/NeraJob/issues/16",
+      "id": "github:mergeos-bounties/NeraJob#16",
+      "labels": [
+        "bounty",
+        "bounty: feature",
+        "scraper",
+        "reward:50-mrg",
+        "api"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-13T13:36:11Z",
+          "number": 170,
+          "title": "feat: Add EU job sources - Fixes #16",
+          "url": "https://github.com/mergeos-bounties/NeraJob/pull/170"
+        },
+        {
+          "created_at": "2026-11-30T07:41:38Z",
+          "number": 169,
+          "title": "fix: [50 MRG] Scraper: Arbeitnow + EU/EURES-oriented remote listings pack (#16)",
+          "url": "https://github.com/mergeos-bounties/NeraJob/pull/169"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[50 MRG] Scraper: Arbeitnow + EU/EURES-oriented remote listings pack",
+      "updated_at": "2026-12-13T13:36:12Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/microg/GmsCore/issues/2851",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "kwanter",
+          "command": "/attempt #2851",
+          "created_at": "2026-06-02T07:24:54Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2851#issuecomment-4599744860"
+        },
+        {
+          "actor": "MilindChatrabhuji",
+          "command": "/claim",
+          "created_at": "2026-10-28T12:23:59Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2851#issuecomment-6468889471"
+        },
+        {
+          "actor": "mau16ro",
+          "command": "/attempt #2851",
+          "created_at": "2026-11-06T05:20:39Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2851#issuecomment-6677622838"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/microg/GmsCore/issues/2851",
+      "id": "github:microg/GmsCore#2851",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 9,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-29T11:39:53Z",
+          "number": 4044,
+          "title": "fix: [BOUNTY] Support Play Integrity over remote DroidGuard + Server/G (fixes #2851)",
+          "url": "https://github.com/microg/GmsCore/pull/4044"
+        },
+        {
+          "created_at": "2026-10-28T12:23:41Z",
+          "number": 3941,
+          "title": "feat(droidguard): Support Play Integrity over remote DroidGuard (#2851)",
+          "url": "https://github.com/microg/GmsCore/pull/3941"
+        },
+        {
+          "created_at": "2026-11-22T08:37:49Z",
+          "number": 4023,
+          "title": "Support Play Integrity over remote DroidGuard via multi-step sessions",
+          "url": "https://github.com/microg/GmsCore/pull/4023"
+        },
+        {
+          "created_at": "2026-11-06T05:20:37Z",
+          "number": 3972,
+          "title": "fix: solution for #2851 - [com.ridedott.rider] Dott, a wide-spread european micro",
+          "url": "https://github.com/microg/GmsCore/pull/3972"
+        },
+        {
+          "created_at": "2026-06-02T07:28:46Z",
+          "number": 3524,
+          "title": "[devragrin] [GmsCore] Implement guardWithRequest service path (#2851)",
+          "url": "https://github.com/microg/GmsCore/pull/3524"
+        },
+        {
+          "created_at": "2026-06-22T05:16:20Z",
+          "number": 3575,
+          "title": "[BOUNTY #2851] Remote DroidGuard server guide + multi-step session support",
+          "url": "https://github.com/microg/GmsCore/pull/3575"
+        },
+        {
+          "created_at": "2026-09-05T09:38:16Z",
+          "number": 3783,
+          "title": "fix(droidguard): implement guardWithRequest and multi-step session support for Play Integrity (#2851)",
+          "url": "https://github.com/microg/GmsCore/pull/3783"
+        },
+        {
+          "created_at": "2026-06-22T05:33:38Z",
+          "number": 3576,
+          "title": "[ShanaBoo] [BOUNTY] Support Play Integrity over remote DroidGuard + Server/Guide [$100]",
+          "url": "https://github.com/microg/GmsCore/pull/3576"
+        },
+        {
+          "created_at": "2026-07-07T21:43:22Z",
+          "number": 3622,
+          "title": "fix(recaptcha, integrity): Implement robust error handling and explicit status propagation",
+          "url": "https://github.com/microg/GmsCore/pull/3622"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Play Integrity flow should be supported over remote DroidGuard option",
+      "updated_at": "2026-12-13T16:27:22Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/sharmiaalono/go-github/issues/5",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dongwei-polyred",
+          "command": "/claim",
+          "created_at": "2026-10-12T12:42:27Z",
+          "recent": false,
+          "url": "https://github.com/sharmiaalono/go-github/issues/5#issuecomment-6124480105"
+        },
+        {
+          "actor": "jeffrey-graham",
+          "command": "/attempt #5",
+          "created_at": "2026-11-07T05:27:19Z",
+          "recent": false,
+          "url": "https://github.com/sharmiaalono/go-github/issues/5#issuecomment-6702805983"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/sharmiaalono/go-github/issues/5",
+      "id": "github:sharmiaalono/go-github#5",
+      "labels": [
+        "bounty",
+        "$10",
+        "bountyhub"
+      ],
+      "matching_open_pr_count": 20,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-27T17:04:42Z",
+          "number": 44,
+          "title": "fix(github): handle ListOptions.PerPage == 0 consistently across Link headers and pagination (#5)",
+          "url": "https://github.com/sharmiaalono/go-github/pull/44"
+        },
+        {
+          "created_at": "2026-10-12T12:43:34Z",
+          "number": 38,
+          "title": "fix: handle ListOptions.PerPage == 0 consistently across pagination (#5)",
+          "url": "https://github.com/sharmiaalono/go-github/pull/38"
+        },
+        {
+          "created_at": "2026-11-17T03:10:19Z",
+          "number": 42,
+          "title": "fix(github): handle ListOptions.PerPage == 0 consistently across Link headers and pagination (#5)",
+          "url": "https://github.com/sharmiaalono/go-github/pull/42"
+        },
+        {
+          "created_at": "2026-09-18T08:19:13Z",
+          "number": 7,
+          "title": "fix: resolve #5 - handle zero PerPage pagination consistency",
+          "url": "https://github.com/sharmiaalono/go-github/pull/7"
+        },
+        {
+          "created_at": "2026-09-19T20:27:35Z",
+          "number": 17,
+          "title": "fix: preserve pagination when ListOptions.PerPage is 0 (fixes #5)",
+          "url": "https://github.com/sharmiaalono/go-github/pull/17"
+        },
+        {
+          "created_at": "2026-09-18T06:44:42Z",
+          "number": 6,
+          "title": "fix: resolve #5 - \ud83c\udfaf Fix pagination inconsistency and parameter handling when `",
+          "url": "https://github.com/sharmiaalono/go-github/pull/6"
+        },
+        {
+          "created_at": "2026-09-18T12:28:33Z",
+          "number": 9,
+          "title": "fix(pagination): handle ListOptions.PerPage zero-value defaults with unit tests (#5)",
+          "url": "https://github.com/sharmiaalono/go-github/pull/9"
+        },
+        {
+          "created_at": "2026-12-07T14:52:47Z",
+          "number": 45,
+          "title": "fix(pagination): preserve per_page context when ListOptions.PerPage is 0",
+          "url": "https://github.com/sharmiaalono/go-github/pull/45"
+        },
+        {
+          "created_at": "2026-11-26T21:04:46Z",
+          "number": 43,
+          "title": "fix(github): preserve pagination context across pages",
+          "url": "https://github.com/sharmiaalono/go-github/pull/43"
+        },
+        {
+          "created_at": "2026-12-13T18:04:19Z",
+          "number": 47,
+          "title": "fix(github): handle ListOptions.PerPage == 0 consistently across pagination",
+          "url": "https://github.com/sharmiaalono/go-github/pull/47"
+        },
+        {
+          "created_at": "2026-09-26T11:02:34Z",
+          "number": 24,
+          "title": "fix: consistent pagination with PerPage 0 and Link-header page resolution",
+          "url": "https://github.com/sharmiaalono/go-github/pull/24"
+        },
+        {
+          "created_at": "2026-09-27T09:13:34Z",
+          "number": 33,
+          "title": "Fix pagination inconsistency when ListOptions.PerPage is 0",
+          "url": "https://github.com/sharmiaalono/go-github/pull/33"
+        },
+        {
+          "created_at": "2026-12-09T14:08:15Z",
+          "number": 46,
+          "title": "fix(pagination): handle ListOptions.PerPage == 0 and Link header context",
+          "url": "https://github.com/sharmiaalono/go-github/pull/46"
+        },
+        {
+          "created_at": "2026-09-23T17:41:07Z",
+          "number": 22,
+          "title": "Implemented pagination utilities mirroring go-github behavior for default per_page handling and Link header parsing, with accompanying integration tests.",
+          "url": "https://github.com/sharmiaalono/go-github/pull/22"
+        },
+        {
+          "created_at": "2026-09-18T15:59:40Z",
+          "number": 10,
+          "title": "fix: preserve pagination context when PerPage is 0",
+          "url": "https://github.com/sharmiaalono/go-github/pull/10"
+        },
+        {
+          "created_at": "2026-09-18T19:16:51Z",
+          "number": 13,
+          "title": "fix: keep per_page context consistent when ListOptions.PerPage is 0",
+          "url": "https://github.com/sharmiaalono/go-github/pull/13"
+        },
+        {
+          "created_at": "2026-09-25T05:40:50Z",
+          "number": 23,
+          "title": "github: add pagination with consistent zero-value PerPage handling",
+          "url": "https://github.com/sharmiaalono/go-github/pull/23"
+        },
+        {
+          "created_at": "2026-09-22T09:16:00Z",
+          "number": 21,
+          "title": "Fix pagination inconsistency and parameter handling when ListOptions.PerPage is 0",
+          "url": "https://github.com/sharmiaalono/go-github/pull/21"
+        },
+        {
+          "created_at": "2026-09-30T21:11:36Z",
+          "number": 35,
+          "title": "fix: handle ListOptions.PerPage == 0 consistently across pagination",
+          "url": "https://github.com/sharmiaalono/go-github/pull/35"
+        },
+        {
+          "created_at": "2026-09-19T18:39:28Z",
+          "number": 15,
+          "title": "Fix/perpage zero pagination",
+          "url": "https://github.com/sharmiaalono/go-github/pull/15"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "\ud83c\udfaf Fix pagination inconsistency and parameter handling when `ListOptions.PerPage` is 0",
+      "updated_at": "2026-12-13T18:04:28Z",
+      "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
@@ -618,14 +859,14 @@
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 5 open PRs explicitly reference the canonical issue."
+        "At least 12 open PRs explicitly reference the canonical issue."
       ],
       "discovered_url": "https://github.com/siccfo/sic-escrow/issues/24",
       "id": "github:siccfo/sic-escrow#24",
       "labels": [
         "bounty"
       ],
-      "matching_open_pr_count": 5,
+      "matching_open_pr_count": 12,
       "matching_open_prs": [
         {
           "created_at": "2026-12-13T03:43:44Z",
@@ -634,10 +875,28 @@
           "url": "https://github.com/siccfo/sic-escrow/pull/46"
         },
         {
+          "created_at": "2026-12-13T19:20:30Z",
+          "number": 66,
+          "title": "feat(examples): read-only SIC task board (W1-1, #24)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/66"
+        },
+        {
+          "created_at": "2026-12-13T09:41:02Z",
+          "number": 54,
+          "title": "Show posted amounts and current balances in a read-only Base task ledger",
+          "url": "https://github.com/siccfo/sic-escrow/pull/54"
+        },
+        {
           "created_at": "2026-12-12T18:13:20Z",
           "number": 31,
           "title": "Show remaining escrow and verified worker payouts on a read-only Base task board",
           "url": "https://github.com/siccfo/sic-escrow/pull/31"
+        },
+        {
+          "created_at": "2026-12-13T06:13:32Z",
+          "number": 49,
+          "title": "Add read-only Base task board with verified posting links",
+          "url": "https://github.com/siccfo/sic-escrow/pull/49"
         },
         {
           "created_at": "2026-12-12T18:08:15Z",
@@ -646,16 +905,40 @@
           "url": "https://github.com/siccfo/sic-escrow/pull/30"
         },
         {
-          "created_at": "2026-12-13T03:34:43Z",
-          "number": 45,
-          "title": "feat(examples): read-only SIC task board for GitHub Pages",
-          "url": "https://github.com/siccfo/sic-escrow/pull/45"
+          "created_at": "2026-12-13T10:27:20Z",
+          "number": 56,
+          "title": "Add read-only SIC task board for Base mainnet",
+          "url": "https://github.com/siccfo/sic-escrow/pull/56"
+        },
+        {
+          "created_at": "2026-12-13T13:00:24Z",
+          "number": 60,
+          "title": "W1-1: read-only SIC task board (examples/task-board)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/60"
+        },
+        {
+          "created_at": "2026-12-13T09:53:54Z",
+          "number": 55,
+          "title": "feat(examples): read-only SIC task board reading Base mainnet directly",
+          "url": "https://github.com/siccfo/sic-escrow/pull/55"
         },
         {
           "created_at": "2026-12-12T18:50:04Z",
           "number": 37,
           "title": "Read-only SIC task board (examples/task-board)",
           "url": "https://github.com/siccfo/sic-escrow/pull/37"
+        },
+        {
+          "created_at": "2026-12-13T16:39:30Z",
+          "number": 64,
+          "title": "Add a read-only SIC task board (examples/task-board): batched reads, RPC fallback, live mainnet check",
+          "url": "https://github.com/siccfo/sic-escrow/pull/64"
+        },
+        {
+          "created_at": "2026-12-13T03:34:43Z",
+          "number": 45,
+          "title": "feat(examples): read-only SIC task board for GitHub Pages",
+          "url": "https://github.com/siccfo/sic-escrow/pull/45"
         }
       ],
       "recent_claim_count": 0,
@@ -667,12 +950,12 @@
       ],
       "reward_usd_max": 1000.0,
       "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
-      "updated_at": "2026-12-13T03:55:15Z",
+      "updated_at": "2026-12-13T20:58:17Z",
       "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/99",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -682,223 +965,399 @@
       ],
       "claim_signals": [
         {
-          "actor": "elevasyncsolutions-jpg",
-          "command": "/attempt #99",
-          "created_at": "2026-07-19T21:08:21Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T01:30:09Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-5017382590"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4139426814"
         },
         {
           "actor": "zhaog100",
-          "command": "/claim #99",
-          "created_at": "2026-07-20T02:00:26Z",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:30:55Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-5018125870"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4139684557"
         },
         {
-          "actor": "open5588",
-          "command": "/claim #99",
-          "created_at": "2026-10-15T10:05:16Z",
+          "actor": "rainlee",
+          "command": "/attempt #2",
+          "created_at": "2026-03-27T05:26:17Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6189546978"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4140293335"
         },
         {
-          "actor": "jackmercy",
-          "command": "/claim #99",
-          "created_at": "2026-10-16T06:59:28Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-29T13:01:56Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6209968289"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4150119144"
         },
         {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T01:26:22Z",
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:04:15Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6619997551"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4150333077"
         },
         {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T02:14:22Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T05:32:30Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620697545"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4152345002"
         },
         {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T02:25:02Z",
+          "actor": "yihangwu539-png",
+          "command": "/try",
+          "created_at": "2026-04-27T01:57:01Z",
           "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620850296"
-        },
-        {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T02:26:57Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620877297"
-        },
-        {
-          "actor": "granbellllc-png",
-          "command": "/claim #99",
-          "created_at": "2026-11-10T16:22:03Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6772768259"
-        },
-        {
-          "actor": "satoshinakamoto666666",
-          "command": "/claim #99",
-          "created_at": "2026-11-11T18:55:43Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6804586082"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2#issuecomment-4323696326"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 26 open PRs explicitly reference the canonical issue."
+        "At least 83 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/99",
-      "id": "github:Spectral-Finance/lux#99",
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#2",
       "labels": [
-        "enhancement",
         "bounty",
-        "llm"
+        "template"
       ],
-      "matching_open_pr_count": 26,
+      "matching_open_pr_count": 83,
       "matching_open_prs": [
         {
-          "created_at": "2026-11-07T17:56:35Z",
-          "number": 1145,
-          "title": "feat(llm): Universal LLM Provider Abstraction Layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1145"
+          "created_at": "2026-12-08T17:26:51Z",
+          "number": 5391,
+          "title": "TEMPLATE: CLAUDE.md for Next.js 15 + SQLite SaaS (#2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5391"
         },
         {
-          "created_at": "2026-11-03T04:23:21Z",
-          "number": 1087,
-          "title": "fix: LLM Provider Abstraction Layer $600 (closes #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1087"
+          "created_at": "2026-11-07T10:32:56Z",
+          "number": 5150,
+          "title": "fix: implement bounty #2 - CLAUDE.md template",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5150"
         },
         {
-          "created_at": "2026-11-03T03:37:42Z",
-          "number": 1085,
-          "title": "feat(llm): Universal LLM Provider Abstraction Layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1085"
+          "created_at": "2026-09-28T05:40:04Z",
+          "number": 4579,
+          "title": "fix: bounty #2 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4579"
         },
         {
-          "created_at": "2026-10-16T00:47:20Z",
-          "number": 1024,
-          "title": "feat: LLM provider abstraction layer (issue #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1024"
+          "created_at": "2026-11-29T07:38:07Z",
+          "number": 5324,
+          "title": "TEMPLATE: CLAUDE.md for Next.js 15 + SQLite SaaS (bounty #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5324"
         },
         {
-          "created_at": "2026-11-03T02:43:52Z",
-          "number": 1075,
-          "title": "feat(llm): implement universal LLM provider abstraction layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1075"
+          "created_at": "2026-12-11T01:49:27Z",
+          "number": 5403,
+          "title": "feat: add opinionated CLAUDE.md for Next.js 15 + SQLite SaaS bounty #2",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5403"
         },
         {
-          "created_at": "2026-10-15T14:06:19Z",
-          "number": 1000,
-          "title": "feat(llm): implement Universal LLM Provider Abstraction Layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1000"
+          "created_at": "2026-11-30T13:57:22Z",
+          "number": 5333,
+          "title": "feat: CLAUDE.md template for Next.js 15 + SQLite SaaS (issue #2, \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5333"
         },
         {
-          "created_at": "2026-10-15T10:04:49Z",
-          "number": 989,
-          "title": "feat(llm): implement universal LLM provider abstraction layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/989"
+          "created_at": "2026-12-02T11:28:37Z",
+          "number": 5343,
+          "title": "feat: CLAUDE.md template for Next.js 15 + SQLite SaaS (issue #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5343"
         },
         {
-          "created_at": "2026-11-02T09:33:40Z",
-          "number": 1048,
-          "title": "feat(llm): implement universal LLM provider abstraction & failover router (fixes #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1048"
+          "created_at": "2026-11-26T07:43:01Z",
+          "number": 5310,
+          "title": "feat: opinionated CLAUDE.md for Next.js 15 + SQLite SaaS (bounty #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5310"
         },
         {
-          "created_at": "2026-09-10T20:34:18Z",
-          "number": 968,
-          "title": "Fix #99: LLM Provider Abstraction Layer $600",
-          "url": "https://github.com/Spectral-Finance/lux/pull/968"
+          "created_at": "2026-11-26T02:25:06Z",
+          "number": 5304,
+          "title": "feat: opinionated CLAUDE.md template for Next.js 15 + SQLite SaaS (#2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5304"
         },
         {
-          "created_at": "2026-07-20T11:19:27Z",
-          "number": 941,
-          "title": "feat: Logging & Monitoring Module (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/941"
+          "created_at": "2026-12-13T16:39:20Z",
+          "number": 5415,
+          "title": "TEMPLATE: CLAUDE.md for Next.js 15 + SQLite SaaS, verified against a buildable skeleton (#2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5415"
         },
         {
-          "created_at": "2026-09-10T13:48:02Z",
-          "number": 959,
-          "title": "fix: resolve #99 (LLM Provider Abstraction Layer $600)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/959"
+          "created_at": "2026-11-30T08:14:43Z",
+          "number": 5329,
+          "title": "feat: add CLAUDE.md template for Next.js 15 + SQLite SaaS (issue #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5329"
         },
         {
-          "created_at": "2026-10-27T02:21:15Z",
-          "number": 1025,
-          "title": "feat(llm): implement unified LLM provider abstraction layer and fallback router (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1025"
+          "created_at": "2026-11-19T11:46:52Z",
+          "number": 5253,
+          "title": "feat: add Next.js 15 + SQLite CLAUDE.md for SaaS (bounty #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5253"
         },
         {
-          "created_at": "2026-10-11T12:54:56Z",
-          "number": 988,
-          "title": "fix: solution for bounty issue #99 - LLM Provider Abstraction Layer $600",
-          "url": "https://github.com/Spectral-Finance/lux/pull/988"
+          "created_at": "2026-09-20T17:04:55Z",
+          "number": 4360,
+          "title": "feat: complete implementations for bounties #1, #2, #3, #4, and #5 (fixes #1, #2, #3, #4, #5)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4360"
         },
         {
-          "created_at": "2026-11-11T18:55:39Z",
-          "number": 1154,
-          "title": "feat(llm): implement universal LLM provider abstraction, selector, fallback, and telemetry",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1154"
+          "created_at": "2026-09-21T03:59:55Z",
+          "number": 4378,
+          "title": "feat: complete bounty #2 (claude-md-template)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4378"
         },
         {
-          "created_at": "2026-11-04T01:26:20Z",
-          "number": 1119,
-          "title": "feat(llm): implement universal LLM Provider Abstraction Layer with fallback, caching and telemetry (Closes #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1119"
+          "created_at": "2026-11-18T19:26:42Z",
+          "number": 5233,
+          "title": "docs: production CLAUDE.md template for Next.js 15 + SQLite SaaS (Fixes #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5233"
         },
         {
-          "created_at": "2026-06-22T17:29:07Z",
-          "number": 785,
-          "title": "Fix #99: Implement LLM Provider Abstraction Layer",
-          "url": "https://github.com/Spectral-Finance/lux/pull/785"
+          "created_at": "2026-10-26T13:07:54Z",
+          "number": 5058,
+          "title": "Add Next.js 15 + SQLite/Drizzle CLAUDE.md template (closes #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5058"
         },
         {
-          "created_at": "2026-10-30T03:23:38Z",
-          "number": 1031,
-          "title": "feat(llm): add universal provider abstraction layer with registry, intelligent routing, and fallback handling (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1031"
+          "created_at": "2026-11-05T01:08:18Z",
+          "number": 5136,
+          "title": "feat(template): CLAUDE.md for Next.js 15 + SQLite SaaS (closes #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5136"
         },
         {
-          "created_at": "2026-08-06T23:27:15Z",
-          "number": 948,
-          "title": "feat(llm): add Universal LLM Provider Abstraction Layer (#99)Feature/llm provider abstraction",
-          "url": "https://github.com/Spectral-Finance/lux/pull/948"
+          "created_at": "2026-11-19T04:34:35Z",
+          "number": 5238,
+          "title": "feat(template): production-ready CLAUDE.md for Next.js 15 + SQLite SaaS (Fixes #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5238"
         },
         {
-          "created_at": "2026-05-28T07:05:47Z",
-          "number": 634,
-          "title": "feat: LLM Provider abstraction \u2014 routing, fallback, cache, cost tracking (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/634"
+          "created_at": "2026-11-19T06:27:49Z",
+          "number": 5241,
+          "title": "feat(template): production-ready CLAUDE.md for Next.js 15 + SQLite SaaS (Fixes #2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5241"
         },
         {
-          "created_at": "2026-05-28T11:41:25Z",
-          "number": 658,
-          "title": "feat: LLM Provider Abstraction Layer with failover and routing (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/658"
+          "created_at": "2026-11-25T17:46:18Z",
+          "number": 5294,
+          "title": "feat: add opinionated CLAUDE.md for Next.js 15 + SQLite SaaS (claude-builders-bounty#2)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5294"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$600"
+        "$75"
       ],
-      "reward_usd_max": 600.0,
-      "title": "LLM Provider Abstraction Layer $600",
-      "updated_at": "2026-12-13T03:44:30Z",
+      "reward_usd_max": 75.0,
+      "title": "[BOUNTY $75] TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project",
+      "updated_at": "2026-12-13T19:06:31Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T01:30:05Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139426511"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:30:47Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139683908"
+        },
+        {
+          "actor": "rainlee",
+          "command": "/attempt #1",
+          "created_at": "2026-03-27T05:26:16Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140293256"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-29T13:01:18Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150118081"
+        },
+        {
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:01:48Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150328605"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T05:32:18Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4152344332"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 87 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#1",
+      "labels": [
+        "bounty",
+        "skill",
+        "good first issue"
+      ],
+      "matching_open_pr_count": 87,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-30T13:56:26Z",
+          "number": 5332,
+          "title": "feat: CHANGELOG generator script (issue #1, \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5332"
+        },
+        {
+          "created_at": "2026-12-08T21:52:53Z",
+          "number": 5394,
+          "title": "feat: generate-changelog skill for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5394"
+        },
+        {
+          "created_at": "2026-12-08T17:29:17Z",
+          "number": 5392,
+          "title": "SKILL: structured CHANGELOG.md from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5392"
+        },
+        {
+          "created_at": "2026-11-13T05:23:56Z",
+          "number": 5214,
+          "title": "feat(skill): add changelog generator (fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5214"
+        },
+        {
+          "created_at": "2026-11-30T08:12:07Z",
+          "number": 5328,
+          "title": "feat: add CHANGELOG generator script for issue #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5328"
+        },
+        {
+          "created_at": "2026-12-05T16:46:49Z",
+          "number": 5372,
+          "title": "feat: generate-changelog skill from git history (issue #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5372"
+        },
+        {
+          "created_at": "2026-11-07T10:32:48Z",
+          "number": 5149,
+          "title": "fix: implement bounty #1 - structured CHANGELOG",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5149"
+        },
+        {
+          "created_at": "2026-12-11T01:50:31Z",
+          "number": 5404,
+          "title": "feat: add changelog.sh structured CHANGELOG generator ($50 bounty #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5404"
+        },
+        {
+          "created_at": "2026-11-14T22:25:42Z",
+          "number": 5223,
+          "title": "[Bounty #1] Structured CHANGELOG generator (CLI + skill)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5223"
+        },
+        {
+          "created_at": "2026-09-28T05:38:40Z",
+          "number": 4578,
+          "title": "fix: bounty #1 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4578"
+        },
+        {
+          "created_at": "2026-12-10T21:07:12Z",
+          "number": 5399,
+          "title": "Fix #1: Add automated changelog generator bash script and SKILL.md",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5399"
+        },
+        {
+          "created_at": "2026-11-23T06:26:06Z",
+          "number": 5278,
+          "title": "feat: generate structured CHANGELOG from git history (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5278"
+        },
+        {
+          "created_at": "2026-12-13T12:35:17Z",
+          "number": 5413,
+          "title": "feat(skills): generate-changelog \u2014 structured CHANGELOG from git history ($50 bounty #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5413"
+        },
+        {
+          "created_at": "2026-11-26T02:25:04Z",
+          "number": 5303,
+          "title": "feat: generate-changelog skill \u2014 structured CHANGELOG from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5303"
+        },
+        {
+          "created_at": "2026-10-25T19:34:03Z",
+          "number": 5055,
+          "title": "Add git history CHANGELOG generator (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5055"
+        },
+        {
+          "created_at": "2026-08-27T14:41:57Z",
+          "number": 3887,
+          "title": "Bounty 1 generate changelog",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3887"
+        },
+        {
+          "created_at": "2026-11-04T23:14:41Z",
+          "number": 5132,
+          "title": "Add structured changelog generator from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5132"
+        },
+        {
+          "created_at": "2026-12-07T19:39:19Z",
+          "number": 5386,
+          "title": "feat(skills): add /generate-changelog skill and changelog.sh generator (Fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5386"
+        },
+        {
+          "created_at": "2026-10-24T17:26:52Z",
+          "number": 5033,
+          "title": "solution: structured changelog generator for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5033"
+        },
+        {
+          "created_at": "2026-11-17T04:25:46Z",
+          "number": 5231,
+          "title": "feat(skill): implement changelog generator Claude skill & bash CLI (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5231"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$50"
+      ],
+      "reward_usd_max": 50.0,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "updated_at": "2026-12-13T12:35:22Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-13T04:38:31.667078Z",
+  "generated_at": "2026-12-13T21:54:04.068532Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
