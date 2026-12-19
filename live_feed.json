@@ -1,15 +1,92 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 3,
-    "manual_review": 3,
-    "pursue": 6,
+    "hold": 2,
+    "manual_review": 2,
+    "pursue": 8,
     "skip": 3
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Directcode2/floky-board/issues/112",
+      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/claim #2819",
+          "created_at": "2026-05-07T13:47:20Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-4397675679"
+        },
+        {
+          "actor": "Skywalkingzulu1",
+          "command": "/claim",
+          "created_at": "2026-09-11T11:37:33Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5633853530"
+        },
+        {
+          "actor": "Cid-oe",
+          "command": "/claim",
+          "created_at": "2026-09-14T10:49:53Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5662789721"
+        },
+        {
+          "actor": "TomerGamerTV",
+          "command": "/claim",
+          "created_at": "2026-09-14T11:46:44Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5663405324"
+        },
+        {
+          "actor": "TomerGamerTV",
+          "command": "/claim",
+          "created_at": "2026-09-14T17:05:25Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819#issuecomment-5667708487"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2819",
+      "id": "github:Scottcjn/rustchain-bounties#2819",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "security",
+        "claimed"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "133 RTC",
+        "200 RTC",
+        "100 RTC",
+        "50 RTC",
+        "25 RTC",
+        "1 RTC",
+        "$0.10 USD"
+      ],
+      "reward_usd_max": 0.1,
+      "title": "[BOUNTY] Red Team UTXO Implementation \u2014 Find Bugs, Earn RTC (33-133 RTC)",
+      "updated_at": "2026-12-19T04:50:48Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/26",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -23,8 +100,127 @@
       "decision_reasons": [
         "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/Directcode2/floky-board/issues/112",
-      "id": "github:Directcode2/floky-board#112",
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/26",
+      "id": "github:siccfo/sic-escrow#26",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "15 USDC",
+        "14.925 USDC",
+        "100 USDC",
+        "1,000 USDC"
+      ],
+      "reward_usd_max": 1000.0,
+      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
+      "updated_at": "2026-12-19T00:27:52Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/24",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/24",
+      "id": "github:siccfo/sic-escrow#24",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "15 USDC",
+        "14.925 USDC",
+        "100 USDC",
+        "1,000 USDC"
+      ],
+      "reward_usd_max": 1000.0,
+      "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "updated_at": "2026-12-19T00:27:43Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "Reggiebro",
+          "command": "/claim",
+          "created_at": "2026-12-18T16:32:58Z",
+          "recent": false,
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489#issuecomment-7846699592"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489",
+      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4489",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$300"
+      ],
+      "reward_usd_max": 300.0,
+      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 \u2014 [bounty] lsp-hover-signatures",
+      "updated_at": "2026-12-18T22:50:03Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Directcode2/floky-board/issues/111",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "iskopublic",
+          "command": "/attempt #111",
+          "created_at": "2026-12-18T19:35:30Z",
+          "recent": false,
+          "url": "https://github.com/Directcode2/floky-board/issues/111#issuecomment-7851287171"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/Directcode2/floky-board/issues/111",
+      "id": "github:Directcode2/floky-board#111",
       "labels": [
         "bounty",
         "open",
@@ -34,12 +230,11 @@
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$5000",
-        "$5"
+        "$50"
       ],
-      "reward_usd_max": 5000.0,
-      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 \u2014 [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on ",
-      "updated_at": "2026-12-18T19:51:12Z",
+      "reward_usd_max": 50.0,
+      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 \u2014 \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+      "updated_at": "2026-12-18T19:50:26Z",
       "verification_confidence": "medium"
     },
     {
@@ -222,7 +417,7 @@
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "canonical_url": "https://github.com/tenstorrent/tt-metal/issues/64732",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -232,111 +427,11 @@
       ],
       "claim_signals": [
         {
-          "actor": "jams69069-design",
-          "command": "/attempt #3",
-          "created_at": "2026-12-06T03:01:02Z",
-          "recent": false,
-          "url": "https://github.com/siccfo/sic-escrow/issues/3#issuecomment-7450370882"
-        }
-      ],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "id": "github:siccfo/sic-escrow#3",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "5 USDC",
-        "4.975 USDC",
-        "100 USDC",
-        "1,000 USDC"
-      ],
-      "reward_usd_max": 1000.0,
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "updated_at": "2026-12-18T18:48:57Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2784",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "JHON12091986",
-          "command": "/attempt #2784 - I'll run the miner for 24 hours and post the hardware report. ETA: 24 hours. Wallet: RTC921ffc4353965fe09d946c1d826e398f0437d97e",
-          "created_at": "2026-07-18T18:27:51Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2784#issuecomment-5012421372"
-        },
-        {
-          "actor": "BigSolver1",
-          "command": "/attempt #2784",
-          "created_at": "2026-09-11T10:24:28Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2784#issuecomment-5633048854"
-        },
-        {
-          "actor": "favoritegrandson-tech",
-          "command": "/claim",
-          "created_at": "2026-09-12T04:53:31Z",
-          "recent": false,
-          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2784#issuecomment-5643572939"
-        }
-      ],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/2784",
-      "id": "github:Scottcjn/rustchain-bounties#2784",
-      "labels": [
-        "good first issue",
-        "bounty",
-        "onboarding",
-        "miner"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "3 RTC"
-      ],
-      "reward_usd_max": null,
-      "title": "[ONBOARD: 3 RTC] Test the Miner and Post Your Hardware Report",
-      "updated_at": "2026-12-18T18:33:03Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Directcode2/floky-board/issues/111",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "iskopublic",
-          "command": "/attempt #111",
-          "created_at": "2026-12-18T19:35:30Z",
+          "actor": "DevMaker-face",
+          "command": "/try",
+          "created_at": "2026-12-18T22:16:21Z",
           "recent": true,
-          "url": "https://github.com/Directcode2/floky-board/issues/111#issuecomment-7851287171"
+          "url": "https://github.com/tenstorrent/tt-metal/issues/64732#issuecomment-7854860420"
         }
       ],
       "closed_at": null,
@@ -344,22 +439,36 @@
       "decision_reasons": [
         "A /claim, /try, or /attempt signal was posted within the last 8 hours."
       ],
-      "discovered_url": "https://github.com/Directcode2/floky-board/issues/111",
-      "id": "github:Directcode2/floky-board#111",
+      "discovered_url": "https://github.com/tenstorrent/tt-metal/issues/64732",
+      "id": "github:tenstorrent/tt-metal#64732",
       "labels": [
+        "op_cat: TM",
+        "community",
         "bounty",
-        "open",
-        "lang:python"
+        "bounty_difficulty/easy"
       ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-16T16:38:17Z",
+          "number": 69992,
+          "title": "Fix sharded bcast-H core grid and offsets for offset/non-full-width grids",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/69992"
+        },
+        {
+          "created_at": "2026-11-07T01:47:41Z",
+          "number": 64733,
+          "title": "Fix bcast_sharded_h on offset and sub-grid core ranges",
+          "url": "https://github.com/tenstorrent/tt-metal/pull/64733"
+        }
+      ],
       "recent_claim_count": 1,
       "reward_mentions": [
-        "$50"
+        "$100"
       ],
-      "reward_usd_max": 50.0,
-      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 \u2014 \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-      "updated_at": "2026-12-18T19:50:26Z",
+      "reward_usd_max": 100.0,
+      "title": "[Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDim.H)` compute wrong cores/offsets on offset and non-full-width core grids",
+      "updated_at": "2026-12-18T22:16:44Z",
       "verification_confidence": "high"
     },
     {
@@ -393,8 +502,14 @@
         "lang:python",
         "open"
       ],
-      "matching_open_pr_count": 1,
+      "matching_open_pr_count": 2,
       "matching_open_prs": [
+        {
+          "created_at": "2026-12-18T22:15:15Z",
+          "number": 76,
+          "title": "fix: resolve #22 - [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 \u2014 [B",
+          "url": "https://github.com/digitopia376-sketch/bounty-board/pull/76"
+        },
         {
           "created_at": "2026-12-18T21:43:48Z",
           "number": 75,
@@ -409,78 +524,6 @@
       "reward_usd_max": 3000.0,
       "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 \u2014 [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 \u2014 \ud83e\ude99 [Web3] [Bounty $3000] Fix t",
       "updated_at": "2026-12-18T21:41:19Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/HHS/simpler-grants-gov/issues/6832",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "logicwormNS",
-          "command": "/claim",
-          "created_at": "2026-11-30T21:20:24Z",
-          "recent": false,
-          "url": "https://github.com/HHS/simpler-grants-gov/issues/6832#issuecomment-7292261954"
-        },
-        {
-          "actor": "logicwormNS",
-          "command": "/claim",
-          "created_at": "2026-11-30T21:26:50Z",
-          "recent": false,
-          "url": "https://github.com/HHS/simpler-grants-gov/issues/6832#issuecomment-7292416273"
-        },
-        {
-          "actor": "AOrobator",
-          "command": "/claim",
-          "created_at": "2026-12-11T15:15:30Z",
-          "recent": false,
-          "url": "https://github.com/HHS/simpler-grants-gov/issues/6832#issuecomment-7624971312"
-        },
-        {
-          "actor": "oneandroid-max",
-          "command": "/claim",
-          "created_at": "2026-12-18T18:31:24Z",
-          "recent": true,
-          "url": "https://github.com/HHS/simpler-grants-gov/issues/6832#issuecomment-7849741621"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/HHS/simpler-grants-gov/issues/6832",
-      "id": "github:HHS/simpler-grants-gov#6832",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "bounty",
-        "bounty:M",
-        "status: open bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-06T02:03:57Z",
-          "number": 13686,
-          "title": "[Issue #8011] Create general use PaginatedTable component",
-          "url": "https://github.com/HHS/simpler-grants-gov/pull/13686"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "$150"
-      ],
-      "reward_usd_max": 150.0,
-      "title": "Add pagination to Application List view page",
-      "updated_at": "2026-12-18T18:31:24Z",
       "verification_confidence": "high"
     },
     {
@@ -546,7 +589,7 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "Dependency Dashboard",
-      "updated_at": "2026-12-18T21:36:58Z",
+      "updated_at": "2026-12-19T04:01:14Z",
       "verification_confidence": "medium"
     },
     {
@@ -596,7 +639,7 @@
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/daydreamsai/agent-bounties/issues/8",
+      "canonical_url": "https://github.com/promptpolish-ai/git-context/issues/2",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -606,369 +649,182 @@
       ],
       "claim_signals": [
         {
-          "actor": "ivahelfenstein-max",
-          "command": "/claim #8 \u2014 implemented in PR #111. Agent deployed and running at http://65.108.87.255. Ready for review.",
-          "created_at": "2026-03-15T07:27:33Z",
+          "actor": "KHHH2312",
+          "command": "/claim",
+          "created_at": "2026-06-04T02:11:33Z",
           "recent": false,
-          "url": "https://github.com/daydreamsai/agent-bounties/issues/8#issuecomment-4062463893"
+          "url": "https://github.com/promptpolish-ai/git-context/issues/2#issuecomment-4618353075"
         },
         {
-          "actor": "zhaog100",
-          "command": "/attempt #${i}",
-          "created_at": "2026-03-19T23:41:15Z",
+          "actor": "qingluan-bot",
+          "command": "/attempt",
+          "created_at": "2026-06-07T04:34:12Z",
           "recent": false,
-          "url": "https://github.com/daydreamsai/agent-bounties/issues/8#issuecomment-4094251509"
+          "url": "https://github.com/promptpolish-ai/git-context/issues/2#issuecomment-4641424014"
         },
         {
-          "actor": "mvmax-dev",
-          "command": "/attempt #3715",
-          "created_at": "2026-06-02T17:01:32Z",
+          "actor": "SyntaxHQDEV",
+          "command": "/claim",
+          "created_at": "2026-06-09T04:22:18Z",
           "recent": false,
-          "url": "https://github.com/daydreamsai/agent-bounties/issues/8#issuecomment-4604819974"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/daydreamsai/agent-bounties/issues/8",
-      "id": "github:daydreamsai/agent-bounties#8",
-      "labels": [
-        "bounty",
-        "defi",
-        "perpetuals",
-        "trading",
-        "$1000"
-      ],
-      "matching_open_pr_count": 17,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-10-29T14:38:26Z",
-          "number": 388,
-          "title": "Submission: Perps Funding Pulse \u2014 bounty #8",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/388"
+          "url": "https://github.com/promptpolish-ai/git-context/issues/2#issuecomment-4656082269"
         },
         {
-          "created_at": "2026-11-04T21:42:37Z",
-          "number": 398,
-          "title": "feat: Perps Funding Pulse Agent Submission (#8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/398"
-        },
-        {
-          "created_at": "2026-11-03T04:00:41Z",
-          "number": 389,
-          "title": "Perps Funding Pulse \u2014 submission for #8 (fei36bot)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/389"
-        },
-        {
-          "created_at": "2026-09-30T23:43:11Z",
-          "number": 375,
-          "title": "Submission: Bounty #8 \u2014 Perps Funding Pulse (re-filed from aaron11998)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/375"
-        },
-        {
-          "created_at": "2026-07-01T11:24:26Z",
-          "number": 242,
-          "title": "feat: Perps Funding Pulse agent (bounty #8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/242"
-        },
-        {
-          "created_at": "2026-05-11T02:37:22Z",
-          "number": 165,
-          "title": "feat: Perps Funding Pulse agent (#8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/165"
-        },
-        {
-          "created_at": "2026-09-24T19:12:25Z",
-          "number": 354,
-          "title": "Submission: Perps Funding Pulse \u2014 bounty #8 (re-file of suspended PR #341)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/354"
-        },
-        {
-          "created_at": "2026-03-16T02:51:27Z",
-          "number": 116,
-          "title": "Bounty Submission: Perps Funding Pulse (#8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/116"
-        },
-        {
-          "created_at": "2025-11-01T00:26:53Z",
-          "number": 40,
-          "title": "Perps Funding Pulse - Bounty #8 Submission",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/40"
-        },
-        {
-          "created_at": "2026-05-25T05:39:06Z",
-          "number": 205,
-          "title": "Submission: Perps Funding Pulse (Swarm Economy) \u2014 bounty #8",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/205"
-        },
-        {
-          "created_at": "2026-03-16T13:02:56Z",
-          "number": 135,
-          "title": "feat: add Perps Funding Pulse agent (#8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/135"
-        },
-        {
-          "created_at": "2026-03-14T19:07:12Z",
-          "number": 111,
-          "title": "feat: Perps Funding Pulse agent \u2014 Bounty #8",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/111"
-        },
-        {
-          "created_at": "2026-03-22T21:36:22Z",
-          "number": 156,
-          "title": "feat: add Perps Funding Pulse agent (bounty #8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/156"
-        },
-        {
-          "created_at": "2026-02-08T08:58:07Z",
-          "number": 78,
-          "title": "Bounty #8: Perps Funding Pulse + Bounty #10: Bridge Route Pinger",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/78"
-        },
-        {
-          "created_at": "2026-07-07T07:50:32Z",
-          "number": 284,
-          "title": "Submission: Perps Funding Pulse \u2014 real funding rate agent with Binance & Hyperliquid APIs (Closes #8)",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/284"
-        },
-        {
-          "created_at": "2026-06-13T19:29:32Z",
-          "number": 231,
-          "title": "Add Perps Funding Pulse submission",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/231"
-        },
-        {
-          "created_at": "2026-03-20T00:18:52Z",
-          "number": 148,
-          "title": "[ShanaBoo] Perps Funding Pulse",
-          "url": "https://github.com/daydreamsai/agent-bounties/pull/148"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Perps Funding Pulse",
-      "updated_at": "2026-12-18T18:48:55Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:21:39Z",
+          "actor": "CHM-555",
+          "command": "/claim",
+          "created_at": "2026-06-25T13:37:04Z",
           "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817080931"
+          "url": "https://github.com/promptpolish-ai/git-context/issues/2#issuecomment-4799916274"
         },
         {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:22:42Z",
+          "actor": "Ollie520",
+          "command": "/claim #2",
+          "created_at": "2026-10-13T06:19:47Z",
           "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817091357"
-        },
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:28:02Z",
-          "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817136352"
-        },
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:28:28Z",
-          "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817140391"
-        },
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:30:04Z",
-          "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817156423"
-        },
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:31:17Z",
-          "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817166923"
-        },
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:31:19Z",
-          "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817167086"
-        },
-        {
-          "actor": "xuhongchen521-debug",
-          "command": "/attempt #1",
-          "created_at": "2026-06-27T11:34:03Z",
-          "recent": false,
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817187023"
+          "url": "https://github.com/promptpolish-ai/git-context/issues/2#issuecomment-6139564622"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 20 open PRs explicitly reference the canonical issue."
+        "At least 42 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1",
-      "id": "github:warpspeedopen-source/warpspeed-bounties#1",
+      "discovered_url": "https://github.com/promptpolish-ai/git-context/issues/2",
+      "id": "github:promptpolish-ai/git-context#2",
       "labels": [
-        "help wanted",
-        "bounty",
-        "expert",
-        "paid",
-        "open",
-        "nodejs",
-        "prisma",
-        "typescript",
-        "backend"
+        "bounty"
       ],
-      "matching_open_pr_count": 20,
+      "matching_open_pr_count": 42,
       "matching_open_prs": [
         {
-          "created_at": "2026-09-30T11:27:01Z",
-          "number": 192,
-          "title": "Attachment summarizer for bounty #1",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/192"
+          "created_at": "2026-06-25T09:54:47Z",
+          "number": 62,
+          "title": "[Bounty $2] Add --json output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/62"
         },
         {
-          "created_at": "2026-10-13T08:44:51Z",
-          "number": 204,
-          "title": "fix: solution for bounty issue #1 - GitHub Issue #1 in warpspeedopen-source/warpspeed-bounties",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/204"
+          "created_at": "2026-06-10T10:21:28Z",
+          "number": 49,
+          "title": "feat: add --json flag (closes #2)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/49"
         },
         {
-          "created_at": "2026-09-07T15:33:10Z",
-          "number": 137,
-          "title": "[BOUNTY #1] Attachment Summarizer Service \u2014 Full Implementation",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/137"
+          "created_at": "2026-06-10T12:08:58Z",
+          "number": 50,
+          "title": "Add --json output mode (Closes #2)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/50"
         },
         {
-          "created_at": "2026-11-03T02:06:54Z",
-          "number": 206,
-          "title": "fix(warpspeed-bounties): [Bounty] [PAID BOUNTY - $960] Attachment Summarizer Service (fixes #1)",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/206"
+          "created_at": "2026-10-13T06:19:45Z",
+          "number": 75,
+          "title": "fix: resolve #2 - [promptpolish-ai/git-context] Add --json output mode (Bounty",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/75"
         },
         {
-          "created_at": "2026-05-29T00:00:38Z",
+          "created_at": "2026-06-04T11:44:19Z",
           "number": 13,
-          "title": "Fix #1: Attachment Summarizer Service",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/13"
+          "title": "Add --json output mode (fixes #2)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/13"
         },
         {
-          "created_at": "2026-09-09T10:44:22Z",
-          "number": 166,
-          "title": "fix: resolve #1 - [PAID BOUNTY - $960] Attachment Summarizer Service",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/166"
-        },
-        {
-          "created_at": "2026-06-13T06:49:24Z",
-          "number": 64,
-          "title": "[BOUNTY] Fix issue #1 - Automated AI Solution",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/64"
-        },
-        {
-          "created_at": "2026-06-04T08:26:29Z",
-          "number": 43,
-          "title": "fix: #1 \u2014 Improved readme in README.md",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/43"
-        },
-        {
-          "created_at": "2026-09-26T15:21:47Z",
-          "number": 188,
-          "title": "fix: solution for bounty issue #1 - [PAID BOUNTY - $960] Attachment Summarizer Service",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/188"
-        },
-        {
-          "created_at": "2026-06-13T08:00:30Z",
+          "created_at": "2026-07-02T18:33:48Z",
           "number": 68,
-          "title": "Technical Design Document: Attachment Summarizer Service (v1.1)",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/68"
+          "title": "Add --json output mode (Bounty: $2 crypto)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/68"
         },
         {
-          "created_at": "2026-07-13T22:55:17Z",
-          "number": 109,
-          "title": "feat: add Attachment Summarizer Service design and implementation skeleton (fixes #1)",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/109"
+          "created_at": "2026-06-12T03:54:49Z",
+          "number": 51,
+          "title": "Add --json output mode (Bounty: $2 crypto)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/51"
         },
         {
-          "created_at": "2026-06-13T08:00:17Z",
+          "created_at": "2026-06-07T14:31:24Z",
+          "number": 36,
+          "title": "feat: add --json output mode (Closes #2)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/36"
+        },
+        {
+          "created_at": "2026-06-06T22:12:50Z",
+          "number": 31,
+          "title": "feat: add --json output mode (Bounty: $2)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/31"
+        },
+        {
+          "created_at": "2026-06-28T08:18:04Z",
           "number": 66,
-          "title": "feat: Add Attachment Summarizer Service technical design document",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/66"
+          "title": "Add --json flag for structured JSON output (Closes #2)",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/66"
         },
         {
-          "created_at": "2026-06-13T08:00:28Z",
-          "number": 67,
-          "title": "feat: Add Attachment Summarizer Service technical design document",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/67"
+          "created_at": "2026-10-13T17:33:49Z",
+          "number": 76,
+          "title": "Add --json output to standalone and packaged CLI",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/76"
         },
         {
-          "created_at": "2026-06-13T08:01:03Z",
+          "created_at": "2026-09-13T19:11:13Z",
           "number": 72,
-          "title": "feat: Add Attachment Summarizer Service design document",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/72"
+          "title": "feat: add --json structured output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/72"
         },
         {
-          "created_at": "2026-05-29T00:23:27Z",
-          "number": 23,
-          "title": "[ShanaBoo] [PAID BOUNTY - $960] Attachment Summarizer Service",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/23"
-        },
-        {
-          "created_at": "2026-06-13T08:00:46Z",
-          "number": 70,
-          "title": "feat: Add Attachment Summarizer Service technical design document",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/70"
-        },
-        {
-          "created_at": "2026-06-13T08:00:12Z",
-          "number": 65,
-          "title": "feat: Add Attachment Summarizer Service technical design document",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/65"
-        },
-        {
-          "created_at": "2026-06-27T14:25:36Z",
-          "number": 90,
-          "title": "feat(attachment-summarizer): implement attachment summarizer service",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/90"
-        },
-        {
-          "created_at": "2026-06-28T13:57:49Z",
-          "number": 95,
-          "title": "Add attachment summarizer service",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/95"
-        },
-        {
-          "created_at": "2026-06-13T08:00:51Z",
+          "created_at": "2026-09-08T09:38:23Z",
           "number": 71,
-          "title": "feat: Add Attachment Summarizer Service technical design document",
-          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/71"
+          "title": "Add --json output mode to the script and module CLI",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/71"
+        },
+        {
+          "created_at": "2026-10-24T19:11:12Z",
+          "number": 78,
+          "title": "Add JSON output to both command entry points",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/78"
+        },
+        {
+          "created_at": "2026-08-02T03:22:47Z",
+          "number": 70,
+          "title": "feat: Add --json output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/70"
+        },
+        {
+          "created_at": "2026-06-16T15:35:46Z",
+          "number": 59,
+          "title": "feat: add --json output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/59"
+        },
+        {
+          "created_at": "2026-09-14T08:43:32Z",
+          "number": 73,
+          "title": "Add --json output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/73"
+        },
+        {
+          "created_at": "2026-06-13T04:32:42Z",
+          "number": 52,
+          "title": "Add JSON output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/52"
+        },
+        {
+          "created_at": "2026-06-04T07:04:53Z",
+          "number": 10,
+          "title": "feat: add --json output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/10"
+        },
+        {
+          "created_at": "2026-06-04T03:38:09Z",
+          "number": 7,
+          "title": "feat: add --json output mode",
+          "url": "https://github.com/promptpolish-ai/git-context/pull/7"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$960"
+        "$2",
+        "$2 USD"
       ],
-      "reward_usd_max": 960.0,
-      "title": "[PAID BOUNTY - $960] Attachment Summarizer Service",
-      "updated_at": "2026-12-18T18:48:56Z",
+      "reward_usd_max": 2.0,
+      "title": "Add --json output mode (Bounty: $2 crypto)",
+      "updated_at": "2026-12-19T00:21:29Z",
       "verification_confidence": "high"
     },
     {
@@ -1056,7 +912,7 @@
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 74 open PRs explicitly reference the canonical issue."
+        "At least 73 open PRs explicitly reference the canonical issue."
       ],
       "discovered_url": "https://github.com/iii123iii/Crystal-PDF/issues/3",
       "id": "github:iii123iii/Crystal-PDF#3",
@@ -1067,7 +923,7 @@
         "100$",
         "money"
       ],
-      "matching_open_pr_count": 74,
+      "matching_open_pr_count": 73,
       "matching_open_prs": [
         {
           "created_at": "2026-12-10T20:14:31Z",
@@ -1092,12 +948,6 @@
           "number": 126,
           "title": "fix(landing): mobile responsive layout and touch optimization (#3)",
           "url": "https://github.com/iii123iii/Crystal-PDF/pull/126"
-        },
-        {
-          "created_at": "2026-12-01T06:34:03Z",
-          "number": 154,
-          "title": "fix: Bug bounty 100 usd to whoever makes my landing page responsive for mobil (#3)",
-          "url": "https://github.com/iii123iii/Crystal-PDF/pull/154"
         },
         {
           "created_at": "2026-09-07T13:45:55Z",
@@ -1188,6 +1038,12 @@
           "number": 155,
           "title": "fix(landing): make landing page mobile-responsive with drawer nav and brand tokens",
           "url": "https://github.com/iii123iii/Crystal-PDF/pull/155"
+        },
+        {
+          "created_at": "2026-11-15T14:58:41Z",
+          "number": 143,
+          "title": "fix: reflow landing navigation and tool cards on mobile",
+          "url": "https://github.com/iii123iii/Crystal-PDF/pull/143"
         }
       ],
       "recent_claim_count": 0,
@@ -1196,7 +1052,7 @@
       ],
       "reward_usd_max": 100.0,
       "title": "Bug bounty 100 usd to whoever makes my landing page responsive for mobile",
-      "updated_at": "2026-12-18T19:32:36Z",
+      "updated_at": "2026-12-19T00:20:16Z",
       "verification_confidence": "high"
     },
     {
@@ -1394,12 +1250,12 @@
       ],
       "reward_usd_max": 50.0,
       "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
-      "updated_at": "2026-12-18T20:42:45Z",
+      "updated_at": "2026-12-18T22:16:28Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-18T22:08:49.322070Z",
+  "generated_at": "2026-12-19T05:25:43.659154Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
