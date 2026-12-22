@@ -1,15 +1,15 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 0,
+    "hold": 1,
     "manual_review": 13,
     "pursue": 0,
-    "skip": 2
+    "skip": 1
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1493",
+      "canonical_url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -17,17 +17,74 @@
         "PR competition is a lower bound based on explicit issue references.",
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "claim_signals": [],
+      "claim_signals": [
+        {
+          "actor": "iamGodofall",
+          "command": "/try",
+          "created_at": "2026-12-22T23:04:14Z",
+          "recent": true,
+          "url": "https://github.com/digitopia376-sketch/bounty-board/issues/62#issuecomment-7971129789"
+        }
+      ],
+      "closed_at": null,
+      "decision": "hold",
+      "decision_reasons": [
+        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
+      ],
+      "discovered_url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
+      "id": "github:digitopia376-sketch/bounty-board#62",
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T23:04:13Z",
+          "number": 80,
+          "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm",
+          "url": "https://github.com/digitopia376-sketch/bounty-board/pull/80"
+        }
+      ],
+      "recent_claim_count": 1,
+      "reward_mentions": [
+        "$300"
+      ],
+      "reward_usd_max": 300.0,
+      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm-playground-live",
+      "updated_at": "2026-12-22T23:04:14Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "methakon",
+          "command": "/try - I will implement the macOS CI job for janzeer-cli as described in the issue. I have access to a macOS environment for smoke testing.",
+          "created_at": "2026-12-12T06:41:41Z",
+          "recent": false,
+          "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13#issuecomment-7646562172"
+        }
+      ],
       "closed_at": null,
       "decision": "manual_review",
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1493",
-      "id": "github:relayhop/sn-monetization-runtime#1493",
+      "discovered_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "id": "github:janzeerOrg/janzeer-cli#13",
       "labels": [
-        "radar",
-        "sn",
+        "enhancement",
+        "help wanted",
         "bounty"
       ],
       "matching_open_pr_count": 0,
@@ -35,13 +92,13 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-22T13:51",
-      "updated_at": "2026-12-22T14:03:26Z",
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "updated_at": "2026-12-22T22:55:32Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "canonical_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -55,330 +112,9 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
-      "id": "github:XHToken/spark-ace-harness#7",
+      "discovered_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
+      "id": "github:SPLURT-Station/S.P.L.U.R.T-tg#1483",
       "labels": [
-        "good first issue",
-        "help wanted",
-        "area/community",
-        "bounty",
-        "effort/unknown",
-        "HER Hack-Astron",
-        "priority/p2",
-        "reward",
-        "risk/unknown",
-        "triage/core"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "HER Hack-Astron #10 | Spark \u00d7 SparkACEHarness Local Agent Challenge\uff5c\u7aef\u4fa7 Agent \u5b9e\u6218\u6311\u6218\u8d5b",
-      "updated_at": "2026-12-22T12:51:00Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/69",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/69",
-      "id": "github:hanzoai/engine#69",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "research",
-        "decentralized",
-        "proof-of-ai",
-        "hip-1350",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Confidential GPU inference and remote attestation client",
-      "updated_at": "2026-12-22T11:12:07Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/65",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/65",
-      "id": "github:hanzoai/engine#65",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p0",
-        "research",
-        "decentralized",
-        "proof-of-ai",
-        "hip-1350",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Deterministic AI execution profiles",
-      "updated_at": "2026-12-22T10:13:11Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-08T08:49:58Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/benchmarks/issues/8#issuecomment-7511435648"
-        },
-        {
-          "actor": "Qidianyan",
-          "command": "/attempt #8",
-          "created_at": "2026-12-10T00:38:19Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/benchmarks/issues/8#issuecomment-7570735004"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "id": "github:hanzoai/benchmarks#8",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-      "updated_at": "2026-12-22T10:02:58Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/research/issues/7",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-08T08:50:02Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/research/issues/7#issuecomment-7511437153"
-        },
-        {
-          "actor": "Qidianyan",
-          "command": "/attempt #7",
-          "created_at": "2026-12-10T00:43:22Z",
-          "recent": false,
-          "url": "https://github.com/hanzoai/research/issues/7#issuecomment-7570836090"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/research/issues/7",
-      "id": "github:hanzoai/research#7",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-      "updated_at": "2026-12-22T10:02:51Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/vfs/issues/13",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/vfs/issues/13",
-      "id": "github:hanzoai/vfs#13",
-      "labels": [
-        "help wanted",
-        "p0",
-        "perf",
-        "research",
-        "bounty",
-        "hip-1342",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "FUSE writeback cache and the write acknowledgement contract",
-      "updated_at": "2026-12-22T09:58:48Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/vfs/issues/38",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/vfs/issues/38",
-      "id": "github:hanzoai/vfs#38",
-      "labels": [
-        "help wanted",
-        "p0",
-        "research",
-        "bounty",
-        "decentralized",
-        "storage",
-        "hip-1350",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Decentralized model distribution and provenance",
-      "updated_at": "2026-12-22T09:58:47Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/cyber/issues/6",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "Dimany4",
-          "command": "/claim",
-          "created_at": "2026-12-22T09:21:06Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/cyber/issues/6#issuecomment-7945159691"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/cyber/issues/6",
-      "id": "github:hanzoai/cyber#6",
-      "labels": [
-        "bounty",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "P0: Verify live Cyber end-to-end and integrate Zen7 defensive triage adapter",
-      "updated_at": "2026-12-22T09:21:06Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
-      "id": "github:relayhop/sn-monetization-runtime#1492",
-      "labels": [
-        "radar",
-        "sn",
         "bounty"
       ],
       "matching_open_pr_count": 0,
@@ -386,112 +122,13 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-22T08:44",
-      "updated_at": "2026-12-22T09:00:08Z",
+      "title": "[BOUNTY] Suggestion #1384",
+      "updated_at": "2026-12-22T22:41:23Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/ml/issues/97",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "Dimany4",
-          "command": "/claim",
-          "created_at": "2026-12-22T09:45:28Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/ml/issues/97#issuecomment-7945887434"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/ml/issues/97",
-      "id": "github:hanzoai/ml#97",
-      "labels": [
-        "bounty",
-        "triaged"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T09:59:49Z",
-          "number": 160,
-          "title": "fix: wire ZenAgenticDataset/ZenIdentityDataset loaders to JSONL reader (fixes #97)",
-          "url": "https://github.com/hanzoai/ml/pull/160"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "P0 Zen7: wire agentic and identity corpus; train Hanzo-native shared foundation",
-      "updated_at": "2026-12-22T10:00:24Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/benchmarks/issues/3",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "Dimany4",
-          "command": "/claim",
-          "created_at": "2026-12-22T08:47:09Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/benchmarks/issues/3#issuecomment-7943979006"
-        },
-        {
-          "actor": "Dimany4",
-          "command": "/claim",
-          "created_at": "2026-12-22T09:13:43Z",
-          "recent": true,
-          "url": "https://github.com/hanzoai/benchmarks/issues/3#issuecomment-7944929243"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/benchmarks/issues/3",
-      "id": "github:hanzoai/benchmarks#3",
-      "labels": [
-        "bounty",
-        "triaged"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T09:13:42Z",
-          "number": 21,
-          "title": "feat: publish full decision harness \u2014 yes/no harness, curl examples, outside replay (fixes #3)",
-          "url": "https://github.com/hanzoai/benchmarks/pull/21"
-        }
-      ],
-      "recent_claim_count": 2,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Publish full decision harness, losing suites included",
-      "updated_at": "2026-12-22T09:13:43Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/OphirPay/OphirPay/issues/1895",
+      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/6",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -505,64 +142,413 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/OphirPay/OphirPay/issues/1895",
-      "id": "github:OphirPay/OphirPay#1895",
+      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/6",
+      "id": "github:decentralpark1/bounty-argreed#6",
       "labels": [
-        "good first issue",
-        "frontend",
-        "bounty",
-        "difficulty: easy"
+        "bounty"
       ],
-      "matching_open_pr_count": 7,
+      "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-04T16:01:08Z",
-          "number": 2163,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList (#1895)",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2163"
-        },
-        {
-          "created_at": "2026-11-17T16:23:52Z",
-          "number": 2040,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList (#1895)",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2040"
-        },
-        {
-          "created_at": "2026-12-10T16:39:33Z",
-          "number": 2166,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2166"
-        },
-        {
-          "created_at": "2026-11-24T19:57:59Z",
-          "number": 2155,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2155"
-        },
-        {
-          "created_at": "2026-11-24T02:18:28Z",
-          "number": 2144,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2144"
-        },
-        {
-          "created_at": "2026-12-06T08:41:56Z",
-          "number": 2164,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2164"
-        },
-        {
-          "created_at": "2026-11-17T15:26:54Z",
-          "number": 2033,
-          "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
-          "url": "https://github.com/OphirPay/OphirPay/pull/2033"
+          "created_at": "2026-12-22T23:12:40Z",
+          "number": 61,
+          "title": "[worldflyingct] [options] Read option defaults from environment variables",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/61"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
-      "updated_at": "2026-12-22T09:07:15Z",
+      "title": "[options] Read option defaults from environment variables",
+      "updated_at": "2026-12-22T23:12:42Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/7",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/7",
+      "id": "github:decentralpark1/bounty-argreed#7",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T23:08:26Z",
+          "number": 60,
+          "title": "[worldflyingct] [options] Accept unique prefixes of long option names",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/60"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Accept unique prefixes of long option names",
+      "updated_at": "2026-12-22T23:08:27Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/8",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/8",
+      "id": "github:decentralpark1/bounty-argreed#8",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T23:05:07Z",
+          "number": 59,
+          "title": "[worldflyingct] [options] Suggest the closest option for a mistyped name",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/59"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "updated_at": "2026-12-22T23:05:09Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/2",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/2",
+      "id": "github:dmarzzz/argleaf#2",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T22:59:49Z",
+          "number": 13,
+          "title": "[worldflyingct] [options] Short options written together",
+          "url": "https://github.com/dmarzzz/argleaf/pull/13"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Short options written together",
+      "updated_at": "2026-12-22T22:59:51Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/3",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/3",
+      "id": "github:dmarzzz/argleaf#3",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T22:57:03Z",
+          "number": 12,
+          "title": "[worldflyingct] [options] Flags that can be turned off with `--no-`",
+          "url": "https://github.com/dmarzzz/argleaf/pull/12"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "updated_at": "2026-12-22T22:57:05Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/4",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/4",
+      "id": "github:dmarzzz/argleaf#4",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T22:52:43Z",
+          "number": 11,
+          "title": "[worldflyingct] [options] Convert option values with `type`",
+          "url": "https://github.com/dmarzzz/argleaf/pull/11"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Convert option values with `type`",
+      "updated_at": "2026-12-22T22:52:45Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/5",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/5",
+      "id": "github:dmarzzz/argleaf#5",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T22:50:11Z",
+          "number": 10,
+          "title": "[worldflyingct] [options] Restrict an option to a set of choices",
+          "url": "https://github.com/dmarzzz/argleaf/pull/10"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Restrict an option to a set of choices",
+      "updated_at": "2026-12-22T22:50:12Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/8",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/8",
+      "id": "github:dmarzzz/argleaf#8",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T22:41:44Z",
+          "number": 9,
+          "title": "[worldflyingct] [options] Suggest the closest option for a mistyped name",
+          "url": "https://github.com/dmarzzz/argleaf/pull/9"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "updated_at": "2026-12-22T22:41:46Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
+      "id": "github:dmarzzz/bounty-flagstem#3",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T22:37:01Z",
+          "number": 79,
+          "title": "[worldflyingct] [options] Flags that can be turned off with `--no-`",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/79"
+        },
+        {
+          "created_at": "2026-12-21T21:30:02Z",
+          "number": 14,
+          "title": "Add negatable flags (--no- form)",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/14"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "updated_at": "2026-12-22T22:37:03Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
+      "id": "github:dmarzzz/bounty-flagstem#4",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-21T21:29:49Z",
+          "number": 13,
+          "title": "Add type conversion for value options",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/13"
+        },
+        {
+          "created_at": "2026-12-22T22:32:47Z",
+          "number": 78,
+          "title": "[worldflyingct] [options] Convert option values with `type`",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/78"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Convert option values with `type`",
+      "updated_at": "2026-12-22T22:32:49Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
+      "id": "github:dmarzzz/bounty-flagstem#6",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-21T21:30:14Z",
+          "number": 16,
+          "title": "Add environment variable defaults",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/16"
+        },
+        {
+          "created_at": "2026-12-22T22:30:31Z",
+          "number": 77,
+          "title": "[worldflyingct] [options] Read option defaults from environment variables",
+          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/77"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[options] Read option defaults from environment variables",
+      "updated_at": "2026-12-22T22:30:32Z",
       "verification_confidence": "medium"
     },
     {
@@ -635,96 +621,12 @@
       ],
       "reward_usd_max": 1000.0,
       "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "updated_at": "2026-12-22T13:53:35Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/liquid-labs/policy-vendors-google/issues/2",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "skip",
-      "decision_reasons": [
-        "At least 8 open PRs explicitly reference the canonical issue."
-      ],
-      "discovered_url": "https://github.com/liquid-labs/policy-vendors-google/issues/2",
-      "id": "github:liquid-labs/policy-vendors-google#2",
-      "labels": [
-        "enhancement",
-        "bounty",
-        "skill / technical writing",
-        "skill / google workspace"
-      ],
-      "matching_open_pr_count": 8,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-03-28T07:38:30Z",
-          "number": 4,
-          "title": "feat(policy): add Google Workspace User Management procedures (Issue #2)",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/4"
-        },
-        {
-          "created_at": "2026-12-22T02:10:26Z",
-          "number": 15,
-          "title": "Document Google Workspace user creation, transfer and deletion",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/15"
-        },
-        {
-          "created_at": "2026-05-12T14:14:02Z",
-          "number": 9,
-          "title": "Add Google Workspace user management procedure",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/9"
-        },
-        {
-          "created_at": "2026-10-17T00:56:17Z",
-          "number": 14,
-          "title": "employee-agent-deliverable-job_inscope_03_mvboqurk.md: Create Google Workspace user management documentation",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/14"
-        },
-        {
-          "created_at": "2026-05-13T06:02:23Z",
-          "number": 12,
-          "title": "[Fix] Add Google Workspace user management documentation",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/12"
-        },
-        {
-          "created_at": "2026-05-12T12:57:12Z",
-          "number": 8,
-          "title": "Create Google Workspace user management procedure",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/8"
-        },
-        {
-          "created_at": "2026-05-12T14:14:15Z",
-          "number": 10,
-          "title": "Add Google Workspace user management procedure",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/10"
-        },
-        {
-          "created_at": "2026-05-12T19:43:44Z",
-          "number": 11,
-          "title": "Add Google Workspace user management procedures",
-          "url": "https://github.com/liquid-labs/policy-vendors-google/pull/11"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$50"
-      ],
-      "reward_usd_max": 50.0,
-      "title": "Create Google Workspace user management documentation",
-      "updated_at": "2026-12-22T10:22:15Z",
+      "updated_at": "2026-12-22T22:51:27Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-22T14:18:18.174174Z",
+  "generated_at": "2026-12-22T23:16:23.904585Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
