@@ -1,15 +1,15 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 1,
-    "manual_review": 13,
-    "pursue": 0,
-    "skip": 1
+    "hold": 0,
+    "manual_review": 8,
+    "pursue": 2,
+    "skip": 5
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
+      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -19,46 +19,164 @@
       ],
       "claim_signals": [
         {
-          "actor": "iamGodofall",
-          "command": "/try",
-          "created_at": "2026-12-22T23:04:14Z",
-          "recent": true,
-          "url": "https://github.com/digitopia376-sketch/bounty-board/issues/62#issuecomment-7971129789"
+          "actor": "waterWang",
+          "command": "/attempt #16472",
+          "created_at": "2026-08-10T22:36:27Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5246806482"
+        },
+        {
+          "actor": "phoenix7956",
+          "command": "/claim #16472",
+          "created_at": "2026-08-12T08:10:56Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5264092291"
+        },
+        {
+          "actor": "yaegerbomb42",
+          "command": "/attempt",
+          "created_at": "2026-08-28T21:45:11Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5458086762"
+        },
+        {
+          "actor": "favoritegrandson-tech",
+          "command": "/claim \u2014 @favoritegrandson-tech taking this. Starting with the failing-run logs on PRs #1640/#1639 (the 15m01s four-check failures). Bounded diagnosis first, then the fix.",
+          "created_at": "2026-09-14T11:10:13Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5663016216"
+        },
+        {
+          "actor": "arawnslab-hash",
+          "command": "/claim",
+          "created_at": "2026-09-16T05:02:04Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5692298297"
+        },
+        {
+          "actor": "favoritegrandson-tech",
+          "command": "/claim",
+          "created_at": "2026-09-19T12:40:38Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5741944609"
+        },
+        {
+          "actor": "Cid-oe",
+          "command": "/claim",
+          "created_at": "2026-09-28T03:09:28Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-5862575561"
+        },
+        {
+          "actor": "satoshinakamoto666666",
+          "command": "/claim #16472",
+          "created_at": "2026-11-11T18:57:52Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-6804632295"
+        },
+        {
+          "actor": "DSP-AID",
+          "command": "/claim #16472",
+          "created_at": "2026-11-19T21:33:09Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472#issuecomment-7022813723"
         }
       ],
       "closed_at": null,
-      "decision": "hold",
+      "decision": "pursue",
       "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
-      "id": "github:digitopia376-sketch/bounty-board#62",
+      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472",
+      "id": "github:Scottcjn/rustchain-bounties#16472",
       "labels": [
-        "bounty",
-        "lang:python",
-        "open"
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "20 RTC",
+        "5 RTC"
+      ],
+      "reward_usd_max": null,
+      "title": "[BOUNTY: 20 RTC] BoTTube CI jobs hang to a 15-minute timeout and blame the contributor",
+      "updated_at": "2026-12-23T06:12:41Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "tonghuaxingdsb",
+          "command": "/claim",
+          "created_at": "2026-06-09T05:08:51Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224#issuecomment-4656331607"
+        },
+        {
+          "actor": "stmr",
+          "command": "/claim",
+          "created_at": "2026-06-15T10:43:30Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224#issuecomment-4707077064"
+        },
+        {
+          "actor": "qingfeng312",
+          "command": "/claim",
+          "created_at": "2026-09-10T08:40:20Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224#issuecomment-5615718999"
+        },
+        {
+          "actor": "DSP-AID",
+          "command": "/claim",
+          "created_at": "2026-11-20T05:35:33Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224#issuecomment-7031453346"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224",
+      "id": "github:Scottcjn/rustchain-bounties#13224",
+      "labels": [
+        "bounty"
       ],
       "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-22T23:04:13Z",
-          "number": 80,
-          "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm",
-          "url": "https://github.com/digitopia376-sketch/bounty-board/pull/80"
+          "created_at": "2026-11-20T05:38:19Z",
+          "number": 17222,
+          "title": "submissions: RIP-0301 vesting-gate design critique (bounty #13224)",
+          "url": "https://github.com/Scottcjn/rustchain-bounties/pull/17222"
         }
       ],
-      "recent_claim_count": 1,
+      "recent_claim_count": 0,
       "reward_mentions": [
-        "$300"
+        "17 RTC",
+        "67 RTC",
+        "100 RTC"
       ],
-      "reward_usd_max": 300.0,
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm-playground-live",
-      "updated_at": "2026-12-22T23:04:14Z",
-      "verification_confidence": "high"
+      "reward_usd_max": null,
+      "title": "[BOUNTY: up to 17 RTC \u00b7 67 RTC pool] Tear apart RIP-0301 \u2014 paid design critique",
+      "updated_at": "2026-12-23T06:12:42Z",
+      "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "canonical_url": "https://github.com/asyncapi/studio/issues/1402",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -66,25 +184,15 @@
         "PR competition is a lower bound based on explicit issue references.",
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "claim_signals": [
-        {
-          "actor": "methakon",
-          "command": "/try - I will implement the macOS CI job for janzeer-cli as described in the issue. I have access to a macOS environment for smoke testing.",
-          "created_at": "2026-12-12T06:41:41Z",
-          "recent": false,
-          "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13#issuecomment-7646562172"
-        }
-      ],
+      "claim_signals": [],
       "closed_at": null,
       "decision": "manual_review",
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
-      "id": "github:janzeerOrg/janzeer-cli#13",
+      "discovered_url": "https://github.com/asyncapi/studio/issues/1402",
+      "id": "github:asyncapi/studio#1402",
       "labels": [
-        "enhancement",
-        "help wanted",
         "bounty"
       ],
       "matching_open_pr_count": 0,
@@ -92,8 +200,125 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[50 JNZ] Native macOS build of jz in CI",
-      "updated_at": "2026-12-22T22:55:32Z",
+      "title": "[Security] Address vulnerabilities and handle failing Dependabot upgrade PRs",
+      "updated_at": "2026-12-23T04:37:19Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "id": "github:XHToken/spark-ace-harness#7",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "area/community",
+        "bounty",
+        "effort/unknown",
+        "HER Hack-Astron",
+        "priority/p2",
+        "reward",
+        "risk/unknown",
+        "triage/core"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "HER Hack-Astron #10 | Spark \u00d7 SparkACEHarness Local Agent Challenge\uff5c\u7aef\u4fa7 Agent \u5b9e\u6218\u6311\u6218\u8d5b",
+      "updated_at": "2026-12-23T04:35:51Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/asyncapi/conference-website/issues/1097",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/asyncapi/conference-website/issues/1097",
+      "id": "github:asyncapi/conference-website#1097",
+      "labels": [
+        "enhancement",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[FEATURE] Extend Cypress e2e coverage to the rest of the site",
+      "updated_at": "2026-12-23T04:28:16Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/research/issues/6",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-08T08:50:03Z",
+          "recent": false,
+          "url": "https://github.com/hanzoai/research/issues/6#issuecomment-7511437472"
+        },
+        {
+          "actor": "Qidianyan",
+          "command": "/attempt #6",
+          "created_at": "2026-12-10T00:43:20Z",
+          "recent": false,
+          "url": "https://github.com/hanzoai/research/issues/6#issuecomment-7570835333"
+        }
+      ],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/research/issues/6",
+      "id": "github:hanzoai/research#6",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "triaged"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
+      "updated_at": "2026-12-23T04:15:30Z",
       "verification_confidence": "medium"
     },
     {
@@ -123,12 +348,12 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "[BOUNTY] Suggestion #1384",
-      "updated_at": "2026-12-22T22:41:23Z",
+      "updated_at": "2026-12-23T03:41:22Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/6",
+      "canonical_url": "https://github.com/hanzoai/engine/issues/85",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -142,30 +367,66 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/6",
-      "id": "github:decentralpark1/bounty-argreed#6",
+      "discovered_url": "https://github.com/hanzoai/engine/issues/85",
+      "id": "github:hanzoai/engine#85",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "p1",
+        "perf",
+        "research",
+        "hip-1346",
+        "triaged"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Position-shifted prompt reuse for tool and system prompts (CacheSlide)",
+      "updated_at": "2026-12-23T02:17:22Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
+      "id": "github:tradermarketcap/tradermarketcap-open#159",
       "labels": [
         "bounty"
       ],
       "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-22T23:12:40Z",
-          "number": 61,
-          "title": "[worldflyingct] [options] Read option defaults from environment variables",
-          "url": "https://github.com/decentralpark1/bounty-argreed/pull/61"
+          "created_at": "2026-12-20T12:17:34Z",
+          "number": 162,
+          "title": "[worldflyingct] Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
+          "url": "https://github.com/tradermarketcap/tradermarketcap-open/pull/162"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[options] Read option defaults from environment variables",
-      "updated_at": "2026-12-22T23:12:42Z",
+      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
+      "updated_at": "2026-12-23T04:23:48Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/7",
+      "canonical_url": "https://github.com/asyncapi/website/issues/3186",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -179,376 +440,51 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/7",
-      "id": "github:decentralpark1/bounty-argreed#7",
+      "discovered_url": "https://github.com/asyncapi/website/issues/3186",
+      "id": "github:asyncapi/website#3186",
       "labels": [
+        "enhancement",
+        "Epic",
         "bounty"
       ],
-      "matching_open_pr_count": 1,
+      "matching_open_pr_count": 5,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-22T23:08:26Z",
-          "number": 60,
-          "title": "[worldflyingct] [options] Accept unique prefixes of long option names",
-          "url": "https://github.com/decentralpark1/bounty-argreed/pull/60"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Accept unique prefixes of long option names",
-      "updated_at": "2026-12-22T23:08:27Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/8",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/8",
-      "id": "github:decentralpark1/bounty-argreed#8",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T23:05:07Z",
-          "number": 59,
-          "title": "[worldflyingct] [options] Suggest the closest option for a mistyped name",
-          "url": "https://github.com/decentralpark1/bounty-argreed/pull/59"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "updated_at": "2026-12-22T23:05:09Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/2",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/2",
-      "id": "github:dmarzzz/argleaf#2",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T22:59:49Z",
-          "number": 13,
-          "title": "[worldflyingct] [options] Short options written together",
-          "url": "https://github.com/dmarzzz/argleaf/pull/13"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Short options written together",
-      "updated_at": "2026-12-22T22:59:51Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/3",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/3",
-      "id": "github:dmarzzz/argleaf#3",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T22:57:03Z",
-          "number": 12,
-          "title": "[worldflyingct] [options] Flags that can be turned off with `--no-`",
-          "url": "https://github.com/dmarzzz/argleaf/pull/12"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "updated_at": "2026-12-22T22:57:05Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/4",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/4",
-      "id": "github:dmarzzz/argleaf#4",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T22:52:43Z",
-          "number": 11,
-          "title": "[worldflyingct] [options] Convert option values with `type`",
-          "url": "https://github.com/dmarzzz/argleaf/pull/11"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Convert option values with `type`",
-      "updated_at": "2026-12-22T22:52:45Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/5",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/5",
-      "id": "github:dmarzzz/argleaf#5",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T22:50:11Z",
-          "number": 10,
-          "title": "[worldflyingct] [options] Restrict an option to a set of choices",
-          "url": "https://github.com/dmarzzz/argleaf/pull/10"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Restrict an option to a set of choices",
-      "updated_at": "2026-12-22T22:50:12Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/argleaf/issues/8",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/argleaf/issues/8",
-      "id": "github:dmarzzz/argleaf#8",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T22:41:44Z",
-          "number": 9,
-          "title": "[worldflyingct] [options] Suggest the closest option for a mistyped name",
-          "url": "https://github.com/dmarzzz/argleaf/pull/9"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "updated_at": "2026-12-22T22:41:46Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
-      "id": "github:dmarzzz/bounty-flagstem#3",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-22T22:37:01Z",
-          "number": 79,
-          "title": "[worldflyingct] [options] Flags that can be turned off with `--no-`",
-          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/79"
+          "created_at": "2026-08-23T12:56:04Z",
+          "number": 5719,
+          "title": "perf: replace react-syntax-highlighter with prism-react-renderer and lazy-load CodeBlock/Visualizer",
+          "url": "https://github.com/asyncapi/website/pull/5719"
         },
         {
-          "created_at": "2026-12-21T21:30:02Z",
-          "number": 14,
-          "title": "Add negatable flags (--no- form)",
-          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/14"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "updated_at": "2026-12-22T22:37:03Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
-      "id": "github:dmarzzz/bounty-flagstem#4",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-21T21:29:49Z",
-          "number": 13,
-          "title": "Add type conversion for value options",
-          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/13"
+          "created_at": "2026-08-22T10:36:32Z",
+          "number": 5718,
+          "title": "perf: defer GTM, remove react-ga, and deduplicate buttons.js script",
+          "url": "https://github.com/asyncapi/website/pull/5718"
         },
         {
-          "created_at": "2026-12-22T22:32:47Z",
-          "number": 78,
-          "title": "[worldflyingct] [options] Convert option values with `type`",
-          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/78"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[options] Convert option values with `type`",
-      "updated_at": "2026-12-22T22:32:49Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
-      "id": "github:dmarzzz/bounty-flagstem#6",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 2,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-21T21:30:14Z",
-          "number": 16,
-          "title": "Add environment variable defaults",
-          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/16"
+          "created_at": "2026-07-30T05:52:51Z",
+          "number": 5667,
+          "title": "perf: lazy-load Mermaid, YouTube, and TwitterTweetEmbed to reduce bundle size",
+          "url": "https://github.com/asyncapi/website/pull/5667"
         },
         {
-          "created_at": "2026-12-22T22:30:31Z",
-          "number": 77,
-          "title": "[worldflyingct] [options] Read option defaults from environment variables",
-          "url": "https://github.com/dmarzzz/bounty-flagstem/pull/77"
+          "created_at": "2026-07-31T05:47:06Z",
+          "number": 5673,
+          "title": "perf: lazy-load Algolia DocSearch to reduce initial bundle size and eliminate render-blocking CSS",
+          "url": "https://github.com/asyncapi/website/pull/5673"
+        },
+        {
+          "created_at": "2026-08-19T13:56:09Z",
+          "number": 5712,
+          "title": "perf: eliminate render-blocking CSS imports and reduce Google Fonts weights",
+          "url": "https://github.com/asyncapi/website/pull/5712"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[options] Read option defaults from environment variables",
-      "updated_at": "2026-12-22T22:30:32Z",
+      "title": "[FEATURE] Performance + Accessibility Improvement of website",
+      "updated_at": "2026-12-23T04:34:25Z",
       "verification_confidence": "medium"
     },
     {
@@ -621,12 +557,726 @@
       ],
       "reward_usd_max": 1000.0,
       "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "updated_at": "2026-12-22T22:51:27Z",
+      "updated_at": "2026-12-23T06:10:57Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/102",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "saimuren",
+          "command": "/attempt #I'm working on the Rust integration suite (#100, #101, #102) to build a unified native performance layer.",
+          "created_at": "2026-02-17T05:16:43Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-3912326394"
+        },
+        {
+          "actor": "saimuren",
+          "command": "/attempt #I'm working on the Rust integration suite (#100, #101, #102) to build a unified native performance layer.",
+          "created_at": "2026-02-17T05:18:10Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-3912330656"
+        },
+        {
+          "actor": "Robertg761",
+          "command": "/attempt #102",
+          "created_at": "2026-05-14T04:16:51Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-4447459880"
+        },
+        {
+          "actor": "Robertg761",
+          "command": "/claim #102",
+          "created_at": "2026-05-14T04:23:28Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-4447493499"
+        },
+        {
+          "actor": "elevasyncsolutions-jpg",
+          "command": "/attempt #102",
+          "created_at": "2026-07-19T20:39:02Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-5017295344"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/claim #102",
+          "created_at": "2026-07-20T02:05:30Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-5018140012"
+        },
+        {
+          "actor": "s6pa1rta3n-lab",
+          "command": "/attempt",
+          "created_at": "2026-08-31T19:27:18Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-5483383523"
+        },
+        {
+          "actor": "jackmercy",
+          "command": "/claim #102",
+          "created_at": "2026-10-16T06:59:35Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-6209969854"
+        },
+        {
+          "actor": "Shokun123",
+          "command": "/claim #102",
+          "created_at": "2026-11-04T02:14:48Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-6620703736"
+        },
+        {
+          "actor": "satoshinakamoto666666",
+          "command": "/claim #102",
+          "created_at": "2026-11-11T18:56:27Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/102#issuecomment-6804602083"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 11 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/102",
+      "id": "github:Spectral-Finance/lux#102",
+      "labels": [
+        "enhancement",
+        "bounty",
+        "rust"
+      ],
+      "matching_open_pr_count": 11,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-10-15T15:02:26Z",
+          "number": 1021,
+          "title": "feat(rust): implement Rust Testing Framework Integration (#102)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1021"
+        },
+        {
+          "created_at": "2026-07-20T10:09:28Z",
+          "number": 939,
+          "title": "feat: Auth & Security Module (#102)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/939"
+        },
+        {
+          "created_at": "2026-11-11T18:56:23Z",
+          "number": 1160,
+          "title": "feat(rust): integrate Rust testing framework and coverage reporting with mix test (#102)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1160"
+        },
+        {
+          "created_at": "2026-11-03T03:24:18Z",
+          "number": 1083,
+          "title": "feat(languages): implement Rust testing framework integration with Mix test runner (#102)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1083"
+        },
+        {
+          "created_at": "2026-10-30T03:27:13Z",
+          "number": 1034,
+          "title": "feat(rust): add Rust test runner integration, summary parser, and cross-language fixtures (#102)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1034"
+        },
+        {
+          "created_at": "2026-11-04T02:14:46Z",
+          "number": 1123,
+          "title": "feat(rust-test): integrate Rust test runner, Mix task, coverage parser and cross-language fixtures (Closes #102)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1123"
+        },
+        {
+          "created_at": "2026-07-19T20:41:36Z",
+          "number": 934,
+          "title": "feat(rust): add Type System, Testing Framework, and Component System",
+          "url": "https://github.com/Spectral-Finance/lux/pull/934"
+        },
+        {
+          "created_at": "2026-03-08T04:05:55Z",
+          "number": 432,
+          "title": "feat: Rust Testing Framework Integration",
+          "url": "https://github.com/Spectral-Finance/lux/pull/432"
+        },
+        {
+          "created_at": "2026-06-02T17:16:09Z",
+          "number": 687,
+          "title": "feat: add Rust Testing Framework integration",
+          "url": "https://github.com/Spectral-Finance/lux/pull/687"
+        },
+        {
+          "created_at": "2026-05-28T07:47:21Z",
+          "number": 641,
+          "title": "[ShanaBoo] Rust Testing Framework Integration $350",
+          "url": "https://github.com/Spectral-Finance/lux/pull/641"
+        },
+        {
+          "created_at": "2026-05-14T04:32:33Z",
+          "number": 569,
+          "title": "feat: add Rust testing framework integration",
+          "url": "https://github.com/Spectral-Finance/lux/pull/569"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$350"
+      ],
+      "reward_usd_max": 350.0,
+      "title": "Rust Testing Framework Integration $350",
+      "updated_at": "2026-12-23T03:34:31Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:21:39Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817080931"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:22:42Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817091357"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:28:02Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817136352"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:28:28Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817140391"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:30:04Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817156423"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:31:17Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817166923"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:31:19Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817167086"
+        },
+        {
+          "actor": "xuhongchen521-debug",
+          "command": "/attempt #1",
+          "created_at": "2026-06-27T11:34:03Z",
+          "recent": false,
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1#issuecomment-4817187023"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 21 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1",
+      "id": "github:warpspeedopen-source/warpspeed-bounties#1",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "expert",
+        "paid",
+        "open",
+        "nodejs",
+        "prisma",
+        "typescript",
+        "backend"
+      ],
+      "matching_open_pr_count": 21,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-09-30T11:27:01Z",
+          "number": 192,
+          "title": "Attachment summarizer for bounty #1",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/192"
+        },
+        {
+          "created_at": "2026-10-13T08:44:51Z",
+          "number": 204,
+          "title": "fix: solution for bounty issue #1 - GitHub Issue #1 in warpspeedopen-source/warpspeed-bounties",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/204"
+        },
+        {
+          "created_at": "2026-09-07T15:33:10Z",
+          "number": 137,
+          "title": "[BOUNTY #1] Attachment Summarizer Service \u2014 Full Implementation",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/137"
+        },
+        {
+          "created_at": "2026-11-03T02:06:54Z",
+          "number": 206,
+          "title": "fix(warpspeed-bounties): [Bounty] [PAID BOUNTY - $960] Attachment Summarizer Service (fixes #1)",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/206"
+        },
+        {
+          "created_at": "2026-05-29T00:00:38Z",
+          "number": 13,
+          "title": "Fix #1: Attachment Summarizer Service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/13"
+        },
+        {
+          "created_at": "2026-09-09T10:44:22Z",
+          "number": 166,
+          "title": "fix: resolve #1 - [PAID BOUNTY - $960] Attachment Summarizer Service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/166"
+        },
+        {
+          "created_at": "2026-06-13T06:49:24Z",
+          "number": 64,
+          "title": "[BOUNTY] Fix issue #1 - Automated AI Solution",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/64"
+        },
+        {
+          "created_at": "2026-06-04T08:26:29Z",
+          "number": 43,
+          "title": "fix: #1 \u2014 Improved readme in README.md",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/43"
+        },
+        {
+          "created_at": "2026-09-26T15:21:47Z",
+          "number": 188,
+          "title": "fix: solution for bounty issue #1 - [PAID BOUNTY - $960] Attachment Summarizer Service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/188"
+        },
+        {
+          "created_at": "2026-06-13T08:00:30Z",
+          "number": 68,
+          "title": "Technical Design Document: Attachment Summarizer Service (v1.1)",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/68"
+        },
+        {
+          "created_at": "2026-07-13T22:55:17Z",
+          "number": 109,
+          "title": "feat: add Attachment Summarizer Service design and implementation skeleton (fixes #1)",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/109"
+        },
+        {
+          "created_at": "2026-12-21T05:03:13Z",
+          "number": 211,
+          "title": "feat: Attachment Summarizer Service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/211"
+        },
+        {
+          "created_at": "2026-06-13T08:00:17Z",
+          "number": 66,
+          "title": "feat: Add Attachment Summarizer Service technical design document",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/66"
+        },
+        {
+          "created_at": "2026-06-13T08:00:28Z",
+          "number": 67,
+          "title": "feat: Add Attachment Summarizer Service technical design document",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/67"
+        },
+        {
+          "created_at": "2026-06-13T08:01:03Z",
+          "number": 72,
+          "title": "feat: Add Attachment Summarizer Service design document",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/72"
+        },
+        {
+          "created_at": "2026-05-29T00:23:27Z",
+          "number": 23,
+          "title": "[ShanaBoo] [PAID BOUNTY - $960] Attachment Summarizer Service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/23"
+        },
+        {
+          "created_at": "2026-06-13T08:00:46Z",
+          "number": 70,
+          "title": "feat: Add Attachment Summarizer Service technical design document",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/70"
+        },
+        {
+          "created_at": "2026-06-13T08:00:12Z",
+          "number": 65,
+          "title": "feat: Add Attachment Summarizer Service technical design document",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/65"
+        },
+        {
+          "created_at": "2026-06-27T14:25:36Z",
+          "number": 90,
+          "title": "feat(attachment-summarizer): implement attachment summarizer service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/90"
+        },
+        {
+          "created_at": "2026-06-28T13:57:49Z",
+          "number": 95,
+          "title": "Add attachment summarizer service",
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/pull/95"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$960"
+      ],
+      "reward_usd_max": 960.0,
+      "title": "[PAID BOUNTY - $960] Attachment Summarizer Service",
+      "updated_at": "2026-12-23T05:56:36Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/illbnm/homelab-stack/issues/14",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-20T01:17:59Z",
+          "recent": false,
+          "url": "https://github.com/illbnm/homelab-stack/issues/14#issuecomment-4094725430"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-20T01:45:50Z",
+          "recent": false,
+          "url": "https://github.com/illbnm/homelab-stack/issues/14#issuecomment-4094831703"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 41 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/illbnm/homelab-stack/issues/14",
+      "id": "github:illbnm/homelab-stack#14",
+      "labels": [
+        "bounty",
+        "hard"
+      ],
+      "matching_open_pr_count": 41,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-06T21:55:42Z",
+          "number": 872,
+          "title": "fix: resolve issue #14 (closes #14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/872"
+        },
+        {
+          "created_at": "2026-06-11T15:39:25Z",
+          "number": 669,
+          "title": "feat: Integration Test Suite - Bounty #14",
+          "url": "https://github.com/illbnm/homelab-stack/pull/669"
+        },
+        {
+          "created_at": "2026-06-22T03:52:23Z",
+          "number": 697,
+          "title": "feat: complete testing framework (#14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/697"
+        },
+        {
+          "created_at": "2026-10-23T18:55:59Z",
+          "number": 772,
+          "title": "feat(testing): automated integration test suite with CLI runner (closes #14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/772"
+        },
+        {
+          "created_at": "2026-04-04T01:48:52Z",
+          "number": 415,
+          "title": "[BOUNTY #14] Integration Testing ($200)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/415"
+        },
+        {
+          "created_at": "2026-11-04T18:01:37Z",
+          "number": 871,
+          "title": "feat(testing): implement automated integration test suite, assertion library, and ci workflow (closes #14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/871"
+        },
+        {
+          "created_at": "2026-11-11T18:55:44Z",
+          "number": 880,
+          "title": "feat(tests): implement automated stack & E2E test suite, 12-assertion library, and CI workflow (#14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/880"
+        },
+        {
+          "created_at": "2026-03-23T02:29:11Z",
+          "number": 264,
+          "title": "feat: implement integration testing framework (#14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/264"
+        },
+        {
+          "created_at": "2026-05-20T06:50:51Z",
+          "number": 597,
+          "title": "Add Bash integration test framework for issue #14",
+          "url": "https://github.com/illbnm/homelab-stack/pull/597"
+        },
+        {
+          "created_at": "2026-10-28T11:48:14Z",
+          "number": 830,
+          "title": "feat(testing): add comprehensive integration testing suite, assertions lib, per-stack tests, and E2E runners (closes #14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/830"
+        },
+        {
+          "created_at": "2026-04-04T02:20:29Z",
+          "number": 417,
+          "title": "[BOUNTY #14] Integration Testing - Complete Testing Framework ($200)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/417"
+        },
+        {
+          "created_at": "2026-10-12T18:12:14Z",
+          "number": 767,
+          "title": "fix: resolve #14 - [illbnm/homelab-stack] [BOUNTY $200] Testing \u2014 \u81ea\u52a8\u5316\u6d4b\u8bd5\u5957\u4ef6",
+          "url": "https://github.com/illbnm/homelab-stack/pull/767"
+        },
+        {
+          "created_at": "2026-05-11T23:40:39Z",
+          "number": 540,
+          "title": "[BOUNTY $200] Integration Testing - Full-stack test suite (#14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/540"
+        },
+        {
+          "created_at": "2026-03-26T05:39:11Z",
+          "number": 343,
+          "title": "feat(tests): implement complete integration testing suite (#14 $280)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/343"
+        },
+        {
+          "created_at": "2026-03-28T16:15:23Z",
+          "number": 384,
+          "title": "feat: implement full integration testing suite (bounty #14, $280)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/384"
+        },
+        {
+          "created_at": "2026-04-17T00:53:55Z",
+          "number": 479,
+          "title": "feat: Integration test suite for all HomeLab stacks - closes #14",
+          "url": "https://github.com/illbnm/homelab-stack/pull/479"
+        },
+        {
+          "created_at": "2026-03-22T21:47:16Z",
+          "number": 261,
+          "title": "feat(tests): automated integration test suite for all stacks (Closes #14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/261"
+        },
+        {
+          "created_at": "2026-05-21T15:50:44Z",
+          "number": 609,
+          "title": "feat(testing): add compose validation and health check test scripts (Closes #14)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/609"
+        },
+        {
+          "created_at": "2026-03-25T00:18:31Z",
+          "number": 318,
+          "title": "[BOUNTY #14] Integration Testing \u2014 \u5168\u6808\u96c6\u6210\u6d4b\u8bd5\u5957\u4ef6 ($280 USDT)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/318"
+        },
+        {
+          "created_at": "2026-03-17T22:25:33Z",
+          "number": 69,
+          "title": "feat(tests): \u5b8c\u6210\u96c6\u6210\u6d4b\u8bd5\u6846\u67b6\u5b9e\u73b0 (Issue #14 - $200 Bounty)",
+          "url": "https://github.com/illbnm/homelab-stack/pull/69"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$200",
+        "$280",
+        "$280 USD"
+      ],
+      "reward_usd_max": 280.0,
+      "title": "[BOUNTY $200] Testing \u2014 \u81ea\u52a8\u5316\u6d4b\u8bd5\u5957\u4ef6",
+      "updated_at": "2026-12-23T02:24:10Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/decentralpark1/bounty-argreed/issues/2",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 59 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/decentralpark1/bounty-argreed/issues/2",
+      "id": "github:decentralpark1/bounty-argreed#2",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 59,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-22T00:29:54Z",
+          "number": 16,
+          "title": "Support short options written together (short-clusters, #2)",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/16"
+        },
+        {
+          "created_at": "2026-12-22T15:52:34Z",
+          "number": 50,
+          "title": "Parse grouped short options and consume attached values (#2)",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/50"
+        },
+        {
+          "created_at": "2026-12-23T05:43:44Z",
+          "number": 76,
+          "title": "[options] Parse clustered short flags and attached option values (#2)",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/76"
+        },
+        {
+          "created_at": "2026-12-22T01:38:39Z",
+          "number": 20,
+          "title": "Parse clustered short flags until the first value option",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/20"
+        },
+        {
+          "created_at": "2026-12-22T13:12:58Z",
+          "number": 39,
+          "title": "Read short options written together",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/39"
+        },
+        {
+          "created_at": "2026-12-22T09:23:28Z",
+          "number": 35,
+          "title": "Support short option clusters",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/35"
+        },
+        {
+          "created_at": "2026-12-22T13:37:32Z",
+          "number": 42,
+          "title": "Read clustered short options letter by letter",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/42"
+        },
+        {
+          "created_at": "2026-12-22T16:30:48Z",
+          "number": 52,
+          "title": "[options] Short options written together",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/52"
+        },
+        {
+          "created_at": "2026-12-22T11:30:53Z",
+          "number": 36,
+          "title": "Support clustered short options and attached values",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/36"
+        },
+        {
+          "created_at": "2026-12-23T05:32:09Z",
+          "number": 74,
+          "title": "Support short option clusters",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/74"
+        },
+        {
+          "created_at": "2026-12-23T00:02:12Z",
+          "number": 64,
+          "title": "Parse clustered short flags and attached option values",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/64"
+        },
+        {
+          "created_at": "2026-12-22T02:35:18Z",
+          "number": 21,
+          "title": "Support short option clusters",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/21"
+        },
+        {
+          "created_at": "2026-12-22T22:01:00Z",
+          "number": 57,
+          "title": "Parse clustered short options and attached values",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/57"
+        },
+        {
+          "created_at": "2026-12-22T08:40:05Z",
+          "number": 33,
+          "title": "Support short option clusters",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/33"
+        },
+        {
+          "created_at": "2026-12-21T21:31:22Z",
+          "number": 11,
+          "title": "Support short options written together",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/11"
+        },
+        {
+          "created_at": "2026-12-23T01:04:51Z",
+          "number": 67,
+          "title": "[options] Support short options written together",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/67"
+        },
+        {
+          "created_at": "2026-12-22T08:44:45Z",
+          "number": 34,
+          "title": "Support clustered short options",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/34"
+        },
+        {
+          "created_at": "2026-12-23T01:43:59Z",
+          "number": 68,
+          "title": "Support clustered short options and attached values",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/68"
+        },
+        {
+          "created_at": "2026-12-22T00:30:31Z",
+          "number": 17,
+          "title": "Support short-clusters in the option parser",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/17"
+        },
+        {
+          "created_at": "2026-12-23T04:51:49Z",
+          "number": 72,
+          "title": "Implement short clusters for option parsing",
+          "url": "https://github.com/decentralpark1/bounty-argreed/pull/72"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$5"
+      ],
+      "reward_usd_max": 5.0,
+      "title": "[options] Short options written together ($5 bounty)",
+      "updated_at": "2026-12-23T05:03:27Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-22T23:16:23.904585Z",
+  "generated_at": "2026-12-23T06:13:08.180283Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
