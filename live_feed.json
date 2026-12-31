@@ -1,497 +1,12 @@
 {
   "counts": {
     "errors": 0,
-    "hold": 2,
-    "manual_review": 11,
-    "pursue": 1,
-    "skip": 1
+    "hold": 0,
+    "manual_review": 8,
+    "pursue": 0,
+    "skip": 7
   },
   "entries": [
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Solizardking/Crust/issues/816",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "pursue",
-      "decision_reasons": [
-        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
-      ],
-      "discovered_url": "https://github.com/Solizardking/Crust/issues/816",
-      "id": "github:Solizardking/Crust#816",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "0.25 SOL"
-      ],
-      "reward_usd_max": null,
-      "title": "[Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance (0.25 SOL)",
-      "updated_at": "2026-12-30T15:18:45Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/99",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "open5588",
-          "command": "/claim #99",
-          "created_at": "2026-10-15T10:05:16Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6189546978"
-        },
-        {
-          "actor": "jackmercy",
-          "command": "/claim #99",
-          "created_at": "2026-10-16T06:59:28Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6209968289"
-        },
-        {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T01:26:22Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6619997551"
-        },
-        {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T02:14:22Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620697545"
-        },
-        {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T02:25:02Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620850296"
-        },
-        {
-          "actor": "Shokun123",
-          "command": "/claim #99",
-          "created_at": "2026-11-04T02:26:57Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6620877297"
-        },
-        {
-          "actor": "granbellllc-png",
-          "command": "/claim #99",
-          "created_at": "2026-11-10T16:22:03Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6772768259"
-        },
-        {
-          "actor": "satoshinakamoto666666",
-          "command": "/claim #99",
-          "created_at": "2026-11-11T18:55:43Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-6804586082"
-        },
-        {
-          "actor": "Ahavahdev1",
-          "command": "/claim #99",
-          "created_at": "2026-12-28T02:30:26Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-8136776706"
-        },
-        {
-          "actor": "anishkumarshrivas",
-          "command": "/claim #99",
-          "created_at": "2026-12-30T12:11:28Z",
-          "recent": true,
-          "url": "https://github.com/Spectral-Finance/lux/issues/99#issuecomment-8220436101"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/99",
-      "id": "github:Spectral-Finance/lux#99",
-      "labels": [
-        "enhancement",
-        "bounty",
-        "llm"
-      ],
-      "matching_open_pr_count": 28,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-28T02:24:20Z",
-          "number": 1202,
-          "title": "feat(llm): implement universal LLM provider abstraction, fallback, and cost tracker (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1202"
-        },
-        {
-          "created_at": "2026-11-07T17:56:35Z",
-          "number": 1145,
-          "title": "feat(llm): Universal LLM Provider Abstraction Layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1145"
-        },
-        {
-          "created_at": "2026-11-03T04:23:21Z",
-          "number": 1087,
-          "title": "fix: LLM Provider Abstraction Layer $600 (closes #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1087"
-        },
-        {
-          "created_at": "2026-11-03T03:37:42Z",
-          "number": 1085,
-          "title": "feat(llm): Universal LLM Provider Abstraction Layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1085"
-        },
-        {
-          "created_at": "2026-10-16T00:47:20Z",
-          "number": 1024,
-          "title": "feat: LLM provider abstraction layer (issue #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1024"
-        },
-        {
-          "created_at": "2026-11-03T02:43:52Z",
-          "number": 1075,
-          "title": "feat(llm): implement universal LLM provider abstraction layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1075"
-        },
-        {
-          "created_at": "2026-10-15T14:06:19Z",
-          "number": 1000,
-          "title": "feat(llm): implement Universal LLM Provider Abstraction Layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1000"
-        },
-        {
-          "created_at": "2026-10-15T10:04:49Z",
-          "number": 989,
-          "title": "feat(llm): implement universal LLM provider abstraction layer (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/989"
-        },
-        {
-          "created_at": "2026-07-20T11:19:27Z",
-          "number": 941,
-          "title": "feat: Logging & Monitoring Module (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/941"
-        },
-        {
-          "created_at": "2026-09-10T20:34:18Z",
-          "number": 968,
-          "title": "Fix #99: LLM Provider Abstraction Layer $600",
-          "url": "https://github.com/Spectral-Finance/lux/pull/968"
-        },
-        {
-          "created_at": "2026-11-02T09:33:40Z",
-          "number": 1048,
-          "title": "feat(llm): implement universal LLM provider abstraction & failover router (fixes #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1048"
-        },
-        {
-          "created_at": "2026-09-10T13:48:02Z",
-          "number": 959,
-          "title": "fix: resolve #99 (LLM Provider Abstraction Layer $600)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/959"
-        },
-        {
-          "created_at": "2026-10-27T02:21:15Z",
-          "number": 1025,
-          "title": "feat(llm): implement unified LLM provider abstraction layer and fallback router (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1025"
-        },
-        {
-          "created_at": "2026-10-11T12:54:56Z",
-          "number": 988,
-          "title": "fix: solution for bounty issue #99 - LLM Provider Abstraction Layer $600",
-          "url": "https://github.com/Spectral-Finance/lux/pull/988"
-        },
-        {
-          "created_at": "2026-06-22T17:29:07Z",
-          "number": 785,
-          "title": "Fix #99: Implement LLM Provider Abstraction Layer",
-          "url": "https://github.com/Spectral-Finance/lux/pull/785"
-        },
-        {
-          "created_at": "2026-11-11T18:55:39Z",
-          "number": 1154,
-          "title": "feat(llm): implement universal LLM provider abstraction, selector, fallback, and telemetry",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1154"
-        },
-        {
-          "created_at": "2026-11-04T01:26:20Z",
-          "number": 1119,
-          "title": "feat(llm): implement universal LLM Provider Abstraction Layer with fallback, caching and telemetry (Closes #99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1119"
-        },
-        {
-          "created_at": "2026-10-30T03:23:38Z",
-          "number": 1031,
-          "title": "feat(llm): add universal provider abstraction layer with registry, intelligent routing, and fallback handling (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1031"
-        },
-        {
-          "created_at": "2026-08-06T23:27:15Z",
-          "number": 948,
-          "title": "feat(llm): add Universal LLM Provider Abstraction Layer (#99)Feature/llm provider abstraction",
-          "url": "https://github.com/Spectral-Finance/lux/pull/948"
-        },
-        {
-          "created_at": "2026-05-28T07:05:47Z",
-          "number": 634,
-          "title": "feat: LLM Provider abstraction \u2014 routing, fallback, cache, cost tracking (#99)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/634"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "$600"
-      ],
-      "reward_usd_max": 600.0,
-      "title": "LLM Provider Abstraction Layer $600",
-      "updated_at": "2026-12-30T17:40:03Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "Zoncko98",
-          "command": "/claim https://github.com/aLexzzz430/Cognitive-OS/pull/77",
-          "created_at": "2026-12-26T16:22:53Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8097680137"
-        },
-        {
-          "actor": "dc-infosec",
-          "command": "/attempt",
-          "created_at": "2026-12-27T00:29:29Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8107519311"
-        },
-        {
-          "actor": "dc-infosec",
-          "command": "/claim https://github.com/aLexzzz430/Cognitive-OS/pull/78",
-          "created_at": "2026-12-27T01:02:52Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8108127761"
-        },
-        {
-          "actor": "zhaoziting733-bot",
-          "command": "/attempt",
-          "created_at": "2026-12-27T17:58:38Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8126822904"
-        },
-        {
-          "actor": "zhaoziting733-bot",
-          "command": "/claim https://github.com/aLexzzz430/Cognitive-OS/pull/79",
-          "created_at": "2026-12-27T18:15:52Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8127168924"
-        },
-        {
-          "actor": "tyh-1023",
-          "command": "/attempt",
-          "created_at": "2026-12-28T05:27:41Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8140264178"
-        },
-        {
-          "actor": "tyh-1023",
-          "command": "/claim https://github.com/aLexzzz430/Cognitive-OS/pull/80",
-          "created_at": "2026-12-28T06:14:02Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8141218163"
-        },
-        {
-          "actor": "pl0015031-blip",
-          "command": "/attempt",
-          "created_at": "2026-12-29T10:07:35Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8181921422"
-        },
-        {
-          "actor": "pl0015031-blip",
-          "command": "/claim https://github.com/aLexzzz430/Cognitive-OS/pull/81",
-          "created_at": "2026-12-29T10:25:42Z",
-          "recent": false,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8182377395"
-        },
-        {
-          "actor": "Andrei0181",
-          "command": "/claim https://github.com/aLExzz430/Cognitive-OS/pull/76 \u2014 Updated research packet with model-specific 11-dimension comparison matrix, Cognitive OS runtime synthesis, and automated SHA-256 provenance verifier.",
-          "created_at": "2026-12-30T14:36:38Z",
-          "recent": true,
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5#issuecomment-8224252677"
-        }
-      ],
-      "closed_at": null,
-      "decision": "hold",
-      "decision_reasons": [
-        "A /claim, /try, or /attempt signal was posted within the last 8 hours."
-      ],
-      "discovered_url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5",
-      "id": "github:aLexzzz430/Cognitive-OS#5",
-      "labels": [
-        "reward",
-        "bounty",
-        "research"
-      ],
-      "matching_open_pr_count": 33,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-01T00:33:04Z",
-          "number": 70,
-          "title": "Research packet: AI-generated AGI architectures (issue #5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/70"
-        },
-        {
-          "created_at": "2026-12-25T19:36:50Z",
-          "number": 76,
-          "title": "[Research Bounty #5] Multi-model verifiable AGI runtime architecture study (8 LLM families)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/76"
-        },
-        {
-          "created_at": "2026-10-27T16:38:28Z",
-          "number": 67,
-          "title": "Add AGI architecture comparison research packet (#5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/67"
-        },
-        {
-          "created_at": "2026-10-15T21:41:58Z",
-          "number": 64,
-          "title": "[ Research ] Collect and compare AI-generated AGI architecture proposals (#5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/64"
-        },
-        {
-          "created_at": "2026-10-13T09:52:21Z",
-          "number": 60,
-          "title": "fix: resolve #5 - [aLexzzz430/Cognitive-OS] [ Bounty $3k ] [ Research ] Collec",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/60"
-        },
-        {
-          "created_at": "2026-07-26T01:37:41Z",
-          "number": 42,
-          "title": "Add AI-generated AGI architecture comparison (Bounty #5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/42"
-        },
-        {
-          "created_at": "2026-06-11T16:16:51Z",
-          "number": 25,
-          "title": "feat: AGI Architecture Research Packet \u2014 Bounty #5",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/25"
-        },
-        {
-          "created_at": "2026-09-08T21:19:30Z",
-          "number": 51,
-          "title": "Fix #5: [ Bounty $3k ] [ Research ] Collect and compare AI",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/51"
-        },
-        {
-          "created_at": "2026-09-08T20:48:37Z",
-          "number": 50,
-          "title": "Add auditable nine-system architecture research packet for #5",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/50"
-        },
-        {
-          "created_at": "2026-07-12T06:15:06Z",
-          "number": 37,
-          "title": "Add AGI architecture research packet (Issue #5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/37"
-        },
-        {
-          "created_at": "2026-05-25T09:59:38Z",
-          "number": 10,
-          "title": "research: AGI architecture research packet (#5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/10"
-        },
-        {
-          "created_at": "2026-08-20T00:27:35Z",
-          "number": 47,
-          "title": "research: collect and compare AI-generated AGI architecture proposals (#5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/47"
-        },
-        {
-          "created_at": "2026-06-16T16:00:10Z",
-          "number": 27,
-          "title": "research: AGI architecture proposals comparison ($3k bounty #5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/27"
-        },
-        {
-          "created_at": "2026-05-24T13:30:25Z",
-          "number": 9,
-          "title": "Bounty #5: AGI Architecture Research - Multi-perspective Analysis",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/9"
-        },
-        {
-          "created_at": "2026-06-04T09:40:10Z",
-          "number": 23,
-          "title": "Research #5: Collect and compare AI-generated AGI architecture proposals",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/23"
-        },
-        {
-          "created_at": "2026-05-22T21:55:57Z",
-          "number": 6,
-          "title": "[Bounty k] Research: Collect and compare AI-generated AGI architecture proposals (Closes #5)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/6"
-        },
-        {
-          "created_at": "2026-10-06T10:54:29Z",
-          "number": 58,
-          "title": "Research: compare eight AI-generated AGI architecture proposals",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/58"
-        },
-        {
-          "created_at": "2026-10-24T22:25:00Z",
-          "number": 66,
-          "title": "feat: AGI Research",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/66"
-        },
-        {
-          "created_at": "2026-10-13T09:43:52Z",
-          "number": 59,
-          "title": "Research: AI-generated AGI architecture proposals (10 systems)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/59"
-        },
-        {
-          "created_at": "2026-08-05T19:03:40Z",
-          "number": 44,
-          "title": "feat: Add AGI Architecture Research Packet (Bounty Submission)",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/pull/44"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [
-        "$3",
-        "$3,000 USD"
-      ],
-      "reward_usd_max": 3000.0,
-      "title": "[ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture proposals",
-      "updated_at": "2026-12-30T14:46:59Z",
-      "verification_confidence": "high"
-    },
     {
       "canonical_state": "open",
       "canonical_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
@@ -528,12 +43,12 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "HER Hack-Astron #10 | Spark \u00d7 SparkACEHarness Local Agent Challenge\uff5c\u7aef\u4fa7 Agent \u5b9e\u6218\u6311\u6218\u8d5b",
-      "updated_at": "2026-12-30T18:27:07Z",
+      "updated_at": "2026-12-31T06:42:52Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/engine/issues/63",
+      "canonical_url": "https://github.com/hanzoai/research/issues/9",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -541,52 +56,24 @@
         "PR competition is a lower bound based on explicit issue references.",
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "claim_signals": [],
+      "claim_signals": [
+        {
+          "actor": "dcshark",
+          "command": "/try",
+          "created_at": "2026-12-08T08:50:00Z",
+          "recent": false,
+          "url": "https://github.com/hanzoai/research/issues/9#issuecomment-7511436394"
+        }
+      ],
       "closed_at": null,
       "decision": "manual_review",
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/hanzoai/engine/issues/63",
-      "id": "github:hanzoai/engine#63",
-      "labels": [
-        "bounty",
-        "p0",
-        "perf",
-        "research",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Inference optimization roadmap and scorecard",
-      "updated_at": "2026-12-30T18:04:15Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/vfs/issues/65",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/vfs/issues/65",
-      "id": "github:hanzoai/vfs#65",
+      "discovered_url": "https://github.com/hanzoai/research/issues/9",
+      "id": "github:hanzoai/research#9",
       "labels": [
         "help wanted",
-        "research",
-        "visor",
         "bounty",
         "triaged"
       ],
@@ -595,13 +82,13 @@
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[Bounty #8] Transparent FUSE daemon recovery \u00b7 visor (Ananke)",
-      "updated_at": "2026-12-30T16:50:20Z",
+      "title": "Community bounty: World-model and continual-learning literature review",
+      "updated_at": "2026-12-31T06:23:47Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/zoo-apps/papers/issues/12",
+      "canonical_url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -615,62 +102,19 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/zoo-apps/papers/issues/12",
-      "id": "github:zoo-apps/papers#12",
+      "discovered_url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
+      "id": "github:INDIGOAZUL/la-tanda-web#450",
       "labels": [
-        "help wanted",
-        "bounty",
-        "inference",
-        "p0",
-        "research",
-        "hip-1350"
+        "bug",
+        "bounty"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "Open decentralized inference network",
-      "updated_at": "2026-12-30T16:02:30Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/ml/issues/42",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/hanzoai/ml/issues/42",
-      "id": "github:hanzoai/ml#42",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "cuda",
-        "metal",
-        "p1",
-        "perf",
-        "research",
-        "rocm",
-        "hip-1346",
-        "triaged"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Fused Gated DeltaNet and recurrent-state kernels",
-      "updated_at": "2026-12-30T15:36:03Z",
+      "title": "[BUG] Install banner covers the header on Android and comes back after closing",
+      "updated_at": "2026-12-31T05:24:34Z",
       "verification_confidence": "medium"
     },
     {
@@ -707,12 +151,12 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "Kernel laboratory: automatic shape-specialised tuning for CUDA, HIP and Metal",
-      "updated_at": "2026-12-30T15:29:42Z",
+      "updated_at": "2026-12-31T00:00:03Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1511",
+      "canonical_url": "https://github.com/hanzoai/engine/issues/66",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -726,25 +170,30 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1511",
-      "id": "github:relayhop/sn-monetization-runtime#1511",
+      "discovered_url": "https://github.com/hanzoai/engine/issues/66",
+      "id": "github:hanzoai/engine#66",
       "labels": [
-        "radar",
-        "sn",
-        "bounty"
+        "help wanted",
+        "bounty",
+        "p0",
+        "research",
+        "decentralized",
+        "proof-of-ai",
+        "hip-1350",
+        "triaged"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-28T16:20",
-      "updated_at": "2026-12-30T14:46:29Z",
+      "title": "Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)",
+      "updated_at": "2026-12-30T22:39:15Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1512",
+      "canonical_url": "https://github.com/hanzoai/engine/issues/52",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -758,60 +207,29 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1512",
-      "id": "github:relayhop/sn-monetization-runtime#1512",
-      "labels": [
-        "radar",
-        "sn",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-28T18:54",
-      "updated_at": "2026-12-30T14:46:24Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/zoo-apps/papers/issues/8",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/zoo-apps/papers/issues/8",
-      "id": "github:zoo-apps/papers#8",
+      "discovered_url": "https://github.com/hanzoai/engine/issues/52",
+      "id": "github:hanzoai/engine#52",
       "labels": [
         "help wanted",
         "bounty",
         "p1",
+        "perf",
         "research",
-        "thinking-chains",
-        "hip-1352"
+        "hip-1346",
+        "triaged"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "Open evidence and reasoning verification",
-      "updated_at": "2026-12-30T14:19:35Z",
+      "title": "Long-context cache selection: retrieval heads vs streaming heads",
+      "updated_at": "2026-12-30T22:39:10Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/zoo-apps/papers/issues/11",
+      "canonical_url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -819,36 +237,55 @@
         "PR competition is a lower bound based on explicit issue references.",
         "Claim commands are signals; project-specific reservation semantics may differ."
       ],
-      "claim_signals": [],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-29T18:30:32Z",
+          "recent": false,
+          "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2#issuecomment-4150800824"
+        },
+        {
+          "actor": "MichisGitIsKing",
+          "command": "/attempt #2",
+          "created_at": "2026-05-18T12:38:21Z",
+          "recent": false,
+          "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2#issuecomment-4477750105"
+        },
+        {
+          "actor": "MichisGitIsKing",
+          "command": "/attempt #2",
+          "created_at": "2026-05-18T12:38:22Z",
+          "recent": false,
+          "url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2#issuecomment-4477750172"
+        }
+      ],
       "closed_at": null,
       "decision": "manual_review",
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/zoo-apps/papers/issues/11",
-      "id": "github:zoo-apps/papers#11",
+      "discovered_url": "https://github.com/prasenjeet-symon/shipli-ai/issues/2",
+      "id": "github:prasenjeet-symon/shipli-ai#2",
       "labels": [
         "help wanted",
         "bounty",
-        "governance",
-        "p1",
-        "research",
-        "hip-1352"
+        "design"
       ],
       "matching_open_pr_count": 1,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-30T14:20:23Z",
-          "number": 46,
-          "title": "Scientific contribution attribution and reputation (fixes #11)",
-          "url": "https://github.com/zoo-apps/papers/pull/46"
+          "created_at": "2026-05-11T09:29:03Z",
+          "number": 16,
+          "title": "Add Shipli logo assets",
+          "url": "https://github.com/prasenjeet-symon/shipli-ai/pull/16"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "Scientific contribution attribution and reputation",
-      "updated_at": "2026-12-30T14:20:25Z",
+      "title": "Create a logo for Shipli",
+      "updated_at": "2026-12-31T06:26:08Z",
       "verification_confidence": "medium"
     },
     {
@@ -971,8 +408,484 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "[300 MRG per PR] Test submitted PRs and verify bounty evidence",
-      "updated_at": "2026-12-30T19:29:44Z",
+      "updated_at": "2026-12-31T06:30:36Z",
       "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/67",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "Treasure520520",
+          "command": "/attempt #67",
+          "created_at": "2026-05-13T04:31:14Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/67#issuecomment-4437284566"
+        },
+        {
+          "actor": "Robertg761",
+          "command": "/attempt #67",
+          "created_at": "2026-05-14T02:14:44Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/67#issuecomment-4446836283"
+        },
+        {
+          "actor": "BigPolarBear",
+          "command": "/attempt #67",
+          "created_at": "2026-05-14T03:12:52Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/67#issuecomment-4447119546"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 5 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/67",
+      "id": "github:Spectral-Finance/lux#67",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 5,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-02T14:35:38Z",
+          "number": 1063,
+          "title": "feat(telegram): Telegram Analytics and Monitoring Suite (Issue #67)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1063"
+        },
+        {
+          "created_at": "2026-03-08T06:06:07Z",
+          "number": 442,
+          "title": "feat: Telegram Analytics and Monitoring (#67)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/442"
+        },
+        {
+          "created_at": "2026-05-13T04:34:43Z",
+          "number": 526,
+          "title": "feat(telegram): add analytics monitoring core",
+          "url": "https://github.com/Spectral-Finance/lux/pull/526"
+        },
+        {
+          "created_at": "2026-06-16T15:00:55Z",
+          "number": 729,
+          "title": "Add Telegram analytics monitoring primitives",
+          "url": "https://github.com/Spectral-Finance/lux/pull/729"
+        },
+        {
+          "created_at": "2026-05-14T03:12:34Z",
+          "number": 560,
+          "title": "feat: add Telegram analytics monitoring",
+          "url": "https://github.com/Spectral-Finance/lux/pull/560"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$1,200"
+      ],
+      "reward_usd_max": 1200.0,
+      "title": "Telegram Analytics and Monitoring ($1,200)",
+      "updated_at": "2026-12-30T21:07:50Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/72",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "Treasure520520",
+          "command": "/attempt #72\\n\\nI am submitting a focused YouTube analytics and growth-engine core for the ,000 bounty: metric snapshots, growth projection, competitor benchmarking, retention/revenue/ROI summaries, channel audit checks, and automated report payloads. This complements #68/#69/#71 without requiring channel credentials.",
+          "created_at": "2026-05-13T03:43:47Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/72#issuecomment-4436990760"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 5 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/72",
+      "id": "github:Spectral-Finance/lux#72",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 5,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-02T04:16:02Z",
+          "number": 1046,
+          "title": "feat(youtube): implement YouTube Analytics and Growth Engine (#72)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1046"
+        },
+        {
+          "created_at": "2026-05-13T03:51:06Z",
+          "number": 522,
+          "title": "feat(youtube): add growth analytics engine",
+          "url": "https://github.com/Spectral-Finance/lux/pull/522"
+        },
+        {
+          "created_at": "2026-06-21T17:18:58Z",
+          "number": 764,
+          "title": "feat: Implement YouTube Analytics and Growth Engine",
+          "url": "https://github.com/Spectral-Finance/lux/pull/764"
+        },
+        {
+          "created_at": "2026-06-16T15:38:28Z",
+          "number": 732,
+          "title": "Add YouTube analytics growth reporting",
+          "url": "https://github.com/Spectral-Finance/lux/pull/732"
+        },
+        {
+          "created_at": "2026-05-17T04:32:30Z",
+          "number": 614,
+          "title": "feat(youtube): add analytics growth report prism",
+          "url": "https://github.com/Spectral-Finance/lux/pull/614"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$2,000"
+      ],
+      "reward_usd_max": 2000.0,
+      "title": "YouTube Analytics and Growth Engine $2,000",
+      "updated_at": "2026-12-30T21:07:40Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/65",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "Treasure520520",
+          "command": "/attempt #65\\n\\nI am submitting a focused Telegram group-management foundation: moderation action planning, permission templates, admin log entries, and safe parameter normalization for bot/group workflows. This is intentionally scoped to reduce overlap with broad competing PRs while still covering acceptance criteria around permission systems, moderation handlers, admin logging, docs, and tests.",
+          "created_at": "2026-05-13T02:53:21Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/65#issuecomment-4436733251"
+        },
+        {
+          "actor": "BigPolarBear",
+          "command": "/attempt #65",
+          "created_at": "2026-05-14T02:11:47Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/65#issuecomment-4446824323"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 7 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/65",
+      "id": "github:Spectral-Finance/lux#65",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 7,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-02T13:46:57Z",
+          "number": 1061,
+          "title": "feat(telegram): Telegram Group & Channel Management Suite (Issue #65)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1061"
+        },
+        {
+          "created_at": "2026-03-08T06:01:59Z",
+          "number": 441,
+          "title": "feat: Telegram Group Management (#65)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/441"
+        },
+        {
+          "created_at": "2026-06-25T14:28:32Z",
+          "number": 885,
+          "title": "feat: Implement Telegram Group Management and Moderation (#65)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/885"
+        },
+        {
+          "created_at": "2026-05-13T02:57:29Z",
+          "number": 514,
+          "title": "Add Telegram group management helpers",
+          "url": "https://github.com/Spectral-Finance/lux/pull/514"
+        },
+        {
+          "created_at": "2026-05-15T10:32:13Z",
+          "number": 611,
+          "title": "Add Telegram group management planner with forum topic actions",
+          "url": "https://github.com/Spectral-Finance/lux/pull/611"
+        },
+        {
+          "created_at": "2025-03-04T04:21:39Z",
+          "number": 136,
+          "title": "feat: Telegram group management",
+          "url": "https://github.com/Spectral-Finance/lux/pull/136"
+        },
+        {
+          "created_at": "2026-05-14T02:11:30Z",
+          "number": 554,
+          "title": "feat: add Telegram group management",
+          "url": "https://github.com/Spectral-Finance/lux/pull/554"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$1,800"
+      ],
+      "reward_usd_max": 1800.0,
+      "title": "Telegram Group Management ($1,800)",
+      "updated_at": "2026-12-30T21:07:46Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/63",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "Treasure520520",
+          "command": "/attempt #63",
+          "created_at": "2026-05-13T02:39:12Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/63#issuecomment-4436673440"
+        },
+        {
+          "actor": "lyons811",
+          "command": "/attempt #63",
+          "created_at": "2026-05-13T03:02:36Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/63#issuecomment-4436773397"
+        },
+        {
+          "actor": "BigPolarBear",
+          "command": "/attempt #63",
+          "created_at": "2026-05-14T01:36:40Z",
+          "recent": false,
+          "url": "https://github.com/Spectral-Finance/lux/issues/63#issuecomment-4446620804"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 10 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/63",
+      "id": "github:Spectral-Finance/lux#63",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 10,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-11-07T17:56:24Z",
+          "number": 1142,
+          "title": "feat(telegram): Implement Telegram Message Processing Prism (#63)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1142"
+        },
+        {
+          "created_at": "2026-11-02T13:11:04Z",
+          "number": 1060,
+          "title": "feat(telegram): Telegram Message Processing Suite (Issue #63)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/1060"
+        },
+        {
+          "created_at": "2026-10-04T08:32:44Z",
+          "number": 980,
+          "title": "feat(telegram): Production-Grade Telegram Message Processing Suite (Fixes #63)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/980"
+        },
+        {
+          "created_at": "2026-03-08T06:53:34Z",
+          "number": 443,
+          "title": "feat: Telegram Message Processing (#63)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/443"
+        },
+        {
+          "created_at": "2026-06-25T14:29:46Z",
+          "number": 886,
+          "title": "feat: Implement Telegram Message Processing and Command Parsing (#63)",
+          "url": "https://github.com/Spectral-Finance/lux/pull/886"
+        },
+        {
+          "created_at": "2026-07-12T15:37:00Z",
+          "number": 926,
+          "title": "feat: Implement Telegram Message Processing Prisms",
+          "url": "https://github.com/Spectral-Finance/lux/pull/926"
+        },
+        {
+          "created_at": "2026-05-13T02:44:09Z",
+          "number": 513,
+          "title": "Add Telegram message processing helpers",
+          "url": "https://github.com/Spectral-Finance/lux/pull/513"
+        },
+        {
+          "created_at": "2026-07-11T18:34:09Z",
+          "number": 923,
+          "title": "feat: Telegram Message Processing Prisms",
+          "url": "https://github.com/Spectral-Finance/lux/pull/923"
+        },
+        {
+          "created_at": "2026-05-13T10:52:14Z",
+          "number": 535,
+          "title": "Add Telegram message processing prisms",
+          "url": "https://github.com/Spectral-Finance/lux/pull/535"
+        },
+        {
+          "created_at": "2026-05-14T01:36:24Z",
+          "number": 552,
+          "title": "feat: add Telegram message processor",
+          "url": "https://github.com/Spectral-Finance/lux/pull/552"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$2,000"
+      ],
+      "reward_usd_max": 2000.0,
+      "title": "Telegram Message Processing ($2,000)",
+      "updated_at": "2026-12-30T21:07:43Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/111",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 13 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/111",
+      "id": "github:siccfo/sic-escrow#111",
+      "labels": [
+        "bounty"
+      ],
+      "matching_open_pr_count": 13,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-27T10:45:36Z",
+          "number": 158,
+          "title": "docs: add Langflow integration link (refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/158"
+        },
+        {
+          "created_at": "2026-12-22T07:19:54Z",
+          "number": 133,
+          "title": "docs: add CrewAI integration link (Refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/133"
+        },
+        {
+          "created_at": "2026-12-20T21:04:34Z",
+          "number": 120,
+          "title": "docs: add LlamaIndex integration link (Refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/120"
+        },
+        {
+          "created_at": "2026-12-26T14:47:36Z",
+          "number": 154,
+          "title": "docs(readme): add Haystack integration link (refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/154"
+        },
+        {
+          "created_at": "2026-12-26T01:59:00Z",
+          "number": 153,
+          "title": "docs(readme): add ElizaOS integration row (refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/153"
+        },
+        {
+          "created_at": "2026-12-28T08:07:36Z",
+          "number": 165,
+          "title": "docs: link Quarkus LangChain4j CI triage example (refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/165"
+        },
+        {
+          "created_at": "2026-12-21T15:48:04Z",
+          "number": 130,
+          "title": "docs: add Haystack integration to README (Bounty P1, #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/130"
+        },
+        {
+          "created_at": "2026-12-28T00:39:26Z",
+          "number": 163,
+          "title": "docs: add CAMEL-AI integration link (sic-escrow-camel, refs #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/163"
+        },
+        {
+          "created_at": "2026-12-27T08:56:16Z",
+          "number": 156,
+          "title": "Fix #111: Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with",
+          "url": "https://github.com/siccfo/sic-escrow/pull/156"
+        },
+        {
+          "created_at": "2026-12-30T13:24:57Z",
+          "number": 168,
+          "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework (fixes #111)",
+          "url": "https://github.com/siccfo/sic-escrow/pull/168"
+        },
+        {
+          "created_at": "2026-12-28T11:36:46Z",
+          "number": 167,
+          "title": "docs: add Semantic Kernel community integration to README",
+          "url": "https://github.com/siccfo/sic-escrow/pull/167"
+        },
+        {
+          "created_at": "2026-12-25T05:28:25Z",
+          "number": 146,
+          "title": "docs: link the LangGraph.js escrow example",
+          "url": "https://github.com/siccfo/sic-escrow/pull/146"
+        },
+        {
+          "created_at": "2026-12-21T09:23:43Z",
+          "number": 126,
+          "title": "SIC production guardrails: Claude / ElizaOS / Semantic Kernel",
+          "url": "https://github.com/siccfo/sic-escrow/pull/126"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "25 USDC",
+        "24.875 USDC",
+        "1 USDC",
+        "100 USDC",
+        "1,000 USDC"
+      ],
+      "reward_usd_max": 1000.0,
+      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
+      "updated_at": "2026-12-31T04:23:17Z",
+      "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
@@ -1199,12 +1112,210 @@
       ],
       "reward_usd_max": 100.0,
       "title": "Bug bounty 100 usd to whoever makes my landing page responsive for mobile",
-      "updated_at": "2026-12-30T17:03:24Z",
+      "updated_at": "2026-12-30T22:45:35Z",
+      "verification_confidence": "high"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T01:30:05Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139426511"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-27T02:30:47Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139683908"
+        },
+        {
+          "actor": "rainlee",
+          "command": "/attempt #1",
+          "created_at": "2026-03-27T05:26:16Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140293256"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-29T13:01:18Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150118081"
+        },
+        {
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:01:48Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150328605"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T05:32:18Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4152344332"
+        }
+      ],
+      "closed_at": null,
+      "decision": "skip",
+      "decision_reasons": [
+        "At least 84 open PRs explicitly reference the canonical issue."
+      ],
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#1",
+      "labels": [
+        "bounty",
+        "skill",
+        "good first issue"
+      ],
+      "matching_open_pr_count": 84,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-31T03:38:49Z",
+          "number": 5483,
+          "title": "[BOUNTY] Add changelog-generator skill (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5483"
+        },
+        {
+          "created_at": "2026-12-23T20:39:43Z",
+          "number": 5462,
+          "title": "Changelog generator from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5462"
+        },
+        {
+          "created_at": "2026-12-18T08:59:51Z",
+          "number": 5429,
+          "title": "feat: generate-changelog skill (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5429"
+        },
+        {
+          "created_at": "2026-12-18T20:42:27Z",
+          "number": 5430,
+          "title": "feat: add changelog generator (bash) - resolves #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5430"
+        },
+        {
+          "created_at": "2026-11-30T13:56:26Z",
+          "number": 5332,
+          "title": "feat: CHANGELOG generator script (issue #1, \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5332"
+        },
+        {
+          "created_at": "2026-12-28T02:38:45Z",
+          "number": 5471,
+          "title": "Generate a categorized CHANGELOG.md from Git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5471"
+        },
+        {
+          "created_at": "2026-12-08T21:52:53Z",
+          "number": 5394,
+          "title": "feat: generate-changelog skill for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5394"
+        },
+        {
+          "created_at": "2026-12-28T12:03:10Z",
+          "number": 5477,
+          "title": "feat(skill): /generate-changelog \u2014 structured CHANGELOG from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5477"
+        },
+        {
+          "created_at": "2026-12-19T07:34:35Z",
+          "number": 5431,
+          "title": "fix: add changelog skill and script for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5431"
+        },
+        {
+          "created_at": "2026-12-08T17:29:17Z",
+          "number": 5392,
+          "title": "SKILL: structured CHANGELOG.md from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5392"
+        },
+        {
+          "created_at": "2026-11-13T05:23:56Z",
+          "number": 5214,
+          "title": "feat(skill): add changelog generator (fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5214"
+        },
+        {
+          "created_at": "2026-11-30T08:12:07Z",
+          "number": 5328,
+          "title": "feat: add CHANGELOG generator script for issue #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5328"
+        },
+        {
+          "created_at": "2026-11-07T10:32:48Z",
+          "number": 5149,
+          "title": "fix: implement bounty #1 - structured CHANGELOG",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5149"
+        },
+        {
+          "created_at": "2026-12-05T16:46:49Z",
+          "number": 5372,
+          "title": "feat: generate-changelog skill from git history (issue #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5372"
+        },
+        {
+          "created_at": "2026-11-14T22:25:42Z",
+          "number": 5223,
+          "title": "[Bounty #1] Structured CHANGELOG generator (CLI + skill)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5223"
+        },
+        {
+          "created_at": "2026-09-28T05:38:40Z",
+          "number": 4578,
+          "title": "fix: bounty #1 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4578"
+        },
+        {
+          "created_at": "2026-12-11T01:50:31Z",
+          "number": 5404,
+          "title": "feat: add changelog.sh structured CHANGELOG generator ($50 bounty #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5404"
+        },
+        {
+          "created_at": "2026-12-10T21:07:12Z",
+          "number": 5399,
+          "title": "Fix #1: Add automated changelog generator bash script and SKILL.md",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5399"
+        },
+        {
+          "created_at": "2026-08-27T14:41:57Z",
+          "number": 3887,
+          "title": "Bounty 1 generate changelog",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3887"
+        },
+        {
+          "created_at": "2026-11-23T06:26:06Z",
+          "number": 5278,
+          "title": "feat: generate structured CHANGELOG from git history (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5278"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$50"
+      ],
+      "reward_usd_max": 50.0,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "updated_at": "2026-12-31T03:38:51Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-30T19:41:38.504202Z",
+  "generated_at": "2026-12-31T06:44:54.807153Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
