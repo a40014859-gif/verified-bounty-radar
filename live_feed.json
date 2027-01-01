@@ -2,14 +2,55 @@
   "counts": {
     "errors": 0,
     "hold": 0,
-    "manual_review": 10,
-    "pursue": 1,
-    "skip": 4
+    "manual_review": 8,
+    "pursue": 5,
+    "skip": 2
   },
   "entries": [
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/Solizardking/crust-svm/issues/7",
+      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "sfwfe123",
+          "command": "/claim #4636",
+          "created_at": "2026-12-30T02:36:43Z",
+          "recent": false,
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636#issuecomment-8207563709"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
+      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4636",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$25"
+      ],
+      "reward_usd_max": 25.0,
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 \u2014 [bounty] stdlib.csv tutorial \u2014 rep",
+      "updated_at": "2027-01-01T04:52:53Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/better-feedback/better-commons/issues/3",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -23,159 +64,27 @@
       "decision_reasons": [
         "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/Solizardking/crust-svm/issues/7",
-      "id": "github:Solizardking/crust-svm#7",
+      "discovered_url": "https://github.com/better-feedback/better-commons/issues/3",
+      "id": "github:better-feedback/better-commons#3",
       "labels": [
-        "bounty"
+        "open",
+        "bounty",
+        "Giveth"
       ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-31T19:16:11Z",
-          "number": 30,
-          "title": "perf(optimizer): speed up post-optimization certificate validation by >75% (crust-svm-5)",
-          "url": "https://github.com/Solizardking/crust-svm/pull/30"
-        }
-      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "0.25 SOL"
+        "500 USD"
       ],
-      "reward_usd_max": null,
-      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
-      "updated_at": "2026-12-31T19:22:13Z",
+      "reward_usd_max": 500.0,
+      "title": "Content bounty: Conviction voting",
+      "updated_at": "2027-01-01T03:45:55Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
-      "id": "github:relayhop/sn-monetization-runtime#1516",
-      "labels": [
-        "radar",
-        "sn",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-31T18:36",
-      "updated_at": "2026-12-31T18:49:10Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/fyne-io/fyne/issues/142",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fyne-io/fyne/issues/142",
-      "id": "github:fyne-io/fyne#142",
-      "labels": [
-        "Design",
-        "Bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Add drag and drop support",
-      "updated_at": "2026-12-31T18:29:43Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/ergoplatform/ergo/issues/1384",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/ergoplatform/ergo/issues/1384",
-      "id": "github:ergoplatform/ergo#1384",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "B-1000 SigUSD"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Add proof that interlink vector corresponds to its header",
-      "updated_at": "2026-12-31T15:49:49Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1515",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1515",
-      "id": "github:relayhop/sn-monetization-runtime#1515",
-      "labels": [
-        "radar",
-        "sn",
-        "bounty"
-      ],
-      "matching_open_pr_count": 0,
-      "matching_open_prs": [],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "[radar] SN open bounty 2026-12-31T14:19",
-      "updated_at": "2026-12-31T14:25:03Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/hanzoai/research/issues/7",
+      "canonical_url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -185,44 +94,157 @@
       ],
       "claim_signals": [
         {
-          "actor": "dcshark",
-          "command": "/try",
-          "created_at": "2026-12-08T08:50:02Z",
+          "actor": "ShaXiaozhu",
+          "command": "/claim",
+          "created_at": "2026-09-13T19:37:43Z",
           "recent": false,
-          "url": "https://github.com/hanzoai/research/issues/7#issuecomment-7511437153"
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618#issuecomment-5655613393"
         },
         {
-          "actor": "Qidianyan",
-          "command": "/attempt #7",
-          "created_at": "2026-12-10T00:43:22Z",
+          "actor": "maxbro1992",
+          "command": "/claim",
+          "created_at": "2026-09-15T06:27:13Z",
           "recent": false,
-          "url": "https://github.com/hanzoai/research/issues/7#issuecomment-7570836090"
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618#issuecomment-5675771295"
+        },
+        {
+          "actor": "maxbro1992",
+          "command": "/claim",
+          "created_at": "2026-09-16T21:23:11Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618#issuecomment-5704714293"
+        },
+        {
+          "actor": "Wiwiwes",
+          "command": "/claim",
+          "created_at": "2026-12-31T22:32:06Z",
+          "recent": false,
+          "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618#issuecomment-8267033226"
         }
       ],
       "closed_at": null,
-      "decision": "manual_review",
+      "decision": "pursue",
       "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
       ],
-      "discovered_url": "https://github.com/hanzoai/research/issues/7",
-      "id": "github:hanzoai/research#7",
+      "discovered_url": "https://github.com/Scottcjn/rustchain-bounties/issues/1618",
+      "id": "github:Scottcjn/rustchain-bounties#1618",
       "labels": [
-        "help wanted",
+        "good first issue",
         "bounty",
-        "triaged"
+        "easy",
+        "accessibility"
       ],
       "matching_open_pr_count": 0,
       "matching_open_prs": [],
       "recent_claim_count": 0,
-      "reward_mentions": [],
+      "reward_mentions": [
+        "1 RTC"
+      ],
       "reward_usd_max": null,
-      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-      "updated_at": "2026-12-31T14:17:33Z",
+      "title": "[EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI",
+      "updated_at": "2026-12-31T22:34:29Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492",
+      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "raoroni",
+          "command": "/attempt #4634",
+          "created_at": "2026-12-28T22:45:47Z",
+          "recent": false,
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634#issuecomment-8166768774"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634",
+      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4634",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-28T22:45:46Z",
+          "number": 4643,
+          "title": "feat: solution for #4634 ([GitHub Bounty] [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3)",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/pull/4643"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$25"
+      ],
+      "reward_usd_max": 25.0,
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 \u2014 [bounty] Python port \u2014 detecting s",
+      "updated_at": "2027-01-01T04:53:41Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "raoroni",
+          "command": "/attempt #4637",
+          "created_at": "2026-12-28T22:41:14Z",
+          "recent": false,
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637#issuecomment-8166662380"
+        }
+      ],
+      "closed_at": null,
+      "decision": "pursue",
+      "decision_reasons": [
+        "Canonical issue is open, reward text is present, no recent claim signal was detected, and explicit PR competition is below threshold."
+      ],
+      "discovered_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637",
+      "id": "github:zhangjiayang6835-cyber/bounty-plaza#4637",
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-28T22:41:13Z",
+          "number": 4641,
+          "title": "feat: solution for #4637 ([GitHub Bounty] [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3)",
+          "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/pull/4641"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [
+        "$25"
+      ],
+      "reward_usd_max": 25.0,
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 \u2014 [bounty] Python port \u2014 find the sh",
+      "updated_at": "2027-01-01T04:48:51Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -236,25 +258,96 @@
       "decision_reasons": [
         "No trustworthy reward amount found in the issuer-authored title/body."
       ],
-      "discovered_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492",
-      "id": "github:SPLURT-Station/S.P.L.U.R.T-tg#1492",
+      "discovered_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "id": "github:XHToken/spark-ace-harness#7",
       "labels": [
-        "bounty"
+        "good first issue",
+        "help wanted",
+        "area/community",
+        "bounty",
+        "effort/unknown",
+        "HER Hack-Astron",
+        "priority/p2",
+        "reward",
+        "risk/unknown",
+        "triage/core"
       ],
-      "matching_open_pr_count": 1,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-31T16:07:25Z",
-          "number": 1500,
-          "title": "Clean up duplicate and misleading alternative job titles",
-          "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/pull/1500"
-        }
-      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
       "recent_claim_count": 0,
       "reward_mentions": [],
       "reward_usd_max": null,
-      "title": "[BOUNTY] Suggestion #1383",
-      "updated_at": "2026-12-31T16:07:34Z",
+      "title": "HER Hack-Astron #10 | Spark \u00d7 SparkACEHarness Local Agent Challenge\uff5c\u7aef\u4fa7 Agent \u5b9e\u6218\u6311\u6218\u8d5b",
+      "updated_at": "2027-01-01T05:34:18Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/engine/issues/61",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/engine/issues/61",
+      "id": "github:hanzoai/engine#61",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "mobile",
+        "p2",
+        "perf",
+        "research",
+        "hip-1346",
+        "triaged"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Power-aware inference: DVFS and thermal stability policy",
+      "updated_at": "2027-01-01T03:45:59Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "id": "github:relayhop/sn-monetization-runtime#1517",
+      "labels": [
+        "radar",
+        "sn",
+        "bounty"
+      ],
+      "matching_open_pr_count": 0,
+      "matching_open_prs": [],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[radar] SN open bounty 2027-01-01T00:18",
+      "updated_at": "2027-01-01T00:27:57Z",
       "verification_confidence": "medium"
     },
     {
@@ -315,461 +408,12 @@
       "reward_mentions": [],
       "reward_usd_max": null,
       "title": "Create a logo for Shipli",
-      "updated_at": "2026-12-31T14:54:18Z",
+      "updated_at": "2027-01-01T00:49:42Z",
       "verification_confidence": "medium"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "MichisGitIsKing",
-          "command": "/attempt #1",
-          "created_at": "2026-05-18T12:38:45Z",
-          "recent": false,
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1#issuecomment-4477753106"
-        },
-        {
-          "actor": "MichisGitIsKing",
-          "command": "/attempt #1",
-          "created_at": "2026-05-18T12:38:47Z",
-          "recent": false,
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1#issuecomment-4477753242"
-        },
-        {
-          "actor": "MichisGitIsKing",
-          "command": "/attempt #1",
-          "created_at": "2026-05-18T12:44:43Z",
-          "recent": false,
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1#issuecomment-4477798153"
-        },
-        {
-          "actor": "MichisGitIsKing",
-          "command": "/attempt #1",
-          "created_at": "2026-05-18T12:54:49Z",
-          "recent": false,
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1#issuecomment-4477874084"
-        },
-        {
-          "actor": "MichisGitIsKing",
-          "command": "/attempt #1",
-          "created_at": "2026-05-18T12:58:49Z",
-          "recent": false,
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1#issuecomment-4477905959"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/fengking-li/group-buying-data-monitor/issues/1",
-      "id": "github:fengking-li/group-buying-data-monitor#1",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "openclaw"
-      ],
-      "matching_open_pr_count": 5,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-03-24T22:21:54Z",
-          "number": 11,
-          "title": "feat: implement automated data monitoring system for group-buying #1",
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/pull/11"
-        },
-        {
-          "created_at": "2026-08-24T08:24:32Z",
-          "number": 15,
-          "title": "feat: add multi-platform data scraper and feishu webhook integration",
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/pull/15"
-        },
-        {
-          "created_at": "2026-03-11T01:35:47Z",
-          "number": 7,
-          "title": "feat: Complete Group Buying + Takeout Real-time Data Monitoring System (OpenClaw Skills)",
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/pull/7"
-        },
-        {
-          "created_at": "2026-03-11T01:21:04Z",
-          "number": 6,
-          "title": "feat: \u5b8c\u6574\u4ea4\u4ed8\u56e2\u8d2d+\u5916\u5356\u5b9e\u65f6\u6570\u636e\u76d1\u6d4b\u7cfb\u7edf\uff08OpenClaw Skills\u4e09\u5c42\u67b6\u6784\uff09",
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/pull/6"
-        },
-        {
-          "created_at": "2026-04-09T23:45:48Z",
-          "number": 13,
-          "title": "feat: \u56e2\u8d2d+\u5916\u5356\u5b9e\u65f6\u6570\u636e\u76d1\u6d4b\u7cfb\u7edf",
-          "url": "https://github.com/fengking-li/group-buying-data-monitor/pull/13"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "\ud83d\udd25 \u60ac\u8d4f\u00a53000\uff1a\u5f00\u53d1\u56e2\u8d2d+\u5916\u5356\u5b9e\u65f6\u81ea\u52a8\u6570\u636e\u76d1\u6d4b\u7cfb\u7edf\uff08OpenClaw + Skills\uff09",
-      "updated_at": "2026-12-31T13:50:08Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "XananasX7",
-          "command": "/attempt #1739",
-          "created_at": "2026-06-17T10:07:21Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739#issuecomment-4728570407"
-        },
-        {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-08-27T22:09:03Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739#issuecomment-5445799347"
-        },
-        {
-          "actor": "nilanjan-guha",
-          "command": "/attempt #1739",
-          "created_at": "2026-12-31T17:57:47Z",
-          "recent": true,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739#issuecomment-8261590149"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739",
-      "id": "github:SecureBananaLabs/bug-bounty#1739",
-      "labels": [
-        "bug",
-        "good first issue",
-        "help wanted",
-        "bug bounty",
-        "AI agent friendly",
-        "bounty",
-        "\ud83d\udc8e Bounty",
-        "$430"
-      ],
-      "matching_open_pr_count": 8,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-12-20T14:21:21Z",
-          "number": 14044,
-          "title": "[worldflyingct] Bug: Proposal creation accepts records missing estimated duration",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/14044"
-        },
-        {
-          "created_at": "2026-12-14T00:00:09Z",
-          "number": 14037,
-          "title": "[GLM-5.3] Reject proposals missing or blank estDuration",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/14037"
-        },
-        {
-          "created_at": "2026-05-31T04:49:25Z",
-          "number": 2580,
-          "title": "fix: validate proposal creation input (Closes #1739)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/2580"
-        },
-        {
-          "created_at": "2026-09-24T13:12:49Z",
-          "number": 12699,
-          "title": "Fix #1739: Bug: Proposal creation accepts records missing estimated duration",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/12699"
-        },
-        {
-          "created_at": "2026-05-31T09:15:12Z",
-          "number": 2750,
-          "title": "fix(proposals): validate proposal creation, require estDuration",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/2750"
-        },
-        {
-          "created_at": "2026-06-17T10:09:02Z",
-          "number": 7799,
-          "title": "fix: add Zod validation to proposal creation \u2014 require estimatedDuration",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/7799"
-        },
-        {
-          "created_at": "2026-06-02T12:03:51Z",
-          "number": 3683,
-          "title": "fix: require estDuration on proposals",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/3683"
-        },
-        {
-          "created_at": "2026-06-29T20:04:21Z",
-          "number": 9157,
-          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/9157"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Bug: Proposal creation accepts records missing estimated duration",
-      "updated_at": "2026-12-31T17:57:47Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "Jorel97",
-          "command": "/attempt #1735",
-          "created_at": "2026-05-30T13:10:48Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735#issuecomment-4582917285"
-        },
-        {
-          "actor": "XananasX7",
-          "command": "/attempt #1735",
-          "created_at": "2026-06-17T10:02:48Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735#issuecomment-4728527362"
-        },
-        {
-          "actor": "zhaog100",
-          "command": "/attempt",
-          "created_at": "2026-08-27T22:08:42Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735#issuecomment-5445796447"
-        },
-        {
-          "actor": "EzequielLech",
-          "command": "/attempt #1735",
-          "created_at": "2026-12-14T02:01:35Z",
-          "recent": false,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735#issuecomment-7685121479"
-        },
-        {
-          "actor": "nilanjan-guha",
-          "command": "/attempt #1735",
-          "created_at": "2026-12-31T18:03:10Z",
-          "recent": true,
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735#issuecomment-8261707492"
-        }
-      ],
-      "closed_at": null,
-      "decision": "manual_review",
-      "decision_reasons": [
-        "No trustworthy reward amount found in the issuer-authored title/body."
-      ],
-      "discovered_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
-      "id": "github:SecureBananaLabs/bug-bounty#1735",
-      "labels": [
-        "bug",
-        "good first issue",
-        "help wanted",
-        "bug bounty",
-        "AI agent friendly",
-        "bounty",
-        "\ud83d\udc8e Bounty",
-        "$430"
-      ],
-      "matching_open_pr_count": 13,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-07-04T18:01:06Z",
-          "number": 9869,
-          "title": "Fixes #1735",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/9869"
-        },
-        {
-          "created_at": "2026-12-14T00:00:06Z",
-          "number": 14036,
-          "title": "[GLM-5.3] Count malformed JSON in rate limiter before body parsing",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/14036"
-        },
-        {
-          "created_at": "2026-12-20T13:58:16Z",
-          "number": 14042,
-          "title": "[worldflyingct] Bug: Rate limiter should count malformed JSON before body parsing",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/14042"
-        },
-        {
-          "created_at": "2026-05-30T13:13:33Z",
-          "number": 2073,
-          "title": "fix: rate limit malformed JSON requests",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/2073"
-        },
-        {
-          "created_at": "2026-05-31T17:36:46Z",
-          "number": 3168,
-          "title": "fix: rate limiter should count malformed JSON before body parsing (fixes #1735)",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/3168"
-        },
-        {
-          "created_at": "2026-08-31T02:49:29Z",
-          "number": 12316,
-          "title": "fix(api): apply rate limiter before JSON body parsing",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/12316"
-        },
-        {
-          "created_at": "2026-06-05T03:20:24Z",
-          "number": 4560,
-          "title": "[JARVIS] Solve issue #1735: Bug: Rate limiter should count malformed JSON before body parsing",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/4560"
-        },
-        {
-          "created_at": "2026-06-17T10:04:43Z",
-          "number": 7791,
-          "title": "fix: restrict CORS to explicit origin allowlist and move rate limiter before body parser",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/7791"
-        },
-        {
-          "created_at": "2026-05-31T06:01:17Z",
-          "number": 2612,
-          "title": "[ShanaBoo] Bug: Rate limiter should count malformed JSON before body parsing",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/2612"
-        },
-        {
-          "created_at": "2026-06-02T11:58:57Z",
-          "number": 3682,
-          "title": "fix: count malformed json before parsing",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/3682"
-        },
-        {
-          "created_at": "2026-05-30T14:11:35Z",
-          "number": 2140,
-          "title": "Fix rate limiter ordering for malformed JSON",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/2140"
-        },
-        {
-          "created_at": "2026-06-16T11:42:18Z",
-          "number": 7399,
-          "title": "fix: rate limiter before body parser; CORS restricted to allowlist; OAuth provider validation",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/7399"
-        },
-        {
-          "created_at": "2026-06-29T20:04:21Z",
-          "number": 9157,
-          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
-          "url": "https://github.com/SecureBananaLabs/bug-bounty/pull/9157"
-        }
-      ],
-      "recent_claim_count": 1,
-      "reward_mentions": [],
-      "reward_usd_max": null,
-      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
-      "updated_at": "2026-12-31T18:03:10Z",
-      "verification_confidence": "medium"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/Spectral-Finance/lux/issues/65",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "Treasure520520",
-          "command": "/attempt #65\\n\\nI am submitting a focused Telegram group-management foundation: moderation action planning, permission templates, admin log entries, and safe parameter normalization for bot/group workflows. This is intentionally scoped to reduce overlap with broad competing PRs while still covering acceptance criteria around permission systems, moderation handlers, admin logging, docs, and tests.",
-          "created_at": "2026-05-13T02:53:21Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/65#issuecomment-4436733251"
-        },
-        {
-          "actor": "BigPolarBear",
-          "command": "/attempt #65",
-          "created_at": "2026-05-14T02:11:47Z",
-          "recent": false,
-          "url": "https://github.com/Spectral-Finance/lux/issues/65#issuecomment-4446824323"
-        }
-      ],
-      "closed_at": null,
-      "decision": "skip",
-      "decision_reasons": [
-        "At least 7 open PRs explicitly reference the canonical issue."
-      ],
-      "discovered_url": "https://github.com/Spectral-Finance/lux/issues/65",
-      "id": "github:Spectral-Finance/lux#65",
-      "labels": [
-        "bounty"
-      ],
-      "matching_open_pr_count": 7,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-11-02T13:46:57Z",
-          "number": 1061,
-          "title": "feat(telegram): Telegram Group & Channel Management Suite (Issue #65)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/1061"
-        },
-        {
-          "created_at": "2026-03-08T06:01:59Z",
-          "number": 441,
-          "title": "feat: Telegram Group Management (#65)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/441"
-        },
-        {
-          "created_at": "2026-06-25T14:28:32Z",
-          "number": 885,
-          "title": "feat: Implement Telegram Group Management and Moderation (#65)",
-          "url": "https://github.com/Spectral-Finance/lux/pull/885"
-        },
-        {
-          "created_at": "2026-05-13T02:57:29Z",
-          "number": 514,
-          "title": "Add Telegram group management helpers",
-          "url": "https://github.com/Spectral-Finance/lux/pull/514"
-        },
-        {
-          "created_at": "2026-05-15T10:32:13Z",
-          "number": 611,
-          "title": "Add Telegram group management planner with forum topic actions",
-          "url": "https://github.com/Spectral-Finance/lux/pull/611"
-        },
-        {
-          "created_at": "2025-03-04T04:21:39Z",
-          "number": 136,
-          "title": "feat: Telegram group management",
-          "url": "https://github.com/Spectral-Finance/lux/pull/136"
-        },
-        {
-          "created_at": "2026-05-14T02:11:30Z",
-          "number": 554,
-          "title": "feat: add Telegram group management",
-          "url": "https://github.com/Spectral-Finance/lux/pull/554"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$1,800"
-      ],
-      "reward_usd_max": 1800.0,
-      "title": "Telegram Group Management ($1,800)",
-      "updated_at": "2026-12-31T17:32:07Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/siccfo/sic-escrow/issues/111",
+      "canonical_url": "https://github.com/hanzoai/mcp/issues/47",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -779,112 +423,382 @@
       ],
       "claim_signals": [],
       "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/mcp/issues/47",
+      "id": "github:hanzoai/mcp#47",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "security",
+        "triaged"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-24T03:19:28Z",
+          "number": 119,
+          "title": "feat(security): HIP-1347 ToolEmu risky-tool simulator hardening, matched-baseline benchmark & action.risk@1 advisory contract (#47)",
+          "url": "https://github.com/hanzoai/mcp/pull/119"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Bounty #33] Risky-tool simulation \u00b7 agents / mcp (ToolEmu)",
+      "updated_at": "2026-12-31T23:01:11Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/mcp/issues/44",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/mcp/issues/44",
+      "id": "github:hanzoai/mcp#44",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "hip-1348",
+        "p2",
+        "perf",
+        "triaged"
+      ],
+      "matching_open_pr_count": 1,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-24T04:03:55Z",
+          "number": 120,
+          "title": "feat(aci,fs): wire real per-language parsers, atomic CAS/symlink hardening & bounded responses into canonical fs tool (#44)",
+          "url": "https://github.com/hanzoai/mcp/pull/120"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "Agent-computer interface optimization (SWE-agent)",
+      "updated_at": "2026-12-31T22:59:14Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/app/issues/140",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/app/issues/140",
+      "id": "github:hanzoai/app#140",
+      "labels": [
+        "bounty",
+        "intern",
+        "triaged"
+      ],
+      "matching_open_pr_count": 2,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-24T01:40:31Z",
+          "number": 214,
+          "title": "fix (app) Window app compatibility issues & build errors",
+          "url": "https://github.com/hanzoai/app/pull/214"
+        },
+        {
+          "created_at": "2026-12-24T05:58:06Z",
+          "number": 215,
+          "title": "feat(mod,app): add @hanzo/mod AppMod contract and reference Cluster Status mod mounted in siderail",
+          "url": "https://github.com/hanzoai/app/pull/215"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail",
+      "updated_at": "2026-12-31T22:25:22Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/hanzoai/chat/issues/3",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [],
+      "closed_at": null,
+      "decision": "manual_review",
+      "decision_reasons": [
+        "No trustworthy reward amount found in the issuer-authored title/body."
+      ],
+      "discovered_url": "https://github.com/hanzoai/chat/issues/3",
+      "id": "github:hanzoai/chat#3",
+      "labels": [
+        "bounty",
+        "intern",
+        "triaged"
+      ],
+      "matching_open_pr_count": 3,
+      "matching_open_prs": [
+        {
+          "created_at": "2026-12-28T10:20:33Z",
+          "number": 14,
+          "title": "test(e2e): add @hanzo/browser CDP smoke test and VITE_HANZO_API proxy fallback (#3)",
+          "url": "https://github.com/hanzoai/chat/pull/14"
+        },
+        {
+          "created_at": "2026-12-23T10:06:08Z",
+          "number": 13,
+          "title": "Support VITE_HANZO_API in Vite proxy",
+          "url": "https://github.com/hanzoai/chat/pull/13"
+        },
+        {
+          "created_at": "2026-12-28T12:51:34Z",
+          "number": 15,
+          "title": "feat(chat): add KaTeX math, syntax highlighting, local history fallback, and Playwright smoke tests",
+          "url": "https://github.com/hanzoai/chat/pull/15"
+        }
+      ],
+      "recent_claim_count": 0,
+      "reward_mentions": [],
+      "reward_usd_max": null,
+      "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
+      "updated_at": "2027-01-01T00:40:41Z",
+      "verification_confidence": "medium"
+    },
+    {
+      "canonical_state": "open",
+      "canonical_url": "https://github.com/microg/GmsCore/issues/2843",
+      "canonicalized_from_mirror": false,
+      "caveats": [
+        "Reward text is not proof of escrow, payment, or asset convertibility.",
+        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
+        "PR competition is a lower bound based on explicit issue references.",
+        "Claim commands are signals; project-specific reservation semantics may differ."
+      ],
+      "claim_signals": [
+        {
+          "actor": "willkhinz",
+          "command": "/attempt #2843",
+          "created_at": "2026-04-02T11:10:04Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-4176608117"
+        },
+        {
+          "actor": "willkhinz",
+          "command": "/attempt #2843",
+          "created_at": "2026-04-02T11:11:51Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-4176625702"
+        },
+        {
+          "actor": "williamjie777",
+          "command": "/try",
+          "created_at": "2026-04-07T20:42:01Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-4202082164"
+        },
+        {
+          "actor": "chaudl113",
+          "command": "/attempt #2843",
+          "created_at": "2026-05-31T02:14:46Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-4585453067"
+        },
+        {
+          "actor": "mdsanzidhasnat",
+          "command": "/try",
+          "created_at": "2026-07-07T09:18:33Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-4902191124"
+        },
+        {
+          "actor": "johneapen80",
+          "command": "/claim #2843",
+          "created_at": "2026-07-26T20:15:01Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-5085210591"
+        },
+        {
+          "actor": "zhaog100",
+          "command": "/claim #2843",
+          "created_at": "2026-07-27T01:43:39Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-5086478001"
+        },
+        {
+          "actor": "novastreamdev",
+          "command": "/attempt",
+          "created_at": "2026-08-27T18:25:38Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-5443475606"
+        },
+        {
+          "actor": "TheAnkushAgarwal",
+          "command": "/attempt",
+          "created_at": "2026-08-31T19:40:56Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-5483547308"
+        },
+        {
+          "actor": "khuxaiphi-stack",
+          "command": "/attempt #2843",
+          "created_at": "2026-11-06T17:15:11Z",
+          "recent": false,
+          "url": "https://github.com/microg/GmsCore/issues/2843#issuecomment-6690831590"
+        }
+      ],
+      "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 13 open PRs explicitly reference the canonical issue."
+        "At least 16 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/siccfo/sic-escrow/issues/111",
-      "id": "github:siccfo/sic-escrow#111",
+      "discovered_url": "https://github.com/microg/GmsCore/issues/2843",
+      "id": "github:microg/GmsCore#2843",
       "labels": [
+        "enhancement",
         "bounty"
       ],
-      "matching_open_pr_count": 13,
+      "matching_open_pr_count": 16,
       "matching_open_prs": [
         {
-          "created_at": "2026-12-27T10:45:36Z",
-          "number": 158,
-          "title": "docs: add Langflow integration link (refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/158"
+          "created_at": "2026-12-08T09:33:08Z",
+          "number": 4075,
+          "title": "wearable: fix capability results and node filtering - refs #2843",
+          "url": "https://github.com/microg/GmsCore/pull/4075"
         },
         {
-          "created_at": "2026-12-22T07:19:54Z",
-          "number": 133,
-          "title": "docs: add CrewAI integration link (Refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/133"
+          "created_at": "2026-12-07T18:43:49Z",
+          "number": 4072,
+          "title": "fix: resolve #2843 \u2014 microg/GmsCore: [BOUNTY] WearOS Support [$2340]",
+          "url": "https://github.com/microg/GmsCore/pull/4072"
         },
         {
-          "created_at": "2026-12-20T21:04:34Z",
-          "number": 120,
-          "title": "docs: add LlamaIndex integration link (Refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/120"
+          "created_at": "2026-12-29T04:26:15Z",
+          "number": 4150,
+          "title": "Wearable: implement client-side DataApi/MessageApi/NodeApi",
+          "url": "https://github.com/microg/GmsCore/pull/4150"
         },
         {
-          "created_at": "2026-12-26T14:47:36Z",
-          "number": 154,
-          "title": "docs(readme): add Haystack integration link (refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/154"
+          "created_at": "2026-12-29T07:25:51Z",
+          "number": 4151,
+          "title": "Wearable: capability API + notification-to-data-layer bridge",
+          "url": "https://github.com/microg/GmsCore/pull/4151"
         },
         {
-          "created_at": "2026-12-26T01:59:00Z",
-          "number": 153,
-          "title": "docs(readme): add ElizaOS integration row (refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/153"
+          "created_at": "2026-11-03T01:58:12Z",
+          "number": 3958,
+          "title": "fix: [BOUNTY] WearOS Support [$2340] (closes #2843)",
+          "url": "https://github.com/microg/GmsCore/pull/3958"
         },
         {
-          "created_at": "2026-12-28T08:07:36Z",
-          "number": 165,
-          "title": "docs: link Quarkus LangChain4j CI triage example (refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/165"
+          "created_at": "2026-11-03T19:44:23Z",
+          "number": 3960,
+          "title": "feat(wearable): add WearOS companion pairing & transport service (#2843)",
+          "url": "https://github.com/microg/GmsCore/pull/3960"
         },
         {
-          "created_at": "2026-12-21T15:48:04Z",
-          "number": 130,
-          "title": "docs: add Haystack integration to README (Bounty P1, #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/130"
+          "created_at": "2026-10-31T05:51:22Z",
+          "number": 3951,
+          "title": "fix(wearable): implement dynamic node resolution in getAllCapabilities (#2843)",
+          "url": "https://github.com/microg/GmsCore/pull/3951"
         },
         {
-          "created_at": "2026-12-28T00:39:26Z",
-          "number": 163,
-          "title": "docs: add CAMEL-AI integration link (sic-escrow-camel, refs #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/163"
+          "created_at": "2026-11-06T21:53:13Z",
+          "number": 3975,
+          "title": "feat(wearable): implement WearOS DataLayer API service and SQLite repository (Closes #2843)",
+          "url": "https://github.com/microg/GmsCore/pull/3975"
         },
         {
-          "created_at": "2026-12-27T08:56:16Z",
-          "number": 156,
-          "title": "Fix #111: Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with",
-          "url": "https://github.com/siccfo/sic-escrow/pull/156"
+          "created_at": "2026-10-25T15:44:00Z",
+          "number": 3918,
+          "title": "feat(wearable): implement Bluetooth RFCOMM transport and auto-connect receiver for WearOS (#2843, #4)",
+          "url": "https://github.com/microg/GmsCore/pull/3918"
         },
         {
-          "created_at": "2026-12-30T13:24:57Z",
-          "number": 168,
-          "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework (fixes #111)",
-          "url": "https://github.com/siccfo/sic-escrow/pull/168"
+          "created_at": "2025-12-25T11:26:47Z",
+          "number": 3204,
+          "title": "WIP: watch pairing implementation",
+          "url": "https://github.com/microg/GmsCore/pull/3204"
         },
         {
-          "created_at": "2026-12-28T11:36:46Z",
-          "number": 167,
-          "title": "docs: add Semantic Kernel community integration to README",
-          "url": "https://github.com/siccfo/sic-escrow/pull/167"
+          "created_at": "2026-12-31T18:08:36Z",
+          "number": 4176,
+          "title": "Wearable: Implement Wear OS client SDK, RFCOMM/Channel/RPC service, and notification/media bridges",
+          "url": "https://github.com/microg/GmsCore/pull/4176"
         },
         {
-          "created_at": "2026-12-25T05:28:25Z",
-          "number": 146,
-          "title": "docs: link the LangGraph.js escrow example",
-          "url": "https://github.com/siccfo/sic-escrow/pull/146"
+          "created_at": "2026-05-12T09:54:57Z",
+          "number": 3466,
+          "title": "fix: [BOUNTY] WearOS Support [$1340]",
+          "url": "https://github.com/microg/GmsCore/pull/3466"
         },
         {
-          "created_at": "2026-12-21T09:23:43Z",
-          "number": 126,
-          "title": "SIC production guardrails: Claude / ElizaOS / Semantic Kernel",
-          "url": "https://github.com/siccfo/sic-escrow/pull/126"
+          "created_at": "2026-06-05T04:50:30Z",
+          "number": 3535,
+          "title": "feat: Add Wear OS support \u2014 Bluetooth transport, notification mirroring, and media control",
+          "url": "https://github.com/microg/GmsCore/pull/3535"
+        },
+        {
+          "created_at": "2026-12-08T19:56:13Z",
+          "number": 4078,
+          "title": "wearable: implement Wear OS 3+ Bluetooth RFCOMM transport, channels, RPC, capabilities, and ToS consent",
+          "url": "https://github.com/microg/GmsCore/pull/4078"
+        },
+        {
+          "created_at": "2025-12-11T00:01:15Z",
+          "number": 3178,
+          "title": "Add Bluetooth support for WearOS devices",
+          "url": "https://github.com/microg/GmsCore/pull/3178"
+        },
+        {
+          "created_at": "2026-02-21T13:10:33Z",
+          "number": 3286,
+          "title": "Enhance WearOS features and fix service stubs and bugs",
+          "url": "https://github.com/microg/GmsCore/pull/3286"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "25 USDC",
-        "24.875 USDC",
-        "1 USDC",
-        "100 USDC",
-        "1,000 USDC"
+        "$2340",
+        "$200",
+        "$500",
+        "$100",
+        "$50"
       ],
-      "reward_usd_max": 1000.0,
-      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "updated_at": "2026-12-31T19:53:34Z",
+      "reward_usd_max": 2340.0,
+      "title": "[BOUNTY] WearOS Support [$2340]",
+      "updated_at": "2026-12-31T22:49:09Z",
       "verification_confidence": "high"
     },
     {
       "canonical_state": "open",
-      "canonical_url": "https://github.com/illbnm/homelab-stack/issues/7",
+      "canonical_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
       "canonicalized_from_mirror": false,
       "caveats": [
         "Reward text is not proof of escrow, payment, or asset convertibility.",
@@ -896,392 +810,193 @@
         {
           "actor": "zhaog100",
           "command": "/attempt",
-          "created_at": "2026-03-22T03:21:18Z",
+          "created_at": "2026-03-27T01:30:05Z",
           "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-4105253345"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139426511"
         },
         {
           "actor": "zhaog100",
           "command": "/attempt",
-          "created_at": "2026-03-22T03:30:11Z",
+          "created_at": "2026-03-27T02:30:47Z",
           "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-4105285129"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4139683908"
         },
         {
-          "actor": "sungdark",
+          "actor": "rainlee",
+          "command": "/attempt #1",
+          "created_at": "2026-03-27T05:26:16Z",
+          "recent": false,
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4140293256"
+        },
+        {
+          "actor": "zhaog100",
           "command": "/attempt",
-          "created_at": "2026-03-25T21:43:56Z",
+          "created_at": "2026-03-29T13:01:18Z",
           "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-4130005831"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150118081"
         },
         {
-          "actor": "Ollie520",
-          "command": "/claim #7",
-          "created_at": "2026-10-12T17:34:53Z",
+          "actor": "denaev-dev",
+          "command": "/attempt",
+          "created_at": "2026-03-29T15:01:48Z",
           "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-6129360279"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4150328605"
         },
         {
-          "actor": "evandroribeiro94",
-          "command": "/claim #7",
-          "created_at": "2026-10-24T06:44:21Z",
+          "actor": "zhaog100",
+          "command": "/attempt",
+          "created_at": "2026-03-30T05:32:18Z",
           "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-6381053950"
-        },
-        {
-          "actor": "OGUT1999",
-          "command": "/attempt #7",
-          "created_at": "2026-10-27T15:13:02Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-6445719271"
-        },
-        {
-          "actor": "OGUT1999",
-          "command": "/attempt #7",
-          "created_at": "2026-10-27T15:16:57Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-6445824638"
-        },
-        {
-          "actor": "garter-black",
-          "command": "/attempt #7",
-          "created_at": "2026-11-04T00:17:57Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/7#issuecomment-6618933357"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1#issuecomment-4152344332"
         }
       ],
       "closed_at": null,
       "decision": "skip",
       "decision_reasons": [
-        "At least 24 open PRs explicitly reference the canonical issue."
+        "At least 84 open PRs explicitly reference the canonical issue."
       ],
-      "discovered_url": "https://github.com/illbnm/homelab-stack/issues/7",
-      "id": "github:illbnm/homelab-stack#7",
+      "discovered_url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "id": "github:claude-builders-bounty/claude-builders-bounty#1",
       "labels": [
         "bounty",
-        "medium"
+        "skill",
+        "good first issue"
       ],
-      "matching_open_pr_count": 24,
+      "matching_open_pr_count": 84,
       "matching_open_prs": [
         {
-          "created_at": "2026-11-11T18:56:34Z",
-          "number": 887,
-          "title": "feat(home-automation): Home Assistant + Node-RED + Mosquitto + Zigbee2MQTT + ESPHome stack (#7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/887"
+          "created_at": "2026-12-31T03:38:49Z",
+          "number": 5483,
+          "title": "[BOUNTY] Add changelog-generator skill (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5483"
         },
         {
-          "created_at": "2026-10-31T03:54:18Z",
-          "number": 834,
-          "title": "fix: resolve #7 - [BOUNTY $130] Home Automation \u2014 Home Assistant + Node-RED + ",
-          "url": "https://github.com/illbnm/homelab-stack/pull/834"
+          "created_at": "2026-12-23T20:39:43Z",
+          "number": 5462,
+          "title": "Changelog generator from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5462"
         },
         {
-          "created_at": "2026-11-04T00:34:22Z",
-          "number": 850,
-          "title": "fix: [BOUNTY $130] Home Automation \u2014 Home Assistant + Node-RED + Zigbee2MQTT (closes #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/850"
+          "created_at": "2026-12-18T08:59:51Z",
+          "number": 5429,
+          "title": "feat: generate-changelog skill (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5429"
         },
         {
-          "created_at": "2026-10-12T17:34:51Z",
-          "number": 759,
-          "title": "fix: resolve #7 - [illbnm/homelab-stack] [BOUNTY $130] Home Automation \u2014 Home ",
-          "url": "https://github.com/illbnm/homelab-stack/pull/759"
+          "created_at": "2026-12-18T20:42:27Z",
+          "number": 5430,
+          "title": "feat: add changelog generator (bash) - resolves #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5430"
         },
         {
-          "created_at": "2026-10-24T06:44:20Z",
-          "number": 778,
-          "title": "feat(automation): add Home Assistant + Node-RED + Mosquitto MQTT stack (closes #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/778"
+          "created_at": "2026-11-30T13:56:26Z",
+          "number": 5332,
+          "title": "feat: CHANGELOG generator script (issue #1, \\)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5332"
         },
         {
-          "created_at": "2026-11-04T17:56:46Z",
-          "number": 865,
-          "title": "feat(home-automation): implement home assistant, node-red, mosquitto, zigbee2mqtt, and esphome (closes #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/865"
+          "created_at": "2026-12-08T21:52:53Z",
+          "number": 5394,
+          "title": "feat: generate-changelog skill for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5394"
         },
         {
-          "created_at": "2026-10-28T11:06:16Z",
-          "number": 806,
-          "title": "feat(home-automation): add Home Assistant, Node-RED, Mosquitto, Zigbee2MQTT, and ESPHome (closes #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/806"
+          "created_at": "2026-12-28T12:03:10Z",
+          "number": 5477,
+          "title": "feat(skill): /generate-changelog \u2014 structured CHANGELOG from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5477"
         },
         {
-          "created_at": "2026-06-22T03:51:41Z",
-          "number": 694,
-          "title": "feat: implement home automation stack for issue #7",
-          "url": "https://github.com/illbnm/homelab-stack/pull/694"
+          "created_at": "2026-12-19T07:34:35Z",
+          "number": 5431,
+          "title": "fix: add changelog skill and script for bounty #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5431"
         },
         {
-          "created_at": "2026-06-11T10:53:25Z",
-          "number": 664,
-          "title": "feat: Home Automation Stack (Home Assistant + Node-RED + Zigbee2MQTT) - Bounty #7",
-          "url": "https://github.com/illbnm/homelab-stack/pull/664"
+          "created_at": "2026-12-08T17:29:17Z",
+          "number": 5392,
+          "title": "SKILL: structured CHANGELOG.md from git history (#1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5392"
         },
         {
-          "created_at": "2026-05-21T15:43:13Z",
-          "number": 606,
-          "title": "feat(home-automation): complete Home Automation Stack (Closes #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/606"
+          "created_at": "2026-11-13T05:23:56Z",
+          "number": 5214,
+          "title": "feat(skill): add changelog generator (fixes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5214"
         },
         {
-          "created_at": "2026-05-15T10:48:31Z",
-          "number": 571,
-          "title": "feat(home-automation): Complete Home Automation Stack \u2014 Closes #7",
-          "url": "https://github.com/illbnm/homelab-stack/pull/571"
+          "created_at": "2026-11-30T08:12:07Z",
+          "number": 5328,
+          "title": "feat: add CHANGELOG generator script for issue #1",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5328"
         },
         {
-          "created_at": "2026-04-06T03:23:05Z",
-          "number": 427,
-          "title": "feat(home-automation): implement complete Home Automation Stack (Issue #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/427"
+          "created_at": "2026-11-07T10:32:48Z",
+          "number": 5149,
+          "title": "fix: implement bounty #1 - structured CHANGELOG",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5149"
         },
         {
-          "created_at": "2026-03-22T21:46:25Z",
-          "number": 257,
-          "title": "feat(home-automation): Home Assistant + Node-RED + Zigbee2MQTT + ESPHome (Closes #7)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/257"
+          "created_at": "2026-12-05T16:46:49Z",
+          "number": 5372,
+          "title": "feat: generate-changelog skill from git history (issue #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5372"
         },
         {
-          "created_at": "2026-03-26T14:12:08Z",
-          "number": 351,
-          "title": "feat(home-automation): \u5b9e\u73b0 Home Automation Stack (Issue #7, 30 bounty)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/351"
+          "created_at": "2026-11-14T22:25:42Z",
+          "number": 5223,
+          "title": "[Bounty #1] Structured CHANGELOG generator (CLI + skill)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5223"
         },
         {
-          "created_at": "2026-03-18T07:51:57Z",
-          "number": 114,
-          "title": "[BOUNTY #7] Home Automation \u2014 Mosquitto \u914d\u7f6e + \u81ea\u52a8\u5316\u6a21\u677f + \u914d\u5bf9\u6307\u5357",
-          "url": "https://github.com/illbnm/homelab-stack/pull/114"
+          "created_at": "2026-09-28T05:38:40Z",
+          "number": 4578,
+          "title": "fix: bounty #1 delivery",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/4578"
         },
         {
-          "created_at": "2026-10-26T02:40:14Z",
-          "number": 788,
-          "title": "fix: [BOUNTY $130] Home Automation \u2014 Home Assistant + Node-RED + Zigbee2MQTT",
-          "url": "https://github.com/illbnm/homelab-stack/pull/788"
+          "created_at": "2026-12-11T01:50:31Z",
+          "number": 5404,
+          "title": "feat: add changelog.sh structured CHANGELOG generator ($50 bounty #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5404"
         },
         {
-          "created_at": "2026-10-25T23:03:40Z",
-          "number": 786,
-          "title": "fix: [BOUNTY $130] Home Automation \u2014 Home Assistant + Node-RED + Zigbee2MQTT",
-          "url": "https://github.com/illbnm/homelab-stack/pull/786"
+          "created_at": "2026-08-27T14:41:57Z",
+          "number": 3887,
+          "title": "Bounty 1 generate changelog",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3887"
         },
         {
-          "created_at": "2026-04-22T09:41:32Z",
-          "number": 488,
-          "title": "[BOUNTY 30] Home Automation \u2014 Home Assistant + Node-RED",
-          "url": "https://github.com/illbnm/homelab-stack/pull/488"
+          "created_at": "2026-12-10T21:07:12Z",
+          "number": 5399,
+          "title": "Fix #1: Add automated changelog generator bash script and SKILL.md",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5399"
         },
         {
-          "created_at": "2026-03-28T14:10:56Z",
-          "number": 382,
-          "title": "feat(home-automation): Home Assistant + Node-RED + Zigbee2MQTT + Mosquitto",
-          "url": "https://github.com/illbnm/homelab-stack/pull/382"
+          "created_at": "2026-11-23T06:26:06Z",
+          "number": 5278,
+          "title": "feat: generate structured CHANGELOG from git history (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5278"
         },
         {
-          "created_at": "2026-03-25T21:10:25Z",
-          "number": 334,
-          "title": "feat(home-automation): Add smart home stack with Home Assistant, Node-RED, etc.",
-          "url": "https://github.com/illbnm/homelab-stack/pull/334"
+          "created_at": "2026-10-25T19:34:03Z",
+          "number": 5055,
+          "title": "Add git history CHANGELOG generator (closes #1)",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/pull/5055"
         }
       ],
       "recent_claim_count": 0,
       "reward_mentions": [
-        "$130",
-        "$130 USD"
+        "$50"
       ],
-      "reward_usd_max": 130.0,
-      "title": "[BOUNTY $130] Home Automation \u2014 Home Assistant + Node-RED + Zigbee2MQTT",
-      "updated_at": "2026-12-31T13:44:24Z",
-      "verification_confidence": "high"
-    },
-    {
-      "canonical_state": "open",
-      "canonical_url": "https://github.com/illbnm/homelab-stack/issues/5",
-      "canonicalized_from_mirror": false,
-      "caveats": [
-        "Reward text is not proof of escrow, payment, or asset convertibility.",
-        "reward_usd_max is populated only for explicit $, USD or USDC amounts; non-USD assets are not converted.",
-        "PR competition is a lower bound based on explicit issue references.",
-        "Claim commands are signals; project-specific reservation semantics may differ."
-      ],
-      "claim_signals": [
-        {
-          "actor": "sungdark",
-          "command": "/attempt",
-          "created_at": "2026-03-25T21:43:56Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/5#issuecomment-4130005825"
-        },
-        {
-          "actor": "Ollie520",
-          "command": "/claim #5",
-          "created_at": "2026-10-12T17:54:12Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/5#issuecomment-6129657486"
-        },
-        {
-          "actor": "evandroribeiro94",
-          "command": "/claim #5",
-          "created_at": "2026-10-24T07:11:42Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/5#issuecomment-6381300286"
-        },
-        {
-          "actor": "garter-black",
-          "command": "/attempt #5",
-          "created_at": "2026-11-04T00:17:39Z",
-          "recent": false,
-          "url": "https://github.com/illbnm/homelab-stack/issues/5#issuecomment-6618928644"
-        }
-      ],
-      "closed_at": null,
-      "decision": "skip",
-      "decision_reasons": [
-        "At least 30 open PRs explicitly reference the canonical issue."
-      ],
-      "discovered_url": "https://github.com/illbnm/homelab-stack/issues/5",
-      "id": "github:illbnm/homelab-stack#5",
-      "labels": [
-        "bounty",
-        "medium"
-      ],
-      "matching_open_pr_count": 30,
-      "matching_open_prs": [
-        {
-          "created_at": "2026-11-11T18:55:59Z",
-          "number": 882,
-          "title": "feat(productivity): Gitea + Vaultwarden + Outline + Stirling PDF + BookStack stack (#5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/882"
-        },
-        {
-          "created_at": "2026-10-28T11:10:25Z",
-          "number": 813,
-          "title": "Fix #5: [BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + Boo",
-          "url": "https://github.com/illbnm/homelab-stack/pull/813"
-        },
-        {
-          "created_at": "2026-10-28T11:08:11Z",
-          "number": 810,
-          "title": "Fix #5: [BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + Boo",
-          "url": "https://github.com/illbnm/homelab-stack/pull/810"
-        },
-        {
-          "created_at": "2026-10-28T11:07:34Z",
-          "number": 809,
-          "title": "Fix #5: [BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + Boo",
-          "url": "https://github.com/illbnm/homelab-stack/pull/809"
-        },
-        {
-          "created_at": "2026-10-28T11:07:06Z",
-          "number": 808,
-          "title": "Fix #5: [BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + Boo",
-          "url": "https://github.com/illbnm/homelab-stack/pull/808"
-        },
-        {
-          "created_at": "2026-11-04T17:53:13Z",
-          "number": 864,
-          "title": "feat(productivity): implement gitea, vaultwarden, outline, stirling pdf, and excalidraw (closes #5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/864"
-        },
-        {
-          "created_at": "2026-10-10T08:56:45Z",
-          "number": 757,
-          "title": "Fix #5: [BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + BookStack",
-          "url": "https://github.com/illbnm/homelab-stack/pull/757"
-        },
-        {
-          "created_at": "2026-10-12T17:54:11Z",
-          "number": 763,
-          "title": "fix: resolve #5 - [illbnm/homelab-stack] [BOUNTY $170] Productivity Stack \u2014 Gi",
-          "url": "https://github.com/illbnm/homelab-stack/pull/763"
-        },
-        {
-          "created_at": "2026-10-24T07:11:41Z",
-          "number": 783,
-          "title": "feat(productivity): add Gitea+Vaultwarden+Outline+Stirling PDF+Excalidraw stack (closes #5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/783"
-        },
-        {
-          "created_at": "2026-10-28T09:51:35Z",
-          "number": 793,
-          "title": "feat(productivity): add Gitea, Vaultwarden, Outline, Stirling PDF, and Excalidraw suite (closes #5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/793"
-        },
-        {
-          "created_at": "2026-06-11T10:52:59Z",
-          "number": 663,
-          "title": "feat: Productivity Stack (Gitea + Vaultwarden + Outline) - Bounty #5",
-          "url": "https://github.com/illbnm/homelab-stack/pull/663"
-        },
-        {
-          "created_at": "2026-08-02T04:21:38Z",
-          "number": 738,
-          "title": "feat: Implement Productivity Stack (Gitea, Vaultwarden, Outline) (#5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/738"
-        },
-        {
-          "created_at": "2026-05-21T15:35:16Z",
-          "number": 603,
-          "title": "feat(productivity): complete Productivity Stack (Closes #5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/603"
-        },
-        {
-          "created_at": "2026-05-11T23:20:08Z",
-          "number": 537,
-          "title": "[BOUNTY ] Productivity Stack - Gitea + Vaultwarden + Outline + BookStack (#5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/537"
-        },
-        {
-          "created_at": "2026-05-13T10:43:17Z",
-          "number": 561,
-          "title": "feat(productivity-stack): implement Gitea, Vaultwarden, Outline, BookStack (#5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/561"
-        },
-        {
-          "created_at": "2026-03-29T10:28:47Z",
-          "number": 389,
-          "title": "feat: Productivity Stack \u2014 Stirling PDF + Excalidraw (Issue #5, $170 Bounty)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/389"
-        },
-        {
-          "created_at": "2026-03-27T08:44:48Z",
-          "number": 366,
-          "title": "[BOUNTY $170] Productivity Stack \u2014 Add Stirling PDF + Excalidraw (completes #5)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/366"
-        },
-        {
-          "created_at": "2026-03-18T06:22:59Z",
-          "number": 109,
-          "title": "feat: \u5b8c\u6210\u751f\u4ea7\u529b\u5de5\u5177\u6808 (Issue #5 - $170 Bounty)",
-          "url": "https://github.com/illbnm/homelab-stack/pull/109"
-        },
-        {
-          "created_at": "2026-03-18T07:56:51Z",
-          "number": 117,
-          "title": "[BOUNTY #5] Productivity Stack \u2014 Gitea CI/CD Runner + \u5b89\u5168\u52a0\u56fa\u914d\u7f6e",
-          "url": "https://github.com/illbnm/homelab-stack/pull/117"
-        },
-        {
-          "created_at": "2026-07-30T22:02:20Z",
-          "number": 728,
-          "title": "fix: [BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + Boo",
-          "url": "https://github.com/illbnm/homelab-stack/pull/728"
-        }
-      ],
-      "recent_claim_count": 0,
-      "reward_mentions": [
-        "$170",
-        "$160",
-        "$160 USD"
-      ],
-      "reward_usd_max": 170.0,
-      "title": "[BOUNTY $170] Productivity Stack \u2014 Gitea + Vaultwarden + Outline + BookStack",
-      "updated_at": "2026-12-31T13:44:19Z",
+      "reward_usd_max": 50.0,
+      "title": "[BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "updated_at": "2026-12-31T23:38:49Z",
       "verification_confidence": "high"
     }
   ],
   "errors": [],
-  "generated_at": "2026-12-31T19:57:56.195040Z",
+  "generated_at": "2027-01-01T07:11:24.059500Z",
   "policy": {
     "claim_hours": 8,
     "lookback_days": 3,
